@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rancang Koridor BRT-mu — Kawal BRT</title>
+  <meta name="description" content="Permainan interaktif: rancang koridor BRT lima halte di jalan satu arah Bandung, lalu lihat skornya berdasarkan The BRT Standard.">
+  <meta name="author" content="Transport for Bandung">
+  <meta name="keywords" content="brt, koridor brt, halte, cekungan bandung, metro jabar trans, permainan, brt standard">
+  <link rel="canonical" href="https://kawalbrt.transportforbandung.org/game.html">
+  <meta name="robots" content="noindex, nofollow"><!-- DISEMBUNYIKAN: kembalikan ke "index, follow" saat terbit -->
+  <meta name="theme-color" content="#f7f2e7">
+
+  <meta property="og:title" content="Rancang Koridor BRT-mu — Kawal BRT">
+  <meta property="og:description" content="Permainan interaktif: rancang koridor BRT lima halte di jalan satu arah Bandung, lalu lihat skornya berdasarkan The BRT Standard.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kawalbrt.transportforbandung.org/game.html">
+  <meta property="og:image" content="https://kawalbrt.transportforbandung.org/assets/kawalbrt-logo-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Kawal BRT">
+  <meta property="og:site_name" content="Kawal BRT">
+  <meta property="og:locale" content="id_ID">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rancang Koridor BRT-mu — Kawal BRT">
+  <meta name="twitter:description" content="Permainan interaktif: rancang koridor BRT lima halte di jalan satu arah Bandung, lalu lihat skornya berdasarkan The BRT Standard.">
+  <meta name="twitter:image" content="https://kawalbrt.transportforbandung.org/assets/kawalbrt-logo-banner.png">
+  <meta name="twitter:image:alt" content="Logo Kawal BRT">
+  <meta name="twitter:site" content="@tf_bandung">
+  <meta name="twitter:creator" content="@tf_bandung">
+
+  <link rel="icon" href="assets/kawalbrt-logo-thumbnail.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E4RECYBVH3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-E4RECYBVH3');
+</script>
+
+<body>
+  <!-- ── Header ── -->
+  <div data-include="header.html"></div>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="index.html">KawalBRT</a>
+    <span>&rsaquo;</span>
+    <span>Rancang Koridor BRT-mu</span>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-container">
+      <div class="page-hero-inner">
+        <div class="page-hero-eyebrow">Permainan Interaktif</div>
+        <h1>Rancang <em>Koridor BRT-mu</em></h1>
+        <p class="page-hero-lead">Kamu adalah perencana koridor BRT. Rancang koridor BRT sesuai kebutuhan dan lihat skornya di akhir.</p>
+      </div>
+    </div>
+  </div>
+
+  <main class="brtg" id="brtg" data-brtg-version="koridor-2">
+
+    <!-- START -->
+    <div class="brtg-screen" id="brtg-start">
+      <p class="brtg-lead">Koridor BRT adalah ruas-ruas jalan yang dilalui oleh BRT yang mendapatkan perlakuan khusus, ditinjau dari aspek infrastrukturnya.</p>
+      <div class="brtg-corr">
+        <h3>Spesifikasi koridor BRT</h3>
+        <p>Koridor ini berada di jalan satu arah dengan 4 lajur dan memiliki lima halte.</p>
+        <ul>
+          <li><strong>Halte 1 dan 5 (sedang):</strong> diproyeksikan melayani sekitar 600–1.000 penumpang/jam di jam sibuk. Ujung koridor, tempat penumpang berpindah moda antara bus BRT dengan angkot atau bus lain.</li>
+          <li><strong>Halte 2 dan 4 (sepi):</strong> diproyeksikan melayani kurang dari 300 penumpang/jam di jam sibuk. Permukiman di antara ujung dan pusat koridor.</li>
+          <li><strong>Halte 3 (ramai):</strong> diproyeksikan melayani lebih dari 2.000 penumpang/jam di jam sibuk. Pusat kota, dekat pasar dan stasiun.</li>
+          <li><strong>Layanan:</strong> Rute 1 berhenti di semua halte (12 bus/jam). Ekspres E1 melintasi seluruh koridor dan hanya berhenti di Halte 1, 3, dan 5 (6 bus/jam). Ekspres E2 masuk ke koridor sebelum Halte 3 dari arah lain dan hanya berhenti di Halte 3 dan 5 (6 bus/jam). Jadi Halte 1 dan 2 dilewati 18 bus/jam, Halte 3 sampai 5 dilewati 24 bus/jam.</li>
+        </ul>
+      </div>
+      <div class="brtg-figure">
+        <svg class="brtg-strip" id="brtg-strip-start" viewBox="0 0 720 96" role="img" aria-label="Koridor lima halte" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+        <svg id="brtg-svg-start" viewBox="0 0 720 318" role="img" aria-label="Jalan satu arah empat lajur" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+      </div>
+      <p class="brtg-actions"><button class="brtg-btn" id="brtg-begin">Mulai merancang</button></p>
+    </div>
+
+    <!-- PLAY -->
+    <div class="brtg-screen" id="brtg-play" hidden>
+      <div class="brtg-stick">
+      <div class="brtg-progress">
+        <span id="brtg-step"></span>
+        <span class="brtg-tag" id="brtg-scntag"></span>
+        <div class="brtg-bar"><span id="brtg-barfill"></span></div>
+      </div>
+      <h2 id="brtg-qtitle"></h2>
+      <div class="brtg-figure">
+        <svg class="brtg-strip" id="brtg-strip" viewBox="0 0 720 96" role="img" aria-label="Koridor lima halte, ketuk halte untuk melihatnya" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+        <svg id="brtg-svg" viewBox="0 0 720 318" role="img" aria-label="Ilustrasi halte yang dipilih" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+        <p class="brtg-caption" id="brtg-caption"></p>
+      </div>
+      </div>
+      <p class="brtg-lead" id="brtg-qctx"></p>
+      <div class="brtg-figure brtg-qfig" id="brtg-qfig" hidden></div>
+      <div class="brtg-options" id="brtg-options"></div>
+      <div class="brtg-nav">
+        <button class="brtg-btn brtg-btn--ghost" id="brtg-back">Kembali</button>
+        <button class="brtg-btn" id="brtg-next" disabled>Lanjut</button>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="brtg-screen" id="brtg-result" hidden>
+      <p class="brtg-eyebrow">Hasil rancanganmu</p>
+      <div class="brtg-tier" id="brtg-tier"></div>
+      <div class="brtg-figure">
+        <svg class="brtg-strip" id="brtg-strip-result" viewBox="0 0 720 96" role="img" aria-label="Koridor lima halte, ketuk halte untuk melihatnya" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+        <svg id="brtg-svg-result" viewBox="0 0 720 318" role="img" aria-label="Rancangan akhir halte yang dipilih" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif"></svg>
+        <p class="brtg-caption" id="brtg-caption-result"></p>
+      </div>
+
+      <h2>Pembahasan tiap elemen</h2>
+      <p class="brtg-lead">Skor dihitung berdasarkan <a href="https://itdp.org/library/standards-and-guides/the-bus-rapid-transit-standard/" target="_blank" rel="noopener">The BRT Standard (ITDP, edisi 2024)</a>. Sebagai permainan, penilaian ini hanya memuat sebagian elemen, dengan skor maksimal 37 poin. Standar yang sebenarnya menilai jauh lebih banyak elemen, seperti perencanaan layanan, integrasi dengan moda lain, operasional, dan akses pejalan kaki di sekitar koridor.</p>
+      <ul class="brtg-rows" id="brtg-rows"></ul>
+
+      <h2>Catatan untuk rancanganmu</h2>
+      <div id="brtg-warnbox"></div>
+
+      <h2>Tentang permainan ini</h2>
+      <p class="brtg-lead">Permainan ini dibuat sebagai gambaran umum saja, dan hanya menggambarkan sebagian kecil dari alur perencanaan BRT yang sebenarnya, yang melibatkan elemen jauh lebih kompleks.</p>
+      <p class="brtg-lead">Permainan ini adalah bagian dari kampanye <a href="https://kawalbrt.transportforbandung.org/" target="_blank" rel="noopener">Kawal BRT</a> oleh Transport for Bandung. Jawaban dari permainan ini dikumpulkan dan dipakai untuk menganalisis bagaimana warga membayangkan koridor BRT.</p>
+      <p><button class="brtg-btn" id="brtg-again">Main lagi</button></p>
+    </div>
+
+  </main>
+
+  <div data-include="footer.html"></div>
+  <script src="main.js"></script>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ============================================================
+       0. SETTINGS
+       ============================================================ */
+    const CONFIG = {
+      SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbxM_7iBB_5rbJMAciFooZdhCJN4NZ2iPllkqN-hgqa0FMJLg8bGENwUVBXVj-qhU-fq/exec',            // Google Apps Script web app URL (doPost). Empty = nothing is sent.
+      EVENT_ID: 'tfb-event',     // label stored with every result
+      MIN_GENERAL_LANES: 1,      // general lanes that must remain beside the station
+      VERSION: 'koridor-2'
+    };
+
+    /* ============================================================
+       1. CORRIDOR, STATIONS & BUS SERVICE
+       Five stations: H1 & H5 medium (corridor ends), H2 & H4 quiet, H3 busy.
+       Service (one direction):
+         Rute 1 local, whole corridor, stops everywhere ........... 12 buses/h
+         E1 express, whole corridor, stops at 1, 3, 5 .............. 6 buses/h
+         E2 express, joins before Halte 3, stops at 3, 5 ............ 6 buses/h
+       → buses through each station: H1 18 · H2 18 · H3 24 · H4 24 · H5 24
+       ============================================================ */
+
+    const GROUPS = {
+      sepi:   { name: 'Sepi',   stations: [2, 4], pax: 'kurang dari 300 penumpang/jam',
+                desc: 'Permukiman di antara ujung dan pusat koridor.' },
+      sedang: { name: 'Sedang', stations: [1, 5], pax: 'sekitar 600–1.000 penumpang/jam',
+                desc: 'Ujung koridor, tempat penumpang berpindah moda antara bus BRT dengan angkot atau bus lain.' },
+      ramai:  { name: 'Ramai',  stations: [3],    pax: 'lebih dari 2.000 penumpang/jam',
+                desc: 'Pusat kota, dekat pasar dan stasiun.' }
+    };
+    const GKEYS = ['sedang', 'sepi', 'ramai'];      // in station order: 1 & 5, 2 & 4, 3
+    const STRIP = ['sedang', 'sepi', 'ramai', 'sepi', 'sedang'];   // station order along the corridor
+
+    // per station: buses passing through in total, and buses that stop there
+    const STATIONS = [
+      { total: 18, stop: 18, badges: ['1', 'E1'] },          // H1: Rute 1 + E1
+      { total: 18, stop: 12, badges: ['1'] },                // H2: Rute 1 only, E1 passes
+      { total: 24, stop: 24, badges: ['1', 'E1', 'E2'] },    // H3: everything (E2 joins the corridor just before)
+      { total: 24, stop: 12, badges: ['1'] },                // H4: Rute 1 only, E1 and E2 pass
+      { total: 24, stop: 24, badges: ['1', 'E1', 'E2'] }     // H5: everything
+    ];
+    // what the street drawing needs per station (keyed h1…h5)
+    const ROUTES = {};
+    STATIONS.forEach((t, i) => { ROUTES['h' + (i + 1)] = { bph: t.stop, types: 1, badges: t.badges }; });
+    const BADGE_COLOR = { '1': '#00568E', '2': '#007A3D', '3': '#7a4fa0', '4': '#c25e00', 'E1': '#a8322d', 'E2': '#c25e00', 'P1': '#003F6B' };
+
+    // ITDP frequency bands: low <10, medium 10–20, high >20 buses/hour
+    const bandOf = n => n < 10 ? 0 : n <= 20 ? 1 : 2;
+    const bph = s => s.routes ? ROUTES[s.routes].bph : 0;
+    const band = s => s.routes ? bandOf(bph(s)) : 0;
+    const hasExpress = s => !!s.routes && ROUTES[s.routes].types > 0;
+    const canPass = s => s.pass === 'ded' || s.pass === 'mixed';
+    const docks = s => ({ s1: 1, s2: 2, s3: 3 }[s.dock] || 1);
+    const throughBph = i => STATIONS[i].total - STATIONS[i].stop;   // express buses passing without stopping
+    const needsPass = i => STATIONS[i].total > 20;                   // BRT Standard: passing lanes required above 20 buses/hour
+    const stationLabel = g => 'Halte ' + GROUPS[g].stations.join(' & ');
+
+    // state for one station (index 0–4): its own answers + corridor answers + its group's answers
+    function ss(st, i) {
+      const g = STRIP[i], a = st.g[g];
+      return { align: st.st.align[i], pass: st.st.pass[i], sep: st.c.sep, fare: st.c.fare, spacing: st.c.spacing, ua: st.c.ua,
+               bike: st.st.bike[i], dock: a.dock, cross: a.cross, routes: 'h' + (i + 1), grp: g, idx: i };
+    }
+    const hasLane = a => !!a && a !== 'D';
+    const anyLane = st => st.st.align.some(hasLane);
+    const noLaneAnywhere = st => st.st.align.every(a => a === 'D');   // only true once every station is answered 'no bus lane'
+    const laneShare = st => st.st.align.filter(hasLane).length / STRIP.length;   // share of the corridor with a bus lane
+    const stationsOf = g => GROUPS[g].stations.map(n => n - 1);
+    const groupStops = g => stationsOf(g).map(i => 'Halte ' + (i + 1) + ': ' + STATIONS[i].total + ' bus lewat, ' + STATIONS[i].stop + ' berhenti').join(' · ');
+
+    /* ============================================================
+       2. STREET LAYOUT
+       Lanes are "tracks" on a slot grid (slot 0 = top road edge of the 4-lane street).
+       Each track has an away position `a` and a station position `s` as [topSlot, bottomSlot];
+       a collapsed track (top = bottom) has no width there. Lanes sway between the two positions.
+       ============================================================ */
+
+    function layout(s, passOverride) {
+      const ded = (passOverride !== undefined ? passOverride : s.pass) === 'ded';
+      const T = (role, a, st) => ({ role, a, s: st });
+      const four = [0, 1, 2, 3].map(i => T('gen', [i, i + 1], [i, i + 1]));
+      let L;
+      switch (s.align) {
+        case 'B':   // median, 1-1-2: one general lane on top shifts up for the island; the two lower lanes shift down for a passing lane
+          L = { tracks: ded
+                  ? [T('gen', [0, 1], [-1, 0]), T('bus', [1, 2], [1, 2]), T('pass', [2, 2], [2, 3]), T('gen', [2, 3], [3, 4]), T('gen', [3, 4], [4, 5])]
+                  : [T('gen', [0, 1], [-1, 0]), T('bus', [1, 2], [1, 2]), T('gen', [2, 3], [2, 3]), T('gen', [3, 4], [3, 4])],
+                plat: [0, 1] }; break;
+        case 'C':   // curb: with a passing lane, the three general lanes shift down (into the sidewalk) at the station
+          L = { tracks: ded
+                  ? [T('bus', [0, 1], [0, 1]), T('pass', [1, 1], [1, 2]), T('gen', [1, 2], [2, 3]), T('gen', [2, 3], [3, 4]), T('gen', [3, 4], [4, 5])]
+                  : [T('bus', [0, 1], [0, 1]), T('gen', [1, 2], [1, 2]), T('gen', [2, 3], [2, 3]), T('gen', [3, 4], [3, 4])],
+                shelterTop: true }; break;
+        case 'D': L = { tracks: four, shelterTop: true, mixed: true }; break;
+        default:  L = { tracks: four, none: true };
+      }
+      const live = (t, k) => t[k][1] > t[k][0];
+      const items = L.tracks.filter(t => live(t, 's')).map(t => ({ role: t.role, top: t.s[0] }));
+      if (L.plat) items.push({ role: 'plat', top: L.plat[0] });
+      items.sort((x, y) => x.top - y.top);
+      L.st = items.map(x => x.role);                                  // roles across the station, top → bottom
+      L.away = L.tracks.filter(t => live(t, 'a')).map(t => t.role);  // roles away from the station
+      return L;
+    }
+    const isBus = r => r === 'bus' || r === 'busC' || r === 'pass';
+    const genLanes = roles => roles.filter(r => r === 'gen').length;
+
+    // Longest run of traffic lanes a pedestrian crosses before a refuge (crossing sits right before the station)
+    function crossStretch(s) {
+      if (!s.align || s.align === 'D') return layout(s).st.length;
+      const r = layout(s).st;
+      let max = 0, run = 0;
+      for (let i = 0; i < r.length; i++) {
+        if (r[i] === 'plat') { max = Math.max(max, run); run = 0; continue; }
+        run++;
+        if (i < r.length - 1 && r[i + 1] !== 'plat' && s.sep === 'kerb' && isBus(r[i]) !== isBus(r[i + 1])) { max = Math.max(max, run); run = 0; }
+      }
+      return Math.max(max, run);
+    }
+
+    /* ============================================================
+       3. QUESTIONS
+       Corridor questions are answered once; group questions once per crowdedness group.
+       ============================================================ */
+
+    const CORRIDOR_Q = [
+      {
+        id: 'align', short: 'Letak jalur bus', max: 5, kind: 's',
+        title: 'Di mana jalur bus ditempatkan di setiap halte?',
+        ctx: () => 'Jalan satu arah dengan 4 lajur, lalu lintas dari kiri ke kanan gambar. Pilih letak jalur bus untuk tiap halte, bisa dilakukan sekaligus maupun atur tiap halte.',
+        options: [
+          { id: 'B', label: 'Jalur bus di tengah jalan', short: 'Tengah', pts: 5,
+            desc: 'Satu lajur biasa di kiri, lajur bus, lalu dua lajur biasa. Di halte, lajur kiri bergeser ke trotoar untuk memberi ruang peron pulau.',
+            why: () => 'Lajur tengah jauh dari konflik gang, toko, dan belok kiri langsung, dan masih menyisakan ruang untuk lajur menyalip (skor 5/5).' },
+          { id: 'C', label: 'Lajur paling kiri', short: 'Tepi', pts: 3,
+            desc: 'Lajur bus menempel trotoar kiri, halte di trotoar.',
+            why: () => 'Lajur tepi berkonflik dengan kendaraan keluar-masuk gang dan toko serta belok kiri langsung (skor 3/5).' },
+          { id: 'D', label: 'Tanpa lajur khusus', short: 'Tiada', pts: 0,
+            desc: 'Bus berbaur dengan lalu lintas biasa dan berhenti di halte trotoar.',
+            why: () => 'Tanpa lajur khusus, bus terjebak macet yang sama dengan kendaraan lain (skor 0/5).' }
+        ],
+        bestIds: () => ['B'],
+        best: () => 'Jalur bus di tengah jalan.'
+      },
+      {
+        id: 'sep', short: 'Pemisah lajur bus', max: 7, kind: 'c',
+        title: 'Bagaimana lajur bus dipisahkan dari lalu lintas biasa?',
+        ctx: () => 'Pemisah menentukan seberapa bersih lajur bus dari kendaraan lain.',
+        skip: st => noLaneAnywhere(st),
+        options: [
+          { id: 'kerb', label: 'Pembatas fisik (separator)', pts: 7,
+            desc: 'Kendaraan lain sulit masuk. Bisa jadi pulau tempat pejalan kaki berlindung.',
+            why: () => 'Pembatas fisik paling efektif menjaga lajur tetap steril (skor 7/7).' },
+          { id: 'etle', label: 'Marka cat merah + kamera ETLE', pts: 6,
+            desc: 'Lajur dicat merah dan diawasi kamera tilang elektronik, tanpa pembatas fisik.. Pelanggar ditilang otomatis',
+            why: () => 'Marka cat merah ditambah kamera ETLE bernilai skor 6/7. Efektivitas bergantung pada apakah tilang benar-benar dilakukan.' },
+          { id: 'warna', label: 'Marka cat merah pada lajur', pts: 5,
+            desc: 'Lajur diberi warna berbeda tanpa pembatas fisik.',
+            why: () => 'Warna merah di jalan membantu pengendara mengenali lajur bus, tapi mudah diterobos karena kebiasaan kurang disiplin (skor 5/7).' },
+          { id: 'garis', label: 'Garis marka saja', pts: 4,
+            desc: 'Hanya marka garis putih sebagai pemisah lajur.',
+            why: () => 'Garis saja mudah dilanggar kendaraan lain (skor 4/7).' },
+          { id: 'none', label: 'Tanpa pemisah', short: 'Tiada', pts: 0,
+            desc: 'Lajur bus hanya ditandai rambu, tanpa garis atau pembatas.',
+            why: () => 'Tanpa pemisah, kendaraan lain bebas masuk dan lajur tidak dihitung sebagai lajur khusus (skor 0/7).' }
+        ],
+        bestIds: () => ['kerb'],
+        best: () => 'Pembatas fisik.'
+      },
+      {
+        id: 'fare', short: 'Cara bayar', max: 7, kind: 'c',
+        title: 'Bagaimana penumpang membayar?',
+        ctx: () => 'Cara bayar menentukan berapa lama bus berhenti di setiap halte.',
+        options: [
+          { id: 'gate', label: 'Tap di gerbang pintu masuk halte', pts: 7,
+            desc: 'Penumpang tap kartu di gerbang sebelum masuk peron.',
+            why: () => 'Bayar sebelum naik membuat semua pintu bisa dipakai bersamaan dan bus berhenti singkat (skor 7/7).' },
+          { id: 'pop', label: 'Beli tiket di mesin halte, diperiksa acak', pts: 5,
+            desc: 'Tanpa gerbang. Petugas memeriksa tiket secara acak di dalam bus.',
+            why: () => 'Tetap bayar di luar bus (skor 5/7), tapi lebih rawan penumpang tidak bayar dibanding gerbang.' },
+          { id: 'onbus', label: 'Tap di alat yang ada di setiap pintu bus', pts: 4,
+            desc: 'Penumpang naik lewat pintu mana saja, lalu tap di dalam bus.',
+            why: () => 'Lebih cepat daripada bayar ke kondektur (skor 4/7), tapi tetap ada antrean di pintu bus.' },
+          { id: 'kenek', label: 'Bayar ke kondektur di pintu depan', pts: 0,
+            desc: 'Penumpang antre naik lewat pintu depan dan membayar satu per satu.',
+            why: () => 'Bus harus menunggu penumpang membayar satu per satu (skor 0/7).' }
+        ],
+        bestIds: () => ['gate'],
+        best: () => 'Tap di gerbang pintu masuk halte.'
+      },
+      {
+        id: 'spacing', short: 'Jarak antarhalte', max: 2, kind: 'c',
+        title: 'Seberapa jauh jarak antarhalte?',
+        ctx: () => 'Halte yang terlalu rapat membuat bus sering berhenti. Halte yang terlalu jauh membuat penumpang berjalan lama.',
+        options: [
+          { id: 'd250', label: 'Sekitar 250 m', pts: 0, desc: 'Halte sangat rapat.',
+            why: () => 'Halte terlalu rapat: bus sering berhenti dan perjalanan jadi lambat (skor 0/2).' },
+          { id: 'd500', label: 'Sekitar 500 m', pts: 2, desc: 'Sekitar 6 menit jalan kaki antarhalte.',
+            why: () => 'Jarak 300–800 m menyeimbangkan kecepatan bus dan jarak jalan kaki penumpang (skor 2/2).' },
+          { id: 'd1000', label: 'Sekitar 1 km', pts: 0, desc: 'Sekitar 12 menit jalan kaki antarhalte.',
+            why: () => 'Halte terlalu jauh: banyak penumpang harus berjalan jauh untuk mencapai halte (skor 0/2).' },
+          { id: 'd1500', label: 'Sekitar 1,5 km', pts: 0, desc: 'Lebih mirip jarak stasiun kereta.',
+            why: () => 'Terlalu jauh untuk layanan bus dalam kota (skor 0/2).' }
+        ],
+        bestIds: () => ['d500'],
+        best: () => 'Sekitar 500 m (antara 300 dan 800 m).'
+      },
+      {
+        id: 'ua', short: 'Akses untuk semua', max: 3, kind: 'c',
+        title: 'Bagaimana halte dibuat mudah diakses semua orang?',
+        ctx: () => 'Lantai peron sudah dirancang sejajar dengan lantai bus. Sekarang tentukan akses menuju dan di dalam halte, untuk pengguna kursi roda, tunanetra, lansia, dan pembawa barang.',
+        options: [
+          { id: 'none', label: 'Tidak ada fasilitas khusus', pts: 0,
+            desc: 'Akses masuk halte memakai tangga, tanpa penanda untuk tunanetra.',
+            why: () => 'Pengguna kursi roda, tunanetra, dan lansia sulit mencapai bus (skor 0/3).' },
+          { id: 'av', label: 'Guiding block dan informasi suara', pts: 1,
+            desc: 'Jalur pemandu tunanetra, huruf braille, pengumuman suara, dan pencahayaan cukup.',
+            why: () => 'Membantu tunanetra, tapi pengguna kursi roda masih terhalang (skor 1/3).' },
+          { id: 'phys', label: 'Ramp landai dan ruang kursi roda', pts: 2,
+            desc: 'Akses tanpa tangga dari penyeberangan sampai ke bus, gerbang lebar, dan ruang kursi roda di bus.',
+            why: () => 'Kursi roda, kereta bayi, dan barang bawaan bisa masuk, tapi belum ada bantuan untuk tunanetra (skor 2/3).' },
+          { id: 'full', label: 'Semuanya, ditambah petugas pendamping', pts: 3,
+            desc: 'Ramp, ruang kursi roda, guiding block, informasi suara, dan petugas yang siap membantu di setiap halte.',
+            why: () => 'Halte bisa dipakai semua orang, dan selalu ada petugas yang membantu (skor 3/3).' }
+        ],
+        bestIds: () => ['full'],
+        best: () => 'Semuanya, ditambah petugas pendamping.'
+      }
+    ];
+
+    // group questions: answered for each crowdedness group (sepi / sedang / ramai)
+    const GROUP_Q = [
+      {
+        id: 'dock', short: 'Substop', max: 2, kind: 'g',
+        title: 'Berapa substop di setiap halte?',
+        ctx: () => 'Satu halte bisa terdiri dari beberapa bagian tempat bus merapat, yang disebut substop. Bentuknya seperti dua atau tiga bangunan halte berjajar yang disambung selasar. Tiap substop punya pintu sendiri, jadi beberapa bus bisa menaikkan dan menurunkan penumpang bersamaan tanpa saling menunggu.',
+        fig: () => substopFig(),
+        skip: st => noLaneAnywhere(st),
+        options: [
+          { id: 's1', label: '1 substop', short: '1', desc: 'Halte paling pendek.' },
+          { id: 's2', label: '2 substop', short: '2', desc: 'Dua bus bisa merapat bersamaan. Halte lebih panjang.' },
+          { id: 's3', label: '3 substop', short: '3', desc: 'Tiga bus bisa merapat bersamaan. Halte paling panjang.' }
+        ],
+        pts: null,      // scored for the corridor as a whole (busiest station), see scoring
+        why: (s, g) => {
+          const n = bph(s);
+          if (g === 'ramai') {
+            if (docks(s) < 2) return 'Halte tersibuk dilewati ' + n + ' bus berhenti per jam. Dengan satu substop, bus antre untuk merapat.';
+            return canPass(s) ? 'Halte tersibuk punya beberapa substop, dan bus bisa saling mendahului.' : 'Ada beberapa substop, tapi tanpa lajur menyalip bus di substop belakang terjebak di belakang bus depan.';
+          }
+          if (docks(s) === 1) return 'Satu substop cukup untuk ' + n + ' bus berhenti per jam.';
+          if (g === 'sepi') return 'Substop berlebih untuk halte sepi: halte jadi panjang dan mahal.';
+          return canPass(s) ? 'Dua substop membantu di jam sibuk.' : 'Tanpa lajur menyalip, substop kedua sulit dipakai bersamaan.';
+        },
+        bestIds: g => g === 'ramai' ? ['s2', 's3'] : ['s1', 's2', 's3'],    // only the busiest station is scored
+        best: g => g === 'ramai' ? '2 substop atau lebih, dengan lajur menyalip.' : 'Tidak dinilai: hanya halte tersibuk yang dinilai.'
+      },
+      {
+        id: 'cross', short: 'Penyeberangan', max: 4, kind: 'g',
+        title: 'Bagaimana pejalan kaki menyeberang ke halte?',
+        ctx: () => 'Penyeberangan berada tepat sebelum halte, menuju pintu masuknya.',
+        options: [
+          { id: 'signal',  label: 'Pelican crossing', short: 'Pelican', desc: 'Penyeberangan sebidang dengan lampu yang dinyalakan pejalan kaki lewat tombol.' },
+          { id: 'zebra',   label: 'Zebra cross', short: 'Zebra', desc: 'Penyeberangan sebidang tanpa lampu, ditinggikan agar kendaraan melambat.' },
+          { id: 'jpolift', label: 'JPO dengan lift', short: 'JPO + lift', desc: 'Naik ke atas jalan, tersedia lift.' },
+          { id: 'jpo',     label: 'JPO dengan tangga saja', short: 'JPO', desc: 'Naik-turun tangga untuk menyeberang.' }
+        ],
+        pts: s => crossPts(s),
+        why: s => crossWhy(s),
+        bestIds: () => ['signal'],
+        best: () => 'Pelican crossing.'
+      }
+    ];
+    // passing lane: chosen per station
+    const PASS_Q = {
+      id: 'pass', short: 'Lajur menyalip', max: 3, kind: 's',
+      title: 'Bagaimana bus menyalip bus lain di setiap halte?',
+      ctx: () => 'Halte 1 dan 2 dilewati 18 bus/jam, Halte 3 sampai 5 dilewati 24 bus/jam. Bus ekspres tidak berhenti di Halte 2 dan 4. Lajur menyalip memakan ruang jalan.',
+      skip: st => noLaneAnywhere(st),
+      options: [
+        { id: 'none',  label: 'Tidak ada', short: 'Tidak ada', desc: 'Bus mengantre di belakang bus yang sedang berhenti.' },
+        { id: 'mixed', label: 'Lewat lajur biasa', short: 'Lajur biasa', desc: 'Pembatas dibuka di sekitar halte, dengan marka lintasan bus. Bus keluar sebentar ke lajur biasa.' },
+        { id: 'ded',   label: 'Lajur menyalip khusus', short: 'Lajur khusus', desc: 'Tambah satu lajur bus di sepanjang halte. Lajur biasa bergeser memakai sebagian trotoar.' }
+      ],
+      // BRT Standard: required where more than 20 buses/hour pass (dedicated 3 · mixed traffic 1 · none 0); otherwise full points
+      pts: (s, i) => !hasLane(s.align) ? 0 : !needsPass(i) ? 3 : s.pass === 'ded' ? 3 : s.pass === 'mixed' ? 1 : 0,
+      why: (s, i) => {
+        const T = STATIONS[i], t = throughBph(i);
+        if (!hasLane(s.align)) return 'Tidak ada lajur bus di halte ini, jadi tidak ada lajur menyalip (0/3).';
+        if (!needsPass(i)) return T.total + ' bus/jam lewat halte ini, tidak lebih dari 20, jadi lajur menyalip belum wajib (3/3).' +
+          (t > 0 && s.pass === 'none' ? ' Tapi ' + t + ' bus ekspres per jam ikut tertahan di belakang bus yang berhenti.' : '');
+        const role = t > 0
+          ? T.total + ' bus/jam lewat halte ini, dan ' + t + ' bus ekspres per jam harus menyalip bus yang sedang berhenti'
+          : T.total + ' bus/jam berhenti di halte ini, dan bus perlu saling mendahului untuk mencapai substop yang berbeda';
+        if (s.pass === 'ded') return role + '. Lajur menyalip khusus memberi ruang untuk itu (3/3).';
+        if (s.pass === 'mixed') return role + '. Menyalip lewat lajur biasa hanya bernilai 1/3 karena lebih dari 20 bus/jam keluar-masuk lalu lintas campuran.';
+        return role + ', tapi tidak ada tempat untuk menyalip (0/3).';
+      },
+      bestIds: i => needsPass(i) ? ['ded'] : ['none', 'mixed', 'ded'],
+      best: i => needsPass(i) ? 'Lajur menyalip khusus.' : 'Tidak wajib di bawah 20 bus/jam: semua pilihan bernilai penuh.'
+    };
+    // bicycle facilities: chosen per station
+    const BIKE_Q = {
+        id: 'bike', short: 'Fasilitas sepeda', max: 2, kind: 's',
+        title: 'Fasilitas sepeda apa yang ada di setiap halte?',
+        ctx: () => 'Fasilitas sepeda membuat warga sekitar bisa bersepeda ke halte, lalu melanjutkan perjalanan dengan bus.',
+        options: [
+          { id: 'none', label: 'Tidak ada', short: 'Tidak ada', desc: 'Tidak ada fasilitas sepeda.' },
+          { id: 'one',  label: 'Parkir sepeda aman atau bike sharing', short: 'Salah satu', desc: 'Parkir sepeda beratap dan diawasi, atau stasiun sepeda sewa (bike sharing).' },
+          { id: 'both', label: 'Parkir sepeda aman dan bike sharing', short: 'Keduanya', desc: 'Parkir sepeda beratap dan diawasi, sekaligus stasiun sepeda sewa.' }
+        ],
+        // BRT Standard: secure bicycle parking (1) + bikeshare integration (1); averaged over the 5 stations
+        pts: s => ({ none: 0, one: 1, both: 2 }[s.bike] || 0),
+        why: s => s.bike === 'none' ? 'Tidak ada fasilitas sepeda (0/2).'
+          : s.bike === 'one' ? 'Ada satu fasilitas sepeda (1/2).' : 'Parkir sepeda aman dan bike sharing tersedia (2/2).',
+        bestIds: () => ['both'],
+        best: () => 'Parkir sepeda aman dan bike sharing.'
+      };
+    const ALL_Q = CORRIDOR_Q.concat([PASS_Q], GROUP_Q, [BIKE_Q]);
+
+    function crossPts(s) {
+      const n = crossStretch(s);
+      return { signal: n <= 2 ? 4 : 3, zebra: n <= 2 ? 3 : 1, jpolift: 1, jpo: 0 }[s.cross] || 0;
+    }
+    function crossWhy(s) {
+      const n = crossStretch(s);
+      if (s.cross === 'signal') return n <= 2 ? 'Sebidang dengan lampu, dan pejalan kaki paling banyak menyeberang 2 lajur sebelum mencapai pulau atau peron.'
+        : 'Lampu membantu, tapi pejalan kaki tetap menyeberang ' + n + ' lajur sekaligus tanpa pulau untuk berhenti di tengah.';
+      if (s.cross === 'zebra') return n <= 2 ? 'Zebra cross yang ditinggikan memperlambat kendaraan, dan pejalan kaki paling banyak menyeberang 2 lajur sebelum mencapai pulau atau peron.'
+        : 'Tanpa lampu, pejalan kaki harus menyeberang ' + n + ' lajur sekaligus. Penyeberangan lebih dari 2 lajur sebaiknya memakai lampu.';
+      if (s.cross === 'jpolift') return 'JPO sebaiknya hanya dipakai di jalan bebas hambatan. Lift membantu, tapi rutenya tetap memutar.';
+      return 'JPO bertangga menyulitkan lansia, difabel, dan pembawa barang, sehingga banyak yang menyeberang sembarangan.';
+    }
+
+    /* ============================================================
+       4. SCORING & WARNINGS
+       ============================================================ */
+
+    const getOpt = (q, id) => q.options.find(o => o.id === id);
+    const val = (x, ...a) => typeof x === 'function' ? x(...a) : x;
+    const isSkipped = (q, st) => !!(q.skip && q.skip(st));
+    const DEMAND_MAX = 2;          // demand profile: one-way busways are Tier 2 configurations → 2 points at most
+    const MAX_TOTAL = ALL_Q.reduce((a, q) => a + q.max, 0) + DEMAND_MAX;   // 37
+    const r1 = x => Math.round(x * 10) / 10;
+    const IDX = [0, 1, 2, 3, 4];
+    const avg = f => r1(IDX.reduce((a, i) => a + f(i), 0) / IDX.length);
+
+    // BRT Basics (simplified): the game has 3 of the Standard's 5 basics, so the 20-point minimum becomes 12
+    const BASICS_MIN = 12, ALIGN_MIN = 4, ROW_MIN = 4;
+
+    function evaluate(st) {
+      const pts = {};
+      const alignQ = CORRIDOR_Q.find(q => q.id === 'align');
+      // busway alignment: weighted by share of the corridor (each station's segment = 1/5)
+      pts.align = avg(i => getOpt(alignQ, st.st.align[i]).pts);
+      // dedicated right-of-way: separator score weighted by share of the corridor that has a bus lane
+      const sepQ = CORRIDOR_Q.find(q => q.id === 'sep');
+      pts.sep = (!anyLane(st) || !st.c.sep) ? 0 : r1(getOpt(sepQ, st.c.sep).pts * laneShare(st));
+      CORRIDOR_Q.filter(q => q.kind === 'c' && q.id !== 'sep').forEach(q => { pts[q.id] = st.c[q.id] ? getOpt(q, st.c[q.id]).pts : 0; });
+      // passing lanes: every station counts (corridor > 20 buses/hour); a station without a bus lane scores 0
+      pts.pass = avg(i => PASS_Q.pts(ss(st, i), i));
+      // independent docking: busiest station (Halte 3) needs ≥2 substops that buses can pass between
+      const R = ss(st, 2);
+      pts.dock = (hasLane(R.align) && docks(R) >= 2 && canPass(R)) ? 2 : 0;
+      // pedestrian access and bike parking
+      pts.cross = avg(i => crossPts(ss(st, i)));
+      pts.bike = avg(i => BIKE_Q.pts(ss(st, i)));
+      // demand profile: the busiest segment (Halte 3) must have a dedicated lane; median and curb are both Tier 2 here
+      pts.demand = hasLane(st.st.align[2]) ? 2 : 0;
+
+      const total = r1(Object.values(pts).reduce((a, b) => a + b, 0));
+      const pct = Math.round(total / MAX_TOTAL * 100);
+      const basicsTotal = r1(pts.align + pts.sep + pts.fare);
+      const basics = [
+        { label: 'Letak jalur bus', value: pts.align, min: ALIGN_MIN, max: 5 },
+        { label: 'Pemisah lajur bus', value: pts.sep, min: ROW_MIN, max: 7 },
+        { label: 'Total BRT Basics (letak + pemisah + cara bayar)', value: basicsTotal, min: BASICS_MIN, max: 19 }
+      ].map(b => Object.assign(b, { ok: b.value >= b.min }));
+      const isBRT = basics.every(b => b.ok);
+      const tier = !isBRT ? TIERS.fail : TIERS.list.find(t => pct >= t.min);
+      return { pts, total, pct, basics, isBRT, tier };
+    }
+
+    const TIERS = {
+      list: [
+        { min: 85, cls: 'gold',   name: 'BRT Emas' },
+        { min: 70, cls: 'silver', name: 'BRT Perak' },
+        { min: 55, cls: 'bronze', name: 'BRT Perunggu' },
+        { min: 0,  cls: 'basic',  name: 'BRT Dasar' }
+      ],
+      fail: { cls: 'fail', name: 'Belum BRT' }
+    };
+
+    // warnings are found per station, then merged so stations with the same issue share one line
+    function warnings(st) {
+      const found = [];        // { code, i, title, text }
+      const add = (code, i, title, text) => found.push({ code, i, title, text });
+
+      IDX.forEach(i => {
+        const s = ss(st, i), g = STRIP[i], n = STATIONS[i].stop, t = throughBph(i);
+        if (!hasLane(s.align)) return;
+        if (!canPass(s) && (needsPass(i) || t > 0)) add('PASS_MISSING', i, 'tidak ada lajur menyalip', t > 0
+          ? t + ' bus ekspres per jam tidak berhenti di sini, tapi tertahan di belakang bus yang sedang berhenti. Layanan ekspres jadi tidak lebih cepat.'
+          : n + ' bus berhenti per jam, sehingga bus mengantre untuk masuk halte.');
+        if (s.pass === 'mixed' && needsPass(i)) add('PASS_MIXED', i, 'menyalip lewat lajur biasa',
+          'Dengan lebih dari 20 bus per jam, bus terus keluar-masuk lalu lintas biasa. Rawan macet dan kecelakaan.');
+        if (docks(s) >= 2 && !canPass(s)) add('DOCK_BLOCKED', i, 'substop tidak bisa dipakai bersamaan',
+          'Tanpa lajur menyalip, bus yang menuju substop depan tertahan oleh bus di substop belakang.');
+        if (g === 'ramai' && docks(s) === 1) add('DOCK_UNDER_ramai', i, 'terlalu sederhana untuk halte tersibuk',
+          'Hanya satu bus bisa merapat dalam satu waktu, padahal ' + n + ' bus berhenti per jam. Bus akan antre untuk masuk halte.');
+        if (g === 'sedang' && n > 20 && docks(s) === 1) add('DOCK_UNDER_sedang', i, 'hanya satu substop',
+          n + ' bus berhenti per jam di ujung koridor, tapi hanya satu bus bisa merapat dalam satu waktu. Bus akan antre di jam sibuk.');
+        if (g === 'sedang' && docks(s) >= 3) add('DOCK_OVER_sedang', i, 'substop berlebih', 'Tiga substop terlalu panjang untuk halte dengan penumpang sedang.');
+        if (g === 'sepi' && docks(s) >= 2) add('DOCK_OVER_sepi', i, 'substop berlebih', 'Halte sepi jadi panjang dan mahal tanpa manfaat berarti.');
+      });
+      IDX.forEach(i => {
+        const s = ss(st, i);
+        if (s.cross === 'zebra' && crossStretch(s) > 2) add('CROSS_WIDE', i, 'penyeberangan terlalu lebar tanpa lampu',
+          'Pejalan kaki harus menyeberang lebih dari 2 lajur sekaligus tanpa lampu.');
+        if (s.cross === 'jpo' || s.cross === 'jpolift') add('CROSS_JPO', i, 'JPO menjauhkan halte dari penumpang',
+          'Penumpang harus naik-turun untuk mencapai halte. Banyak orang akan memilih menyeberang sembarangan.');
+      });
+      // busway changes position between neighbouring stations
+      for (let i = 0; i < 4; i++) {
+        const a = st.st.align[i], b = st.st.align[i + 1];
+        if (a && b && a !== b) add('LAYOUT_SWITCH', i, 'jalur bus berpindah letak',
+          'Antara Halte ' + (i + 1) + ' dan ' + (i + 2) + ', jalur bus ' + (hasLane(a) && hasLane(b)
+            ? 'pindah antara tengah dan tepi jalan, sehingga bus harus memotong lajur biasa.'
+            : 'putus, sehingga bus harus masuk-keluar lalu lintas campuran.'));
+      }
+
+      // merge by code: "Halte 2 & 4: …"
+      const out = [];
+      const byCode = {};
+      // same code and same text → one line; same code with different numbers stays separate
+      found.forEach(f => { const k = f.code === 'LAYOUT_SWITCH' ? f.code : f.code + '|' + f.text; (byCode[k] = byCode[k] || []).push(f); });
+      Object.keys(byCode).forEach(key => {
+        const list = byCode[key], code = list[0].code;
+        const nums = list.map(f => code === 'LAYOUT_SWITCH' ? (f.i + 1) + '–' + (f.i + 2) : String(f.i + 1));
+        const who = 'Halte ' + nums.join(code === 'LAYOUT_SWITCH' ? ', ' : ' & ').replace(/ & (?=[^&]*&)/g, ', ');
+        out.push({ code, title: who + ': ' + list[0].title, text: code === 'LAYOUT_SWITCH' ? list.map(f => f.text).join(' ') : list[0].text });
+      });
+
+      if (st.c.fare === 'kenek') out.push({ code: 'FARE_SLOW', title: 'Bayar di bus memperlambat koridor', text: 'Dengan 18 sampai 24 bus per jam, setiap bus yang berhenti lama ikut menahan bus di belakangnya.' });
+      if (st.st.bike[2] === 'none') out.push({ code: 'BIKE_RAMAI', title: 'Halte 3: tidak ada fasilitas sepeda', text: 'Halte tersibuk menarik banyak pesepeda. Tanpa fasilitas, sepeda diparkir sembarangan di trotoar.' });
+      return out;
+    }
+
+    /* ============================================================
+       5. ILLUSTRATION (plan view, traffic flows left → right)
+       Visual style follows the KawalBRT site diagrams (index.html, brt-halte-median.html).
+       ============================================================ */
+
+    const LH = 40;
+    const SHIFT_DEG = 10;                       // lane shift angle
+    const TAPER = Math.round(LH / Math.tan(SHIFT_DEG * Math.PI / 180));   // length of one lane-width shift
+    const MIN_W = 720, SIDE = 90;               // minimum canvas width, free road kept on each side of the shifts
+    let W = MIN_W;                              // canvas width grows when a long station plus its shifts needs room
+    const HEAD = 22, SWT = 72, SWB = 64;
+    const RT = HEAD + SWT;                     // top edge of the 4-lane street
+    const H = RT + 4 * LH + SWB;                 // 318
+    const BL = 54, MOD = 84, GAP = 92;          // bus length, substop length, walkway between substops (≥1.7 × bus)
+    const C = { white: '#FFFFFF', walk: '#EDE6DA', road: '#D4CEC6', busRed: '#E39A90', sep: '#6B6B6B',
+                green: '#00A651', greenDark: '#007A3D', car: '#EAB308', ink: '#374151', label: '#5E5850',
+                gray: '#9CA3AF', table: '#BDB5AB', orange: '#C2410C' };
+    const sy = slot => RT + slot * LH;
+    const stLen = n => n * MOD + (n - 1) * GAP;
+    let CR = [112, 146], STX = 154, STEND = 154;
+    const modX = k => STX + k * (MOD + GAP);
+    function setGeom(n, none) {                 // center the crossing + station group
+      W = Math.max(MIN_W, 42 + stLen(n) + 2 * (TAPER + SIDE));
+      const start = Math.round((W - (42 + stLen(n))) / 2);
+      CR = [start, start + 34];
+      STX = start + 42;
+      STEND = none ? STX : STX + stLen(n);
+    }
+    // y of a lane edge that sits at slot `a` away from the station and slot `st` at the station
+    function yAt(a, st, x) {
+      const b0 = CR[0] - TAPER, b1 = CR[0], b2 = STEND, b3 = STEND + TAPER;
+      let t;
+      if (x <= b0 || x >= b3) t = 0;
+      else if (x < b1) t = (x - b0) / TAPER;
+      else if (x <= b2) t = 1;
+      else t = 1 - (x - b2) / TAPER;
+      return sy(a + (st - a) * t);
+    }
+    function edgePts(a, st, x1 = 0, x2 = W) {
+      const xs = [x1, CR[0] - TAPER, CR[0], STEND, STEND + TAPER, x2].filter(x => x >= x1 && x <= x2).sort((p, q) => p - q);
+      return xs.map(x => [x, yAt(a, st, x)]);
+    }
+    const ptsStr = pts => pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+    const poly = (pts, fill, extra = '') => `<polygon points="${ptsStr(pts)}" fill="${fill}" ${extra}/>`;
+    const pline = (pts, stroke, w, dash = '') => `<polyline points="${ptsStr(pts)}" fill="none" stroke="${stroke}" stroke-width="${w}" ${dash ? `stroke-dasharray="${dash}"` : ''}/>`;
+    const rect = (x, y, w, h, fill, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" ${extra}/>`;
+    const line = (x1, y1, x2, y2, stroke, w = 2, extra = '') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${stroke}" stroke-width="${w}" ${extra}/>`;
+    const text = (x, y, str, size = 11, fill = '#fff', anchor = 'middle', weight = 700) =>
+      `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-weight="${weight}">${str}</text>`;
+    const circle = (x, y, r, fill, extra = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${extra}/>`;
+
+    function badge(x, y, label, r = 5.5) {
+      const c = BADGE_COLOR[label] || '#003F6B';
+      const w = label.length > 1 ? r * 2 + 6 : r * 2;
+      return rect(x - w / 2, y - r, w, r * 2, c, `rx="${r}" stroke="#fff" stroke-width="1"`) + text(x, y + 3, label, 7.5, '#fff');
+    }
+    function busShape(s, x, laneTop, dir, label) {
+      const h = 22, by = laneTop + (LH - h) / 2;
+      let o = rect(x, by, BL, h, C.green, 'rx="3"');
+      const doorY = dir > 0 ? by : by + h - 2.5;           // doors on the bus's left side
+      const doorsX = dir > 0 ? [x + 8, x + BL - 20] : [x + 10, x + BL - 18];
+      doorsX.forEach(dx => { o += rect(dx, doorY, 10, 2.5, '#fff'); });
+      if (s.fare === 'onbus') doorsX.forEach(dx => { o += rect(dx + 3, dir > 0 ? by + 4 : by + h - 8, 4, 4, C.car); });
+      if (s.fare === 'kenek') o += circle((dir > 0 ? doorsX[1] : doorsX[0]) + 5, dir > 0 ? by + 7 : by + h - 7, 2.8, C.ink);
+      o += text(x + BL / 2, by + h / 2 + 3.5, label || 'BRT', 9.5, '#fff');
+      return o;
+    }
+    // explainer for the substop question: 1 substop (second bus queues) vs 2 substops (both board at once)
+    function substopFig() {
+      const MW = 110, BW = 70, BH = 22;
+      const bus = (x, y, label, faded) => {
+        let o = rect(x, y, BW, BH, C.green, 'rx="3"' + (faded ? ' opacity=".55"' : ''));
+        [x + 10, x + BW - 22].forEach(dx => { o += rect(dx, y, 12, 2.5, '#fff'); });   // doors face the platform
+        return o + text(x + BW / 2, y + BH / 2 + 3.5, label, 9.5, '#fff');
+      };
+      const row = (y0, mods, title, note, waiting) => {
+        let o = text(12, y0 + 13, title, 12, C.ink, 'start');
+        const py = y0 + 22, ly = py + 32;
+        if (mods.length > 1) o += rect(mods[0] + MW, py + 6, mods[1] - mods[0] - MW, 18, C.walk) +
+          text((mods[0] + MW + mods[1]) / 2, py + 19, 'selasar', 9, C.label, 'middle', 400);
+        mods.forEach((x, k) => {
+          o += rect(x, py, MW, 28, C.white, `stroke="${C.green}" stroke-width="2"`) +
+            text(x + MW / 2, py + 18, mods.length > 1 ? 'SUBSTOP ' + (k + 1) : 'HALTE', 10, C.greenDark);
+        });
+        o += rect(0, ly, 360, 36, C.busRed);
+        mods.forEach((x, k) => { o += bus(x + (MW - BW) / 2, ly + 7, k ? 'E1' : '1'); });
+        if (waiting) o += bus(waiting, ly + 7, 'E1', true) + text(waiting + BW / 2, py + 18, 'antre ↓', 10, C.label, 'middle', 400);
+        return o + text(12, ly + 52, note, 10.5, C.label, 'start', 400);
+      };
+      return `<svg viewBox="0 0 360 236" role="img" aria-label="Perbandingan halte dengan 1 substop dan 2 substop" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif">` +
+        rect(0, 0, 360, 236, C.white) +
+        row(4, [190], '1 substop', 'Bus kedua menunggu sampai bus depan berangkat.', 70) +
+        line(0, 120, 360, 120, C.table, 1) +
+        row(124, [40, 210], '2 substop', 'Dua bus menaikkan dan menurunkan penumpang bersamaan.') +
+        `</svg>`;
+    }
+    function queue(x, y, dir) { let o = ''; for (let k = 0; k < 4; k++) o += circle(x - dir * k * 7, y, 2.6, C.ink); return o; }
+    function carShape(x, laneTop) { return rect(x, laneTop + (LH - 14) / 2, 34, 14, C.car, 'rx="3"'); }
+    function motorShape(x, laneTop) { return `<ellipse cx="${x}" cy="${laneTop + LH / 2}" rx="8" ry="3.5" fill="${C.ink}"/>`; }
+    function arrow(x1, x2, y, uid) { return line(x1, y, x2, y, '#fff', 2.4, `marker-end="url(#brtg-arr-${uid})"`); }
+    function bike(x, y) {
+      return `<circle cx="${x}" cy="${y}" r="3.2" fill="none" stroke="${C.ink}" stroke-width="1.2"/><circle cx="${x + 9}" cy="${y}" r="3.2" fill="none" stroke="${C.ink}" stroke-width="1.2"/>` + line(x, y, x + 9, y, C.ink, 1.2);
+    }
+    function signal(x, y) { return `<g>${rect(x, y, 8, 18, C.ink, 'rx="2"')}${circle(x + 4, y + 5, 2.6, '#EF4444')}${circle(x + 4, y + 13, 2.6, '#22C55E')}</g>`; }
+    const OPEN = 110;                           // separator opening before / after the station for mixed-traffic passing
+    // red tyre-path marking showing where buses cross from one lane (top y) to another
+    function tyreTrack(x1, x2, yFrom, yTo, color) {
+      // centre path is an S-curve; each wheel line is a true parallel offset (±7 along the normal),
+      // so the gap between the two lines stays the same along the whole curve
+      const c1 = yFrom + LH / 2, c2 = yTo + LH / 2, mx = (x1 + x2) / 2, N = 32;
+      const pt = t => { const u = 1 - t;
+        return [u*u*u*x1 + 3*u*u*t*mx + 3*u*t*t*mx + t*t*t*x2, u*u*u*c1 + 3*u*u*t*c1 + 3*u*t*t*c2 + t*t*t*c2]; };
+      const der = t => { const u = 1 - t;
+        return [3*u*u*(mx - x1) + 3*t*t*(x2 - mx), 6*u*t*(c2 - c1)]; };
+      return [-7, 7].map(off => {
+        const pts = [];
+        for (let k = 0; k <= N; k++) {
+          const t = k / N, [x, y] = pt(t), [dx, dy] = der(t), len = Math.hypot(dx, dy) || 1;
+          pts.push([x - dy / len * off, y + dx / len * off]);
+        }
+        return `<polyline points="${ptsStr(pts)}" fill="none" stroke="${color}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+      }).join('');
+    }
+    function divider(pts, kind, sep) {
+      if (kind === 'gen' || kind === 'busbus' || kind === 'contra' || kind === 'open') return pline(pts, '#fff', 1.6, '10 8');
+      if (!sep) return pline(pts, '#fff', 1.4, '4 6');
+      if (sep === 'kerb') return pline(pts, C.sep, 5);
+      if (sep === 'none') return pline(pts, '#fff', 1.6, '10 8');
+      return pline(pts, '#fff', 2.4);
+    }
+
+    // solid separator island near the station: rounded nose on the general-traffic side, sharp on the bus-lane side
+    function solidIsland(u, d, x1, x2) {
+      const genOnTop = !isBus(u.role);
+      const top = x => yAt(u.a[1], u.s[1], x), bot = x => yAt(d.a[0], d.s[0], x);
+      const topPts = edgePts(u.a[1], u.s[1], x1, x2), botPts = edgePts(d.a[0], d.s[0], x1, x2);
+      const r = Math.min(12, (bot(x1) - top(x1)) * 0.6), rx = r * 1.8;
+      const f = v => v.toFixed(1);
+      let p;
+      if (genOnTop) {
+        const inner = topPts.filter(q => q[0] > x1 + rx && q[0] < x2 - rx);
+        p = `M${f(x1)},${f(bot(x1))} L${f(x1)},${f(top(x1) + r)} Q${f(x1)},${f(top(x1))} ${f(x1 + rx)},${f(top(x1 + rx))} ` +
+            inner.map(q => `L${f(q[0])},${f(q[1])}`).join(' ') +
+            ` L${f(x2 - rx)},${f(top(x2 - rx))} Q${f(x2)},${f(top(x2))} ${f(x2)},${f(top(x2) + r)} L${f(x2)},${f(bot(x2))} ` +
+            botPts.slice().reverse().map(q => `L${f(q[0])},${f(q[1])}`).join(' ') + ' Z';
+      } else {
+        const inner = botPts.filter(q => q[0] > x1 + rx && q[0] < x2 - rx);
+        p = `M${f(x1)},${f(top(x1))} L${f(x1)},${f(bot(x1) - r)} Q${f(x1)},${f(bot(x1))} ${f(x1 + rx)},${f(bot(x1 + rx))} ` +
+            inner.map(q => `L${f(q[0])},${f(q[1])}`).join(' ') +
+            ` L${f(x2 - rx)},${f(bot(x2 - rx))} Q${f(x2)},${f(bot(x2))} ${f(x2)},${f(bot(x2) - r)} L${f(x2)},${f(top(x2))} ` +
+            topPts.slice().reverse().map(q => `L${f(q[0])},${f(q[1])}`).join(' ') + ' Z';
+      }
+      return `<path d="${p}" fill="${C.sep}"/>`;
+    }
+
+    function draw(s, uid = 'x') {
+      const L = layout(s);
+      const n = docks(s);
+      setGeom(n, !!L.none);
+      const tr = L.tracks;
+      const routeBadges = s.routes ? ROUTES[s.routes].badges : [];
+      // red bus lane for physical separator, red paint, red paint + ETLE, and before the separator is chosen;
+      // painted line only / no separator stays ordinary asphalt
+      const brtFill = (!s.sep || s.sep === 'kerb' || s.sep === 'warna' || s.sep === 'etle') ? C.busRed : C.road;
+      const atGrade = s.cross === 'signal' || s.cross === 'zebra';
+      const live = (t, k) => t[k][1] > t[k][0];
+      const fillOf = r => r === 'gen' ? C.road : brtFill;
+      let o = `<defs><pattern id="brtg-hatch-${uid}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="${C.road}"/><rect width="3" height="8" fill="#FFFFFF"/></pattern>` +
+              `<marker id="brtg-arr-${uid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker></defs>`;
+
+      // header, sidewalks
+      o += rect(0, 0, W, H, C.white);
+      o += text(W - 6, 15, 'Arah lalu lintas →', 11.5, C.label, 'end');
+      o += rect(0, HEAD, W, H - HEAD, C.walk);
+
+      // lanes + hatched painted islands where lanes move apart
+      tr.forEach(t => { o += poly(edgePts(t.a[0], t.s[0]).concat(edgePts(t.a[1], t.s[1]).reverse()), fillOf(t.role)); });
+      for (let i = 0; i < tr.length - 1; i++) {
+        const u = tr[i], d = tr[i + 1];
+        if (u.a[1] !== d.a[0] || u.s[1] !== d.s[0])
+        {
+          // painted chevron island far from the station, solid separator for the half nearest the station
+          const gore = (x1, x2, fill, extra) => poly(edgePts(u.a[1], u.s[1], x1, x2).concat(edgePts(d.a[0], d.s[0], x1, x2).reverse()), fill, extra);
+          const n1 = CR[0] - TAPER / 2, n2 = STEND + TAPER / 2;
+          o += gore(0, n1, `url(#brtg-hatch-${uid})`, `stroke="${C.gray}" stroke-width="0.8"`);
+          o += gore(n2, W, `url(#brtg-hatch-${uid})`, `stroke="${C.gray}" stroke-width="0.8"`);
+          o += solidIsland(u, d, n1, n2);
+        }
+      }
+
+      // lane dividers (skipped across an at-grade crossing; opened along the station for mixed passing)
+      const ranges = atGrade ? [[0, CR[0]], [CR[1], W]] : [[0, W]];
+      const etleYs = [];
+      for (let i = 0; i < tr.length - 1; i++) {
+        const u = tr[i], d = tr[i + 1];
+        if (u.a[1] !== d.a[0] || u.s[1] !== d.s[0]) {
+          // lanes split around the island: keep the busway separator along the bus lane's own edge
+          if (isBus(u.role) !== isBus(d.role)) {
+            const edge = isBus(d.role) ? [d.a[0], d.s[0]] : [u.a[1], u.s[1]];
+            ranges.forEach(([x1, x2]) => { o += divider(edgePts(edge[0], edge[1], x1, x2), 'sep', s.sep); });
+            if (live(u, 'a') && live(d, 'a')) etleYs.push(sy(edge[0]));
+          }
+          continue;
+        }
+        const a = u.role, b = d.role;
+        const kind = (a === 'gen' && b === 'gen') ? 'gen' : (isBus(a) && isBus(b)) ? 'busbus' : 'sep';
+        ranges.forEach(([x1, x2]) => {
+          if (kind === 'sep' && s.pass === 'mixed' && !L.none) {
+            const o1 = CR[0] - OPEN, o2 = STEND + TAPER / 2; // separator opened from before the station to the end of the island
+            [[x1, Math.min(x2, o1)], [Math.max(x1, o1), Math.min(x2, o2)], [Math.max(x1, o2), x2]].forEach(([p, q], k) => {
+              if (q > p) o += divider(edgePts(u.a[1], u.s[1], p, q), k === 1 ? 'open' : 'sep', s.sep);
+            });
+          } else o += divider(edgePts(u.a[1], u.s[1], x1, x2), kind, s.sep);
+        });
+        if (kind === 'sep' && live(u, 'a') && live(d, 'a')) etleYs.push(sy(u.a[1]));
+      }
+
+      // traffic direction arrows and cars away from the station
+      const queued = !L.none && L.st.includes('bus') && band(s) === 2 && (!canPass(s) || n === 1);
+      const leftEnd = CR[0] - TAPER, rightStart = STEND + TAPER;
+      tr.forEach((t, i) => {
+        if (!live(t, 'a')) return;
+        const y = sy(t.a[0]), cy = y + LH / 2;
+        if (t.role === 'bus' || t.role === 'busC') o += text(rightStart + (W - rightStart) / 2, cy + 4.5, 'BRT', 12.5, '#fff', 'middle', 800);
+        if (t.role === 'busC') o += arrow(58, 14, cy, uid);
+        else if (!(queued && t.role === 'bus')) o += arrow(14, 58, cy, uid);
+      });
+      // cars spread along every general lane: before, beside and after the station (only where the lane runs straight)
+      const bIdxCars = tr.findIndex(t => t.role === 'bus');
+      let gi = 0;
+      tr.forEach((t, i) => {
+        if (t.role !== 'gen') return;
+        const k = gi++;
+        const spot = (x1, x2, seed) => x2 - x1 >= 34 ? x1 + (seed % Math.max(1, Math.floor(x2 - x1 - 34))) : null;
+        if (L.none) { o += carShape(90 + ((k * 173 + 40) % (W - 160)), sy(t.a[0])); return; }
+        if (live(t, 'a')) {
+          const xl = spot(70, leftEnd - 6, k * 53 + 11), xr = spot(rightStart + 6, W - 40, k * 61 + 23);
+          if (xl !== null) o += carShape(xl, sy(t.a[0]));
+          if (xr !== null) o += carShape(xr, sy(t.a[0]));
+        }
+        if (live(t, 'a') && live(t, 's') && k % 2 === 0) {                 // one car on the approach, following the lane shift
+          const xt = spot(leftEnd + 8, CR[0] - 8, k * 41 + 19);
+          if (xt !== null) {
+            const cx = xt + 17, cy = yAt(t.a[0], t.s[0], cx) + LH / 2;
+            const ang = Math.atan2(sy(t.s[0]) - sy(t.a[0]), TAPER) * 180 / Math.PI;
+            o += `<g transform="rotate(${ang.toFixed(1)} ${cx} ${cy})">${rect(cx - 17, cy - 7, 34, 14, C.car, 'rx="3"')}</g>`;
+          }
+        }
+        const busyHere = (L.mixed && i === 0) || (s.pass === 'mixed' && i === bIdxCars + 1);
+        if (live(t, 's') && !busyHere) {
+          const xs = spot(CR[1] + 10, STEND - 6, k * 97 + 37);
+          if (xs !== null) o += carShape(xs, sy(t.s[0]));
+        }
+      });
+      if (s.sep === 'etle') etleYs.forEach(y => {
+        const cx = W - 10;
+        o += line(cx, y, cx, y - 14, C.ink, 2) + rect(cx - 8, y - 23, 12, 9, C.ink, 'rx="2"') + rect(cx - 12, y - 21, 4, 5, C.ink, 'rx="1"') + circle(cx - 2, y - 18.5, 2.2, '#9CA3AF');
+      });
+
+      // ---- station ----
+      if (!L.none) {
+        const platforms = [];
+        if (L.plat) {
+          const py = sy(L.plat[0]);
+          o += rect(CR[0], py + 3, STX - CR[0] + 2, LH - 6, C.walk, `stroke="${C.gray}" stroke-width="0.8"`);  // refuge nose
+          platforms.push({ y: py + 4, h: LH - 8, edge: 'bottom' });
+        }
+        const stTop = Math.min(...tr.filter(t => live(t, 's')).map(t => t.s[0]));
+        const stBot = Math.max(...tr.filter(t => live(t, 's')).map(t => t.s[1]));
+        if (L.shelterTop) platforms.push({ y: sy(stTop) - 28, h: 24, edge: 'bottom', side: true });
+        if (L.shelterBot) platforms.push({ y: sy(stBot) + 4, h: 24, edge: 'top', side: true });
+
+        platforms.forEach(p => {
+          o += rect(STX, p.y + 3, STEND - STX, p.h - 6, '#fff', `stroke="${C.gray}" stroke-width="0.8"`);          // walkway between substops
+          for (let k = 0; k < n; k++) o += rect(modX(k), p.y, MOD, p.h, '#fff', `stroke="${C.green}" stroke-width="2.2"`);
+          if (s.fare === 'gate') {                       // turnstile row at the entrance: short horizontal barriers, stacked
+            const rows = Math.max(3, Math.floor((p.h - 4) / 6));
+            for (let g = 0; g < rows; g++) o += rect(STX + 4, p.y + 3 + g * (p.h - 6) / (rows - 1) - 1, 12, 2.2, C.ink, 'rx="1"');
+          }
+          if (s.fare === 'pop') o += rect(STX + 4, p.y + p.h / 2 - 7, 9, 14, C.ink, 'rx="1.5"') + rect(STX + 5.5, p.y + p.h / 2 - 5, 6, 5, '#7fd3ff');
+          // universal access: guiding block (yellow dotted strip), ramp at the entrance, staff at the gate
+          if (s.ua === 'av' || s.ua === 'full') o += line(STX + 20, p.y + 3.5, STEND - 6, p.y + 3.5, '#EAB308', 2.2, 'stroke-dasharray="3 2"');
+          if (s.ua === 'phys' || s.ua === 'full') {
+            const rx = STX - 12, ry = p.y + 2;
+            o += rect(rx, ry, 12, p.h - 4, '#E5E7EB', 'stroke="#9CA3AF" stroke-width="0.8"');
+            for (let k = 1; k < 4; k++) o += line(rx + k * 3, ry, rx + k * 3, ry + p.h - 4, '#9CA3AF', 0.8);
+          }
+          if (s.ua === 'full') o += circle(STX + 20, p.y + p.h - 6, 3, '#00568E');
+          o += text(modX(0) + MOD / 2 + 6, p.y + p.h / 2 + 4, 'HALTE', 10.5, C.greenDark);     // station label
+        });
+
+        const lab = k => routeBadges.length ? routeBadges[k % routeBadges.length] : '';
+        if (L.mixed) {
+          const y0 = sy(tr[0].s[0]);
+          o += busShape(s, modX(0) + (MOD - BL) / 2, y0, 1, lab(0));
+          o += carShape(modX(0) - 40, y0) + carShape(modX(0) + MOD + 6, y0);
+          if (s.fare === 'kenek') o += queue(modX(0) + (MOD - BL) / 2 + BL - 15, y0 - 6, 1);
+        } else {
+          tr.forEach(t => {
+            if (t.role !== 'bus' && t.role !== 'busC') return;
+            const dir = t.role === 'bus' ? 1 : -1, y = sy(t.s[0]);
+            for (let k = 0; k < n; k++) {
+              const bx = modX(k) + (MOD - BL) / 2;
+              o += busShape(s, bx, y, dir, lab(k + (dir < 0 ? 1 : 0)));
+              if (s.fare === 'kenek' && k === 0) o += dir > 0 ? queue(bx + BL - 15, y - 4, 1) : queue(bx + 15, y + LH + 4, -1);
+            }
+          });
+          const bIdx = tr.findIndex(t => t.role === 'bus');
+          const passLabel = hasExpress(s) ? 'E1' : lab(1);
+          const px = STX + (n > 1 ? MOD + 18 : (MOD - BL) / 2 + 6);
+          if (s.pass === 'ded') {
+            const pt = tr.find(t => t.role === 'pass');
+            o += busShape(s, px, sy(pt.s[0]), 1, passLabel) + arrow(px - 34, px - 6, sy(pt.s[0]) + LH / 2, uid);
+          } else if (s.pass === 'mixed' && bIdx >= 0 && tr[bIdx + 1]) {
+            const gy = sy(tr[bIdx + 1].s[0]), by = sy(tr[bIdx].s[0]);
+            const markCol = brtFill === C.road ? C.busRed : brtFill;     // same red as the busway
+            const markLen = OPEN - 16;                                                 // one mark shape, reused everywhere
+            o += tyreTrack(CR[0] - OPEN + 6, CR[0] - OPEN + 6 + markLen, by, gy, markCol);  // out of the busway before the station
+            for (let k = 0; k < n - 1; k++) {                                          // same mark after each substop except the last
+              const x0 = modX(k) + MOD + (GAP - markLen) / 2;
+              o += tyreTrack(x0, x0 + markLen, by, gy, markCol);
+            }
+            o += busShape(s, STX + (MOD - BL) / 2 + 6, gy, 1, passLabel);
+          }
+          if (queued) {
+            const y = sy(tr[bIdx].a[0]);
+            o += busShape(s, leftEnd - 60, y, 1, lab(2));
+          }
+        }
+      }
+
+      // ---- crossing (lanes are already in their station position here) ----
+      const cw = CR[1] - CR[0];
+      if (atGrade) {
+        tr.forEach(t => {
+          if (!live(t, 's')) return;
+          const y = sy(t.s[0]), h = sy(t.s[1]) - y;
+          o += rect(CR[0] - (s.cross === 'zebra' ? 5 : 0), y, cw + (s.cross === 'zebra' ? 10 : 0), h, s.cross === 'zebra' ? C.table : fillOf(t.role));
+          for (let yy = y + 2.4; yy < y + h - 3; yy += 8) o += rect(CR[0] + 1, yy, cw - 2, 4, '#fff');
+        });
+        if (s.sep === 'kerb') for (let i = 0; i < tr.length - 1; i++) {
+          const u = tr[i], d = tr[i + 1];
+          if (live(u, 's') && live(d, 's') && u.s[1] === d.s[0] && isBus(u.role) !== isBus(d.role))
+            o += rect(CR[0] - 4, sy(u.s[1]) - 5, cw + 8, 10, C.walk, `stroke="${C.gray}" stroke-width="0.8" rx="2"`);
+        }
+        if (s.cross === 'signal') o += signal(CR[0] - 12, sy(Math.min(...tr.map(t => t.s[0]))) - 21) + signal(CR[0] - 12, H - 21);
+      }
+      if (s.cross === 'jpo' || s.cross === 'jpolift') {
+        const bw = 20, bx = CR[0] - 16, top = HEAD + 4, bot = H - 4, mx = bx + bw / 2, lift = s.cross === 'jpolift';
+        const stair = (x, y, w, h) => {                 // stairs drawn sideways, steps as vertical lines
+          let st = rect(x, y, w, h, '#CDD2D8', 'stroke="#6B7280" stroke-width="1"');
+          for (let xx = x + 4; xx < x + w - 1; xx += 4) st += line(xx, y, xx, y + h, '#6B7280', 0.8);
+          return st;
+        };
+        const liftBox = (x, y) => rect(x, y, 17, 14, C.ink, 'rx="2"') + text(x + 8.5, y + 9.5, 'LIFT', 5.5);
+        o += rect(bx, top, bw, bot - top, '#B8BEC6', 'stroke="#6B7280" stroke-width="1.2" rx="3"');
+        o += `<text x="${mx}" y="${(top + bot) / 2}" font-size="11" fill="${C.ink}" font-weight="700" text-anchor="middle" transform="rotate(-90 ${mx} ${(top + bot) / 2})">JPO</text>`;
+        o += stair(bx + bw, top + 2, 46, 12) + stair(bx + bw, bot - 14, 46, 12);          // end stairs, running along the sidewalk
+        if (lift) o += liftBox(bx - 19, top + 1) + liftBox(bx - 19, bot - 15);           // lifts on the left of both ends
+        if (L.plat) {                                                                     // stairs (and lift) down to the island platform
+          const py = sy(L.plat[0]);
+          o += stair(bx + bw, py + 4, STX - (bx + bw) + 2, 12);
+          if (lift) o += liftBox(bx + bw + 3, py + 20);
+        }
+      }
+
+      // ---- bike parking (top sidewalk, before the crossing) ----
+      const BX = CR[0] - 140, BY = HEAD + 2;
+      if (s.bike === 'one' || s.bike === 'both') {
+        o += rect(BX, BY, 88, 28, '#DCEBF5', 'stroke="#00568E" stroke-width="1.2" rx="3"');
+        for (let k = 0; k < 4; k++) o += bike(BX + 8 + k * 18, BY + 16);
+        o += rect(BX + 78, BY + 3, 7, 5, C.ink, 'rx="1"');
+      }
+      if (s.bike === 'both' && BX - 70 > 4) {                      // bikeshare dock: green bar with bikes
+        o += rect(BX - 66, BY + 22, 58, 4, '#00A651', 'rx="2"');
+        for (let k = 0; k < 3; k++) o += bike(BX - 62 + k * 18, BY + 14);
+        o += text(BX - 37, BY + 6, 'SEPEDA SEWA', 6.5, '#007A3D');
+      }
+      return o;
+    }
+
+    function paint(svgId, s) {
+      const el = document.getElementById(svgId);
+      const svg = draw(s, svgId);                // draw first: it sets the canvas width
+      el.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      el.innerHTML = svg;
+    }
+
+    /* corridor strip: 5 stations on a line; each station's segment shows its busway position; tap a station to view it */
+    function drawStrip(st, view) {
+      const SW = 720, SH = 96, x0 = 64, dx = 148, y = 40;     // drawn large: the strip is shown at about half size on phones
+      const red = (!st.c.sep || st.c.sep === 'kerb' || st.c.sep === 'warna' || st.c.sep === 'etle');
+      const busCol = red ? '#E39A90' : '#BDB5AB';
+      const dist = { d250: '250 m', d500: '500 m', d1000: '1 km', d1500: '1,5 km' }[st.c.spacing] || '';
+      let o = `<rect x="0" y="0" width="${SW}" height="${SH}" fill="#FFFFFF"/>`;
+      o += `<line x1="24" y1="${y}" x2="${SW - 24}" y2="${y}" stroke="#E5E0D8" stroke-width="14" stroke-linecap="round"/>`;
+      STRIP.forEach((g, i) => {
+        const a = st.st.align[i], x1 = Math.max(24, x0 + dx * i - dx / 2), x2 = Math.min(SW - 24, x0 + dx * i + dx / 2);
+        if (a === 'B') o += `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="${busCol}" stroke-width="14"/>`;
+        if (a === 'C') o += `<line x1="${x1}" y1="${y - 8}" x2="${x2}" y2="${y - 8}" stroke="${busCol}" stroke-width="9"/>`;
+        if (a === 'D') o += `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="#BDB5AB" stroke-width="14" stroke-dasharray="14 8"/>`;
+      });
+      if (dist) for (let i = 0; i < 4; i++) o += `<text x="${x0 + dx * i + dx / 2}" y="${y - 18}" font-size="19" fill="#5E5850" text-anchor="middle" font-weight="600">${dist}</text>`;
+      STRIP.forEach((g, i) => {
+        const cx = x0 + dx * i, on = i === view, same = STRIP[view] === g;
+        o += `<g data-i="${i}" style="cursor:pointer"><rect x="${cx - 60}" y="0" width="120" height="${SH}" fill="transparent"/>` +
+             `<circle cx="${cx}" cy="${y}" r="${on ? 20 : 16}" fill="${on ? '#00A651' : same ? '#DDF3E6' : '#FFFFFF'}" stroke="#00A651" stroke-width="4"/>` +
+             `<text x="${cx}" y="${y + 7}" font-size="19" font-weight="700" text-anchor="middle" fill="${on ? '#FFFFFF' : '#007A3D'}">${i + 1}</text>` +
+             `<text x="${cx}" y="${SH - 8}" font-size="21" font-weight="${on ? 700 : 500}" text-anchor="middle" fill="${on ? '#007A3D' : '#5E5850'}">${GROUPS[g].name}</text></g>`;
+      });
+      return o;
+    }
+
+    /* ============================================================
+       6. DATA COLLECTION (Google Apps Script, prepared)
+       ============================================================ */
+
+    const QUEUE_KEY = 'brtg-koridor-queue';
+    const newSession = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'S' + Date.now() + Math.random().toString(16).slice(2);
+
+    function buildPayload(st, r, warns) {
+      const answers = {};
+      IDX.forEach(i => { answers['align_' + (i + 1)] = st.st.align[i] || ''; answers['pass_' + (i + 1)] = st.st.pass[i] || ''; answers['bike_' + (i + 1)] = st.st.bike[i] || ''; });
+      CORRIDOR_Q.filter(q => q.kind === 'c').forEach(q => { answers[q.id] = isSkipped(q, st) ? 'skip' : (st.c[q.id] || ''); });
+      GROUP_Q.forEach(q => GKEYS.forEach(g => { answers[q.id + '_' + g] = isSkipped(q, st) ? 'skip' : (st.g[g][q.id] || ''); }));
+      return {
+        game: 'koridor',
+        version: CONFIG.VERSION,
+        event: CONFIG.EVENT_ID,
+        session: st.session,
+        timestamp: new Date().toISOString(),
+        answers,
+        points: r.pts,
+        total: r.total,
+        max: MAX_TOTAL,
+        percent: r.pct,
+        basics: r.basics.map(b => b.value),
+        isBRT: r.isBRT,
+        tier: r.tier.cls,
+        warnings: warns.map(x => x.code)
+      };
+    }
+    function readQueue() { try { return JSON.parse(localStorage.getItem(QUEUE_KEY)) || []; } catch (e) { return []; } }
+    function writeQueue(q) { try { localStorage.setItem(QUEUE_KEY, JSON.stringify(q)); } catch (e) { /* storage unavailable */ } }
+    function send(payload) {
+      return fetch(CONFIG.SCRIPT_URL, {
+        method: 'POST', mode: 'no-cors', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },   // plain text avoids a CORS preflight on Apps Script
+        body: JSON.stringify(payload)
+      });
+    }
+    function submit(payload) {
+      window.BRTG_LAST = payload;
+      if (!CONFIG.SCRIPT_URL) { console.info('[brtg] SCRIPT_URL is empty, result not sent:', payload); return; }
+      send(payload).catch(() => { const q = readQueue(); q.push(payload); writeQueue(q); });
+    }
+    function flushQueue() {
+      if (!CONFIG.SCRIPT_URL) return;
+      const q = readQueue();
+      if (!q.length) return;
+      writeQueue([]);
+      q.forEach(p => send(p).catch(() => { const r = readQueue(); r.push(p); writeQueue(r); }));
+    }
+
+    /* ============================================================
+       7. GAME FLOW
+       ============================================================ */
+
+    const $ = id => document.getElementById(id);
+    function updateStickyTop() {
+      const nav = document.querySelector('nav');
+      let top = 0;
+      if (nav) {
+        const pos = getComputedStyle(nav).position;
+        if (pos === 'sticky' || pos === 'fixed') top = Math.max(0, Math.round(nav.getBoundingClientRect().bottom));
+      }
+      $('brtg').style.setProperty('--brtg-sticky-top', top + 'px');
+    }
+    updateStickyTop();
+    window.addEventListener('resize', updateStickyTop);
+    window.addEventListener('scroll', updateStickyTop, { passive: true });
+    new MutationObserver(updateStickyTop).observe(document.body, { childList: true, subtree: true });
+    let state, idx, view = 2;      // view = index of the station shown in the street drawing (0–4)
+
+    const pages = () => ALL_Q.filter(q => !isSkipped(q, state));
+
+    function reset() {
+      const g0 = () => ({ dock: null, cross: null });
+      state = { session: newSession(), st: { align: [null, null, null, null, null], pass: [null, null, null, null, null], bike: [null, null, null, null, null] },
+                c: { sep: null, fare: null, spacing: null },
+                g: { sepi: g0(), sedang: g0(), ramai: g0() } };
+      idx = 0; view = 2;
+    }
+
+    function paintAll(stripId, svgId, capId) {
+      const strip = $(stripId);
+      strip.setAttribute('viewBox', '0 0 720 96');
+      strip.innerHTML = drawStrip(state, view);
+      strip.querySelectorAll('[data-i]').forEach(n => n.addEventListener('click', () => {
+        view = +n.dataset.i;
+        if (!$('brtg-play').hidden) renderQuestion(false); else paintAll(stripId, svgId, capId);
+      }));
+      const s = ss(state, view), g = STRIP[view];
+      paint(svgId, s);
+      if (capId) $(capId).textContent = 'Halte ' + (view + 1) + ' (' + GROUPS[g].pax + ', dilewati ' + STATIONS[view].total + ' bus/jam, dilayani ' + STATIONS[view].stop + ' bus/jam)';
+    }
+
+    function show(section) {
+      ['brtg-start', 'brtg-play', 'brtg-result'].forEach(id => { $(id).hidden = id !== section; });
+      $('brtg').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function answered(q) {
+      if (q.kind === 's') return IDX.every(i => !!state.st[q.id][i] || (q.id === 'pass' && !hasLane(state.st.align[i])));
+      if (q.kind === 'c') return !!state.c[q.id];
+      return GKEYS.every(g => !!state.g[g][q.id]);
+    }
+
+    function renderQuestion(navigated = true) {
+      const keepY = window.scrollY;
+      renderQuestionInner(navigated);
+      if (!navigated) window.scrollTo(0, keepY);     // picking an answer must not move the page
+    }
+
+    // one bordered card with a header and a row of compact choice buttons
+    function choiceRow(head, sub, opts, isOn, onPick, highlighted, onFocus) {
+      const row = document.createElement('div');
+      row.className = 'brtg-grp' + (highlighted ? ' is-viewed' : '');
+      row.innerHTML = head + (sub ? `<small>${sub}</small>` : '');
+      const seg = document.createElement('div');
+      seg.className = 'brtg-seg'; seg.setAttribute('role', 'radiogroup');
+      opts.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.setAttribute('role', 'radio');
+        b.setAttribute('aria-checked', String(isOn(opt)));
+        b.textContent = opt.short;
+        b.addEventListener('click', () => onPick(opt));
+        seg.appendChild(b);
+      });
+      row.appendChild(seg);
+      row.addEventListener('click', e => { if (!e.target.closest('button')) onFocus(); });
+      return row;
+    }
+    const legend = q => `<ul class="brtg-legend">${q.options.map(o => `<li><strong>${o.label}:</strong> ${o.desc}</li>`).join('')}</ul>`;
+
+    function renderQuestionInner(navigated) {
+      const qs = pages();
+      if (idx > qs.length - 1) idx = qs.length - 1;
+      const q = qs[idx];
+      if (navigated) {
+        $('brtg-step').textContent = 'Pertanyaan ' + (idx + 1) + ' dari ' + qs.length;
+        $('brtg-scntag').textContent = q.kind === 's' ? 'Per halte' : q.kind === 'c' ? 'Seluruh koridor' : 'Per kelompok halte';
+        $('brtg-barfill').style.width = (idx / qs.length * 100) + '%';
+      }
+      $('brtg-qtitle').textContent = q.title;
+      $('brtg-qctx').textContent = q.ctx(state);
+      const fig = $('brtg-qfig');
+      fig.hidden = !q.fig;
+      fig.innerHTML = q.fig ? q.fig() : '';
+
+      const box = $('brtg-options');
+      box.innerHTML = '';
+      if (q.kind === 'c') {
+        box.className = 'brtg-options';
+        q.options.forEach(opt => {
+          const b = document.createElement('button');
+          b.type = 'button'; b.className = 'brtg-opt'; b.setAttribute('role', 'radio');
+          b.setAttribute('aria-checked', String(state.c[q.id] === opt.id));
+          b.innerHTML = `<strong>${opt.label}</strong><small>${opt.desc}</small>`;
+          b.addEventListener('click', () => { state.c[q.id] = opt.id; renderQuestion(false); });
+          box.appendChild(b);
+        });
+      } else if (q.kind === 's') {
+        box.className = 'brtg-groups';
+        box.innerHTML = legend(q);
+        const arr = state.st[q.id];
+        const usable = i => q.id !== 'pass' || hasLane(state.st.align[i]);
+        box.appendChild(choiceRow('<div class="brtg-grphead"><strong>Samakan semua halte</strong></div>', '',
+          q.options, opt => IDX.filter(usable).every(i => arr[i] === opt.id),
+          opt => { IDX.forEach(i => { if (usable(i)) arr[i] = opt.id; }); renderQuestion(false); }, false, () => {}));
+        IDX.forEach(i => {
+          const g = STRIP[i], T = STATIONS[i];
+          const sub = q.id === 'pass'
+            ? (usable(i) ? T.total + ' bus/jam lewat, ' + T.stop + ' berhenti' + (T.total > T.stop ? ' (' + (T.total - T.stop) + ' ekspres tidak berhenti)' : '') : 'Tanpa lajur bus, tidak perlu dipilih.')
+            : '';
+          const row = choiceRow(`<div class="brtg-grphead"><strong>Halte ${i + 1}</strong><span class="brtg-tag">${GROUPS[g].name}</span></div>`, sub,
+            q.options, opt => arr[i] === opt.id,
+            opt => { arr[i] = opt.id; view = i; renderQuestion(false); },
+            i === view, () => { view = i; renderQuestion(false); });
+          if (!usable(i)) row.querySelectorAll('button').forEach(b => { b.disabled = true; });
+          box.appendChild(row);
+        });
+      } else {
+        box.className = 'brtg-groups';
+        box.innerHTML = legend(q);
+        GKEYS.forEach(g => {
+          box.appendChild(choiceRow(`<div class="brtg-grphead"><strong>${stationLabel(g)}</strong><span class="brtg-tag">${GROUPS[g].name}</span></div>`,
+            groupStops(g),
+            q.options, opt => state.g[g][q.id] === opt.id,
+            opt => { state.g[g][q.id] = opt.id; if (STRIP[view] !== g) view = stationsOf(g)[0]; renderQuestion(false); },
+            STRIP[view] === g, () => { view = stationsOf(g)[0]; renderQuestion(false); }));
+        });
+      }
+
+      $('brtg-next').disabled = !answered(q);
+      $('brtg-next').textContent = idx === qs.length - 1 ? 'Lihat hasil' : 'Lanjut';
+      paintAll('brtg-strip', 'brtg-svg', 'brtg-caption');
+    }
+
+    function renderResult() {
+      const r = evaluate(state);
+      const warns = warnings(state);
+
+      const tierBox = $('brtg-tier');
+      tierBox.className = 'brtg-tier brtg-tier--' + r.tier.cls;
+      const fmt = v => String(v).replace('.', ',');
+      tierBox.innerHTML = `<p class="brtg-tiername">${r.tier.name}</p>` +
+        `<p class="brtg-pts">${r.pct}% (${fmt(r.total)}/${MAX_TOTAL} poin)</p>` +
+        `<ul class="brtg-basics">${r.basics.map(b => `<li>${b.ok ? '✓' : '✗'} ${b.label}: ${fmt(b.value)} (minimum ${b.min})</li>`).join('')}</ul>` +
+        `<p class="brtg-note">${r.isBRT
+          ? 'Rancanganmu memenuhi syarat BRT Basics. Peringkat: Dasar di bawah 55%, Perunggu 55%, Perak 70%, Emas 85%.'
+          : 'Rancanganmu belum memenuhi syarat BRT Basics, jadi belum bisa disebut BRT.'}</p>` +
+        `<p class="brtg-note">Tunjukkan layar ini ke petugas booth untuk mengambil hadiahmu.</p>`;
+
+      view = 2;
+      paintAll('brtg-strip-result', 'brtg-svg-result', 'brtg-caption-result');
+
+      $('brtg-warnbox').innerHTML = warns.length
+        ? `<p class="brtg-lead">Catatan ini menunjukkan bagian rancangan yang tidak seimbang dengan kebutuhan halte. Ada yang terlalu sederhana untuk jumlah penumpang dan bus, ada juga yang berlebihan sehingga memakan ruang jalan dan biaya tanpa manfaat berarti. Catatan tidak mengubah skor.</p>` +
+          `<ul class="brtg-warns">${warns.map(w => `<li class="brtg-warn"><strong>! ${w.title}</strong>${w.text}</li>`).join('')}</ul>`
+        : `<p class="brtg-okmsg">Rancanganmu seimbang dengan kebutuhan setiap halte. Tidak ada catatan.</p>`;
+
+      const fmtp = v => String(v).replace('.', ',');
+      let html = '';
+      CORRIDOR_Q.forEach(q => {
+        const p = r.pts[q.id];
+        if (q.kind === 's') {
+          const allBest = state.st.align.every(a => q.bestIds().includes(a));
+          const m = p === 0 ? 'no' : allBest ? 'ok' : 'mid';
+          html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>${q.short}</span><span>${fmtp(p)}/${q.max}</span></div>` +
+            `<p><strong>Jawabanmu:</strong> ${IDX.map(i => 'Halte ' + (i + 1) + ' ' + getOpt(q, state.st.align[i]).short.toLowerCase()).join(', ')}.</p>` +
+            [...new Set(state.st.align)].map(a => `<p>${getOpt(q, a).label}: ${getOpt(q, a).why()}</p>`).join('') +
+            (allBest ? '' : `<p class="brtg-best"><strong>Pilihan terbaik:</strong> ${q.best()}</p>`) + `</li>`;
+          return;
+        }
+        if (isSkipped(q, state)) {
+          html += `<li class="brtg-row brtg-row--no"><div class="brtg-rowhead"><span>${q.short}</span><span>0/${q.max}</span></div><p>Tanpa lajur khusus di semua halte, pertanyaan ini tidak berlaku.</p></li>`;
+          return;
+        }
+        const opt = getOpt(q, state.c[q.id]), inBest = q.bestIds().includes(opt.id);
+        const m = p === 0 ? 'no' : (inBest && p === q.max) ? 'ok' : 'mid';
+        const shareNote = (q.id === 'sep' && laneShare(state) < 1)
+          ? `<p>Hanya ${Math.round(laneShare(state) * 100)}% koridor yang punya lajur bus, jadi nilai pemisah ikut berkurang.</p>` : '';
+        html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>${q.short}</span><span>${fmtp(p)}/${q.max}</span></div>
+          <p><strong>Jawabanmu:</strong> ${opt.label}</p><p>${opt.why()}</p>${shareNote}
+          ${inBest ? '' : `<p class="brtg-best"><strong>Pilihan terbaik:</strong> ${q.best()}</p>`}</li>`;
+      });
+      {
+        const p = r.pts.demand, m = p ? 'ok' : 'no';
+        html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>Profil permintaan</span><span>${p}/${DEMAND_MAX}</span></div>` +
+          `<p>Dinilai otomatis: apakah segmen tersibuk (Halte 3) punya lajur khusus bus.</p>` +
+          `<p>${p ? 'Halte 3 punya lajur khusus, jadi koridor melayani bagian yang paling banyak penumpangnya (2/2).' : 'Halte 3 tidak punya lajur khusus, padahal di situlah penumpang paling banyak (0/2).'}</p></li>`;
+      }
+      if (isSkipped(PASS_Q, state)) {
+        html += `<li class="brtg-row brtg-row--no"><div class="brtg-rowhead"><span>${PASS_Q.short}</span><span>0/${PASS_Q.max}</span></div><p>Tanpa lajur khusus di semua halte, pertanyaan ini tidak berlaku.</p></li>`;
+      } else {
+        const p = r.pts.pass;
+        const allBest = IDX.every(i => !hasLane(state.st.align[i]) || PASS_Q.bestIds(i).includes(state.st.pass[i]));
+        const m = p === 0 ? 'no' : (allBest && p === PASS_Q.max) ? 'ok' : 'mid';
+        html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>${PASS_Q.short}</span><span>${fmtp(p)}/${PASS_Q.max}</span></div>` +
+          `<p>Dirata-rata dari kelima halte.</p>` +
+          IDX.map(i => {
+            const sI = ss(state, i), lane = hasLane(sI.align);
+            const opt = lane ? getOpt(PASS_Q, sI.pass) : null, inBest = lane && PASS_Q.bestIds(i).includes(sI.pass);
+            return `<div class="brtg-sub"><p><strong>Halte ${i + 1}:</strong> ${lane ? opt.label : 'tanpa lajur bus'}</p><p>${PASS_Q.why(sI, i)}</p>` +
+              (lane && !inBest ? `<p class="brtg-best"><strong>Pilihan terbaik:</strong> ${PASS_Q.best(i)}</p>` : '') + `</div>`;
+          }).join('') + `</li>`;
+      }
+      GROUP_Q.forEach(q => {
+        const p = r.pts[q.id];
+        if (isSkipped(q, state)) {
+          html += `<li class="brtg-row brtg-row--no"><div class="brtg-rowhead"><span>${q.short}</span><span>0/${q.max}</span></div><p>Tanpa lajur khusus di semua halte, pertanyaan ini tidak berlaku.</p></li>`;
+          return;
+        }
+        const allBest = GKEYS.every(g => q.bestIds(g).includes(state.g[g][q.id]));
+        const m = p === 0 ? 'no' : (allBest && p === q.max) ? 'ok' : 'mid';
+        html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>${q.short}</span><span>${fmtp(p)}/${q.max}</span></div>` +
+          GKEYS.map(g => {
+            const s = ss(state, stationsOf(g)[0]), opt = getOpt(q, s[q.id]), inBest = q.bestIds(g).includes(opt.id);
+            const noLane = q.id === 'dock' && stationsOf(g).every(i => !hasLane(state.st.align[i]));
+            const why = noLane ? 'Halte ini tidak punya lajur bus, jadi tidak dinilai.' : (q.why ? q.why(s, g) : '');
+            return `<div class="brtg-sub"><p><strong>${stationLabel(g)} (${GROUPS[g].name.toLowerCase()}):</strong> ${opt.label}</p>` +
+              `<p>${why}</p>${inBest || noLane ? '' : `<p class="brtg-best"><strong>Pilihan terbaik:</strong> ${q.best(g)}</p>`}</div>`;
+          }).join('') + `</li>`;
+      });
+      {
+        const p = r.pts.bike;
+        const allBest = IDX.every(i => BIKE_Q.bestIds().includes(state.st.bike[i]));
+        const m = p === 0 ? 'no' : (allBest && p === BIKE_Q.max) ? 'ok' : 'mid';
+        html += `<li class="brtg-row brtg-row--${m}"><div class="brtg-rowhead"><span>${BIKE_Q.short}</span><span>${fmtp(p)}/${BIKE_Q.max}</span></div>` +
+          `<p>Dirata-rata dari kelima halte.</p>` +
+          IDX.map(i => {
+            const sI = ss(state, i), opt = getOpt(BIKE_Q, sI.bike), inBest = BIKE_Q.bestIds().includes(opt.id);
+            return `<div class="brtg-sub"><p><strong>Halte ${i + 1}:</strong> ${opt.label}</p><p>${BIKE_Q.why(sI)}</p>` +
+              (inBest ? '' : `<p class="brtg-best"><strong>Pilihan terbaik:</strong> ${BIKE_Q.best()}</p>`) + `</div>`;
+          }).join('') + `</li>`;
+      }
+      $('brtg-rows').innerHTML = html;
+
+      submit(buildPayload(state, r, warns));
+      show('brtg-result');
+    }
+
+    $('brtg-begin').addEventListener('click', () => { idx = 0; show('brtg-play'); renderQuestion(); });
+    $('brtg-next').addEventListener('click', () => {
+      const qs = pages();
+      if (idx < qs.length - 1) { idx++; renderQuestion(); $('brtg').scrollIntoView({ behavior: 'smooth' }); }
+      else renderResult();
+    });
+    $('brtg-back').addEventListener('click', () => {
+      if (idx === 0) { show('brtg-start'); return; }
+      idx--; renderQuestion();
+    });
+    $('brtg-again').addEventListener('click', () => { reset(); paintAll('brtg-strip-start', 'brtg-svg-start', null); show('brtg-start'); });
+
+    reset();
+    paintAll('brtg-strip-start', 'brtg-svg-start', null);
+    flushQueue();
+    window.addEventListener('online', flushQueue);     // send results saved while the booth was offline
+  })();
+  </script>
+</body>
+</html>
