@@ -918,6 +918,10 @@ footer {
   scroll-margin-top: 80px;
 }
 
+.toc-anchor {
+  scroll-margin-top: 96px;
+}
+
 .toc-section .section-title {
   margin-bottom: 24px;
 }
