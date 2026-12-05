@@ -4922,6 +4922,36 @@ tr:nth-child(even) {
   color: var(--brand-green-dark);
 }
 
+.glossary-list {
+  margin: 8px 0 0;
+  display: grid;
+  gap: 12px;
+}
+
+.glossary-item {
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 12px;
+}
+
+.glossary-item dt {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 3px;
+}
+
+.glossary-item dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-mid);
+}
+
+.article-glossary {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
 .article-sources .article-sources-note {
   font-size: 13px;
   color: var(--text-soft);
