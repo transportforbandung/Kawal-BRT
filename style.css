@@ -946,10 +946,6 @@ footer {
   transform: translateY(-1px);
 }
 
-.toc-item.is-opinion {
-  border-left: 3px solid var(--accent-blue);
-}
-
 .toc-item.is-opinion:hover,
 .toc-item.is-opinion:focus-visible {
   border-color: var(--accent-blue);
@@ -4880,11 +4876,6 @@ tr:nth-child(even) {
 
 .section-label.is-opinion {
   color: var(--accent-blue);
-}
-
-.article-section.is-opinion .section-title {
-  border-left: 4px solid var(--accent-blue);
-  padding-left: 16px;
 }
 
 .opinion-banner {

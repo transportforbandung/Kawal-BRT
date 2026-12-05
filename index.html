@@ -61,6 +61,11 @@
   <!-- ── Header (loaded from header.html) ── -->
   <div data-include="header.html"></div>
 
+  <!-- Reading progress bar -->
+  <div class="article-progress" aria-hidden="true">
+    <div class="article-progress-bar" data-article-progress></div>
+  </div>
+
   <!-- HERO-->
   <div class="hero">
     <div class="hero-inner">
@@ -201,7 +206,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="about-section" id="Tentang">
+  <section data-reading-section class="about-section" id="Tentang">
     <div class="container">
       <div class="about-grid">
         <div class="about-text">
@@ -278,7 +283,7 @@
   </section>
 
   <!-- WHY BRT -->
-  <section class="why-section" id="Mengapa-BRT">
+  <section data-reading-section class="why-section" id="Mengapa-BRT">
     <div class="container">
       <div class="section-label">Mengapa BRT Dibutuhkan?</div>
       <h2 class="section-title">Kondisi saat ini tidak bisa dibiarkan</h2>
@@ -404,7 +409,7 @@
   </section>
 
   <!-- ON-CORRIDOR -->
-  <section class="scope-section" id="Halte-dan-Jalur-Khusus">
+  <section data-reading-section class="scope-section" id="Halte-dan-Jalur-Khusus">
     <div class="container">
       <div class="section-label">Halte dan Jalur Khusus</div>
       <h2 class="section-title">Bagaimana bentuk infrastruktur halte dan jalur khusus BRT nantinya?</h2>
@@ -766,7 +771,7 @@
   </section>
 
   <!-- OFF-CORRIDOR -->
-  <section class="service-section" id="Off-Corridor">
+  <section data-reading-section class="service-section" id="Off-Corridor">
     <div class="container">
       <div class="section-label">Perhentian <em>Off-Corridor</em> dan <em>End Station</em></div>
       <h2 class="section-title">Rute bus BRT tidak hanya berjalan di dalam koridor</h2>
@@ -971,7 +976,7 @@
   </section>
 
   <!-- ROUTES -->
-  <section class="routes-section" id="Rute">
+  <section data-reading-section class="routes-section" id="Rute">
     <div class="container">
       <div class="section-label">Rute</div>
       <h2 class="section-title">18 rute BRT dan 27 rute <i>feeder</i> direncanakan untuk Cekungan Bandung</h2>
@@ -1337,7 +1342,7 @@
   </section>
 
   <!-- STOP MAP -->
-  <section class="map-section" id="Peta">
+  <section data-reading-section class="map-section" id="Peta">
     <div class="container">
       <div class="section-label">Peta Rute dan Sebaran Halte</div>
       <h2 class="section-title">Peta Rute Bus, Lokasi Perhentian <span class="italic-term">On-Corridor</span>, <span
@@ -1522,7 +1527,7 @@
   </section>
 
   <!-- BUS SPECS -->
-  <section class="busspec-section" id="Spesifikasi-Bus">
+  <section data-reading-section class="busspec-section" id="Spesifikasi-Bus">
     <div class="container">
       <div class="section-label">Armada Bus</div>
       <h2 class="section-title">Spesifikasi bus dan jadwal operasional</h2>
@@ -1647,7 +1652,7 @@
   </section>
 
   <!-- INFRASTRUCTURE -->
-  <section class="infra-section" id="Depo">
+  <section data-reading-section class="infra-section" id="Depo">
     <div class="container">
       <div class="section-label">Infrastruktur Pendukung</div>
       <h2 class="section-title">Depo BRT</h2>
@@ -1950,7 +1955,7 @@
   </section>
 
   <!-- GOVERNANCE -->
-  <section class="gov-section" id="Pemangku-Kepentingan">
+  <section data-reading-section class="gov-section" id="Pemangku-Kepentingan">
     <div class="container">
       <div class="section-label">Siapa yang Bertanggung Jawab?</div>
       <h2 class="section-title">Tata kelola program: dari pusat hingga kota</h2>
@@ -2228,7 +2233,7 @@
   </section>
 
   <!-- FUNDING -->
-  <section class="funding-section" id="Pendanaan">
+  <section data-reading-section class="funding-section" id="Pendanaan">
     <div class="container">
       <div class="section-label">Pendanaan</div>
       <h2 class="section-title">Dari mana dana untuk membangun dan menjalankan BRT?</h2>
@@ -2298,7 +2303,7 @@
   </section>
 
   <!-- SOCIAL ISSUES -->
-  <section class="social-section" id="Isu-Sosial">
+  <section data-reading-section class="social-section" id="Isu-Sosial">
     <div class="container">
       <div class="section-label">Isu Sosial</div>
       <h2 class="section-title">Dampak proyek terhadap masyarakat</h2>
@@ -2402,7 +2407,7 @@
   </section>
 
   <!-- PROJECT STATUS -->
-  <section style="background:var(--white);padding:80px 20px;" id="Status">
+  <section data-reading-section style="background:var(--white);padding:80px 20px;" id="Status">
     <div class="container">
       <div class="section-label">Status Proyek</div>
       <h2 class="section-title">Seberapa jauh proyek ini sudah berjalan?</h2>
@@ -2695,7 +2700,7 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
   </section>
 
   <!-- FAQ -->
-  <section class="faq-section" id="FAQ">
+  <section data-reading-section class="faq-section" id="FAQ">
     <div class="container">
       <div class="faq-layout">
         <div>
@@ -2846,6 +2851,12 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
   </section>-->
 
   <!-- ── Footer (loaded from footer.html) ── -->
+  <!-- Floating section quick-nav -->
+  <div class="article-fab" data-article-fab hidden>
+    <span class="article-fab-current" data-article-current></span>
+    <a href="#Daftar-Isi" class="article-fab-btn" aria-label="Kembali ke Daftar Isi">Daftar Isi &uarr;</a>
+  </div>
+
   <div data-include="footer.html"></div>
 
   <!-- ── Scripts ── -->

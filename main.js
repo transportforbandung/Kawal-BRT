@@ -247,7 +247,7 @@ function initArticleReadingUI() {
   const progressBar = document.querySelector('[data-article-progress]');
   const fab = document.querySelector('[data-article-fab]');
   const fabCurrent = document.querySelector('[data-article-current]');
-  const sections = [...document.querySelectorAll('.article-section[id]')];
+  const sections = [...document.querySelectorAll('.article-section[id], [data-reading-section]')];
   const tocSection = document.getElementById('Daftar-Isi');
 
   if ((!progressBar && !fab) || !sections.length) return;
@@ -291,6 +291,7 @@ function initArticleReadingUI() {
         }
         const label =
           tocLabels.get(active.id) ||
+          active.querySelector('.section-label')?.textContent.trim() ||
           active.querySelector('.section-title')?.textContent.trim() ||
           '';
         fabCurrent.textContent = label;

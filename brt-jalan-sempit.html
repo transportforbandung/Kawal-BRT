@@ -50,6 +50,11 @@
 <!-- ── Header (loaded from header.html) ── -->
 <div data-include="header.html"></div>
 
+  <!-- Reading progress bar -->
+  <div class="article-progress" aria-hidden="true">
+    <div class="article-progress-bar" data-article-progress></div>
+  </div>
+
 <!-- ── Breadcrumb ── -->
 <div class="breadcrumb">
   <a href="index.html">Beranda</a>
@@ -75,7 +80,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════
      S1: Masalah yang Sudah Lama Ada
      ═══════════════════════════════════════════════════════════════════ -->
-<section class="occupation-section">
+<section data-reading-section class="occupation-section">
   <div class="container">
     <div class="section-label">Masalah yang Sudah Lama Ada</div>
 
@@ -153,7 +158,7 @@
 </section>
 
 <!-- S2: Sebelum & Sesudah -->
-<section class="before-after-section">
+<section data-reading-section class="before-after-section">
   <div class="container">
     <div class="section-label">Sebelum &amp; Sesudah</div>
     <h2 class="section-title">Apa yang berubah dan apa yang tidak</h2>
@@ -245,7 +250,7 @@
 </section>
 
 <!-- S3: Proses Penertiban -->
-<section class="reclaim-section">
+<section data-reading-section class="reclaim-section">
   <div class="container">
     <div class="section-label">Proses Penertiban</div>
     <h2 class="section-title">Bagaimana ruang jalan dikembalikan?</h2>
@@ -284,7 +289,7 @@
 </section>
 
 <!-- S4: Desain Teknis Koridor -->
-<section class="lane-types-section">
+<section data-reading-section class="lane-types-section">
   <div class="container">
     <div class="section-label">Desain Teknis Koridor</div>
     <h2 class="section-title">Koridor BRT dirancang untuk jalan yang ada, dengan dua konfigurasi berbeda</h2>
@@ -366,7 +371,7 @@
 </section>
 
 <!-- S5: Kapasitas Jalan -->
-<section style="background:var(--white);padding:72px 20px;">
+<section data-reading-section style="background:var(--white);padding:72px 20px;">
   <div class="container">
     <div class="section-label">Kapasitas Jalan</div>
     <h2 class="section-title" style="max-width:700px;">Apa yang terjadi pada kapasitas jalan ketika BRT beroperasi?</h2>
@@ -501,7 +506,7 @@
 </section>
 
 <!-- S6: Konsistensi -->
-<section style="background:var(--warm-cream);padding:72px 20px;">
+<section data-reading-section style="background:var(--warm-cream);padding:72px 20px;">
   <div class="container">
     <div class="section-label">Konsistensi</div>
     <h2 class="section-title" style="max-width:700px;">Jalur khusus memungkinkan bus datang tepat waktu, andal, dan konsisten</h2>
@@ -554,7 +559,7 @@
 </section>
 
 <!-- S6.5: Strategi Push-and-Pull -->
-<section style="background:var(--white);padding:72px 20px;">
+<section data-reading-section style="background:var(--white);padding:72px 20px;">
   <div class="container">
     <div class="section-label">Strategi Kebijakan</div>
     <h2 class="section-title" style="max-width:760px;">Satu lajur untuk BRT bukanlah kerugian, melainkan bagian dari strategi <em>push-and-pull</em> untuk kepentingan bersama</h2>
@@ -634,7 +639,7 @@
 </section>
 
 <!-- S7: Mitos & Fakta -->
-<section class="myths-section">
+<section data-reading-section class="myths-section">
   <div class="container">
     <div class="section-label">Mitos &amp; Fakta</div>
     <h2 class="section-title" style="margin-bottom:32px;">Argumen yang sering muncul</h2>
@@ -684,7 +689,7 @@
 </section>
 
 <!-- S8: Penutup -->
-<section style="background:var(--warm-cream);padding:72px 20px;">
+<section data-reading-section style="background:var(--warm-cream);padding:72px 20px;">
   <div class="container">
     <div class="section-label">Penutup</div>
     <h2 class="section-title" style="margin-bottom:36px;">Hal-hal yang harus diantisipasi dan dipantau</h2>
@@ -722,6 +727,12 @@
 </div>
 
 <!-- ── Footer (loaded from footer.html) ── -->
+  <!-- Floating section quick-nav -->
+  <div class="article-fab" data-article-fab hidden>
+    <span class="article-fab-current" data-article-current></span>
+    <a href="#" class="article-fab-btn" aria-label="Kembali ke atas">Ke atas &uarr;</a>
+  </div>
+
 <div data-include="footer.html"></div>
 
 <!-- ── Scripts ── -->

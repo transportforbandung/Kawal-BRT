@@ -54,6 +54,11 @@
   <!-- ── Header ── -->
   <div data-include="header.html"></div>
 
+  <!-- Reading progress bar -->
+  <div class="article-progress" aria-hidden="true">
+    <div class="article-progress-bar" data-article-progress></div>
+  </div>
+
   <!-- BREADCRUMB -->
   <div class="breadcrumb">
     <a href="index.html">KawalBRT</a>
@@ -76,7 +81,7 @@
   </div>
 
   <!-- SECTION 1: Transjakarta asal-usul -->
-  <section style="background:var(--white);padding:64px 20px;">
+  <section data-reading-section style="background:var(--white);padding:64px 20px;">
     <div class="container" style="max-width:860px;">
 
       <div class="section-label">Asal-Usul Perbedaan</div>
@@ -137,7 +142,7 @@
   </section>
 
   <!-- SECTION 2: Bagaimana ITDP mendefinisikan BRT -->
-  <section style="background:var(--warm-cream);padding:64px 20px;">
+  <section data-reading-section style="background:var(--warm-cream);padding:64px 20px;">
     <div class="container" style="max-width:860px;">
 
       <div class="section-label">Standar Internasional</div>
@@ -168,7 +173,7 @@
   </section>
 
   <!-- SECTION 3: Perbandingan langsung -->
-  <section style="background:var(--white);padding:64px 20px;">
+  <section data-reading-section style="background:var(--white);padding:64px 20px;">
     <div class="container" style="max-width:860px;">
 
       <div class="section-label">Perbandingan Sistem</div>
@@ -220,7 +225,7 @@
   </section>
 
   <!-- SECTION 4: Mengapa direct service bukan masalah -->
-  <section style="background:var(--warm-cream);padding:64px 20px;">
+  <section data-reading-section style="background:var(--warm-cream);padding:64px 20px;">
     <div class="container" style="max-width:860px;">
 
       <div class="section-label">Inti Persoalan</div>
@@ -283,6 +288,12 @@
 </div>
 
   <!-- ── Footer ── -->
+  <!-- Floating section quick-nav -->
+  <div class="article-fab" data-article-fab hidden>
+    <span class="article-fab-current" data-article-current></span>
+    <a href="#" class="article-fab-btn" aria-label="Kembali ke atas">Ke atas &uarr;</a>
+  </div>
+
   <div data-include="footer.html"></div>
 
   <script src="main.js"></script>
