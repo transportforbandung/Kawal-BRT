@@ -39,21 +39,26 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-E4RECYBVH3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E4RECYBVH3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-E4RECYBVH3');
-</script>
+    gtag('config', 'G-E4RECYBVH3');
+  </script>
+</head>
 
 <body>
 
   <!-- ── Header ── -->
   <div data-include="header.html"></div>
+
+  <!-- Reading progress bar -->
+  <div class="article-progress" aria-hidden="true">
+    <div class="article-progress-bar" data-article-progress></div>
+  </div>
 
   <!-- BREADCRUMB -->
   <div class="breadcrumb">
@@ -120,13 +125,13 @@
           <span class="toc-num">08</span>
           <span class="toc-text"><span class="toc-name">Yang perlu kita kawal</span><span class="toc-desc">Hal-hal yang perlu dipantau bersama</span></span>
         </a>
-        <a class="toc-item" href="#mengapa-kami-mendorong-lebih-banyak-jalur-dan-halte-median">
+        <a class="toc-item is-opinion" href="#mengapa-kami-mendorong-lebih-banyak-jalur-dan-halte-median">
           <span class="toc-num">09</span>
-          <span class="toc-text"><span class="toc-name">Opini: Mengapa kami mendorong lebih banyak halte median di koridor BRT</span><span class="toc-desc">Opini tentang letak jalur di beberapa ruas koridor BRT</span></span>
+          <span class="toc-text"><span class="toc-name">Mengapa kami mendorong lebih banyak halte median di koridor BRT <span class="toc-badge">Opini</span></span><span class="toc-desc">Opini tentang letak jalur di beberapa ruas koridor BRT</span></span>
         </a>
-        <a class="toc-item" href="#proyek-yang-baik-juga-harus-dikomunikasikan-dan-dikelola-dengan-baik">
+        <a class="toc-item is-opinion" href="#proyek-yang-baik-juga-harus-dikomunikasikan-dan-dikelola-dengan-baik">
           <span class="toc-num">10</span>
-          <span class="toc-text"><span class="toc-name">Opini: Proyek yang baik juga harus dikomunikasikan dan dikelola dengan baik</span><span class="toc-desc">Opini tentang komunikasi dan konstruksi</span></span>
+          <span class="toc-text"><span class="toc-name">Proyek yang baik juga harus dikomunikasikan dan dikelola dengan baik <span class="toc-badge">Opini</span></span><span class="toc-desc">Opini tentang komunikasi dan konstruksi</span></span>
         </a>
         <a class="toc-item" href="#penutup">
           <span class="toc-num">11</span>
@@ -148,14 +153,20 @@
       <div class="brt-basics" role="group" aria-label="Lima elemen dasar BRT dan nilai minimumnya">
         <div class="brt-basics-grid">
           <div class="brt-basic-card is-required">
-            <div class="brt-basic-num">1</div>
+            <div class="brt-basic-head">
+              <div class="brt-basic-num">1</div>
+              <span class="brt-basic-badge">Wajib min. 4</span>
+            </div>
             <div class="brt-basic-name">Jalur khusus</div>
             <div class="brt-basic-en">Dedicated right-of-way</div>
             <div class="brt-basic-desc">Bus melaju di jalurnya sendiri, terpisah dari kendaraan lain, idealnya dengan separator fisik.</div>
             <div class="brt-basic-meta">Maks. 7 poin, wajib minimal 4</div>
           </div>
           <div class="brt-basic-card is-required">
-            <div class="brt-basic-num">2</div>
+            <div class="brt-basic-head">
+              <div class="brt-basic-num">2</div>
+              <span class="brt-basic-badge">Wajib min. 4</span>
+            </div>
             <div class="brt-basic-name">Letak jalur</div>
             <div class="brt-basic-en">Busway alignment</div>
             <div class="brt-basic-desc">Jalur bus menempati bagian jalan dengan gangguan paling sedikit, umumnya di tengah jalan.</div>
@@ -194,22 +205,22 @@
       <p><em>BRT Standard</em> edisi 2024 juga mempertimbangkan skor sebuah koridor BRT berdasarkan konfigurasi jalurnya. Nilai akhir koridor BRT kemudian ditentukan berdasarkan persentase panjang koridor BRT yang memakai tiap konfigurasi.</p>
       <div class="article-table">
         <table class="los-table">
-          <thead><tr><th>Konfigurasi jalur BRT</th><th>Poin</th></tr></thead>
+          <thead><tr><th>Konfigurasi jalur BRT</th><th class="is-num">Poin</th></tr></thead>
           <tbody>
-            <tr><td><b>Konfigurasi <em>Tier 1</em></b></td><td></td></tr>
-            <tr><td>Jalur BRT dua arah di median jalan dua arah</td><td>7</td></tr>
-            <tr><td>Koridor khusus bus tanpa lalu lintas kendaraan lain (misalnya <em>transit mall</em>)</td><td>7</td></tr>
-            <tr><td>Jalur di tepi jalan yang bersebelahan dengan taman, sungai, atau kawasan lain dengan sedikit persimpangan</td><td>7</td></tr>
-            <tr><td>Jalur dua arah di tepi jalan satu arah</td><td>6</td></tr>
-            <tr><td><b>Konfigurasi <em>Tier 2</em></b></td><td></td></tr>
-            <tr><td>Koridor BRT terpecah ke dua jalan satu arah, dengan letak jalur BRT di tengah badan jalan</td><td>5</td></tr>
-            <tr><td>Pada jalan yang memiliki jalur cepat dan lambat, jalur BRT berada di tepi dalam jalur cepat</td><td>4</td></tr>
-            <tr><td>Pada jalan yang memiliki jalur cepat dan lambat, jalur BRT berada di tepi luar jalur lambat</td><td>3</td></tr>
-            <tr><td>Koridor BRT terpecah ke dua jalan satu arah, dengan letak jalur BRT di tepi jalan</td><td>3</td></tr>
-            <tr><td><b>Konfigurasi <em>Tier 3</em></b></td><td></td></tr>
-            <tr><td>Jalur virtual dua arah dalam satu lajur median</td><td>1</td></tr>
-            <tr><td><b>Konfigurasi Tanpa Skor</b></td><td></td></tr>
-            <tr><td>Jalur di tepi jalan dua arah</td><td>0</td></tr>
+            <tr class="los-table-group"><th colspan="2" scope="colgroup">Konfigurasi <em>Tier 1</em></th></tr>
+            <tr><td>Jalur BRT dua arah di median jalan dua arah</td><td class="is-num">7</td></tr>
+            <tr><td>Koridor khusus bus tanpa lalu lintas kendaraan lain (misalnya <em>transit mall</em>)</td><td class="is-num">7</td></tr>
+            <tr><td>Jalur di tepi jalan yang bersebelahan dengan taman, sungai, atau kawasan lain dengan sedikit persimpangan</td><td class="is-num">7</td></tr>
+            <tr><td>Jalur dua arah di tepi jalan satu arah</td><td class="is-num">6</td></tr>
+            <tr class="los-table-group"><th colspan="2" scope="colgroup">Konfigurasi <em>Tier 2</em></th></tr>
+            <tr><td>Koridor BRT terpecah ke dua jalan satu arah, dengan letak jalur BRT di tengah badan jalan</td><td class="is-num">5</td></tr>
+            <tr><td>Pada jalan yang memiliki jalur cepat dan lambat, jalur BRT berada di tepi dalam jalur cepat</td><td class="is-num">4</td></tr>
+            <tr><td>Pada jalan yang memiliki jalur cepat dan lambat, jalur BRT berada di tepi luar jalur lambat</td><td class="is-num">3</td></tr>
+            <tr><td>Koridor BRT terpecah ke dua jalan satu arah, dengan letak jalur BRT di tepi jalan</td><td class="is-num">3</td></tr>
+            <tr class="los-table-group"><th colspan="2" scope="colgroup">Konfigurasi <em>Tier 3</em></th></tr>
+            <tr><td>Jalur virtual dua arah dalam satu lajur median</td><td class="is-num">1</td></tr>
+            <tr class="los-table-group"><th colspan="2" scope="colgroup">Konfigurasi Tanpa Skor</th></tr>
+            <tr><td>Jalur di tepi jalan dua arah</td><td class="is-num">0</td></tr>
           </tbody>
         </table>
       </div>
@@ -255,74 +266,81 @@
       </figure>
       <p>Di jalan satu arah, BRT Cekungan Bandung memakai pilihan kedua dan ketiga: jalur dan halte di median pada sebagian ruas, serta di tepi jalan pada ruas lainnya. Data halte <em>on-corridor</em> mencatat sepuluh halte median berikut:</p>
       <div class="article-table">
-        <table class="los-table">
-          <thead><tr><th>Kode</th><th>Nama halte</th><th>Ruas jalan</th></tr></thead>
+        <table class="los-table is-station-index" data-carousel-table="halte-median-carousel">
+          <thead><tr><th>Kode</th><th>Nama halte</th><th>Ruas jalan</th><th class="is-action">Tata letak</th></tr></thead>
           <tbody>
-            <tr><td>BS1</td><td>Stasiun Hall</td><td>Jl. Kebon Jati</td></tr>
-            <tr><td>BS2</td><td>Pasar Baru</td><td>Jl. Otto Iskandardinata</td></tr>
-            <tr><td>BS13A</td><td>Pasar Kosambi (arah timur)</td><td>Jl. Ahmad Yani</td></tr>
-            <tr><td>BS14B</td><td>Stadion Sidolig (arah barat)</td><td>Jl. Ahmad Yani</td></tr>
-            <tr><td>BS15B</td><td>IBCC</td><td>Jl. Ahmad Yani</td></tr>
-            <tr><td>BS16</td><td>Cicadas</td><td>Jl. Ahmad Yani</td></tr>
-            <tr><td>BS29</td><td>Rajawali Timur</td><td>Jl. Rajawali Timur</td></tr>
-            <tr><td>BS30</td><td>Ciroyom</td><td>Jl. Rajawali Timur</td></tr>
-            <tr><td>BS31</td><td>Trinitas</td><td>Jl. Kebon Jati</td></tr>
-            <tr><td>BS32</td><td>RS Kebon Jati</td><td>Jl. Kebon Jati</td></tr>
+            <tr data-carousel-row="0" class="is-active"><td>BS1</td><td>Stasiun Hall</td><td>Jl. Kebon Jati</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="0">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="1"><td>BS2</td><td>Pasar Baru</td><td>Jl. Otto Iskandardinata</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="1">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="2"><td>BS13A</td><td>Pasar Kosambi (arah timur)</td><td>Jl. Ahmad Yani</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="2">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="3"><td>BS14B</td><td>Stadion Sidolig (arah barat)</td><td>Jl. Ahmad Yani</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="3">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="4"><td>BS15B</td><td>IBCC</td><td>Jl. Ahmad Yani</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="4">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="5"><td>BS16</td><td>Cicadas</td><td>Jl. Ahmad Yani</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="5">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="6"><td>BS29</td><td>Rajawali Timur</td><td>Jl. Rajawali Timur</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="6">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="7"><td>BS30</td><td>Ciroyom</td><td>Jl. Rajawali Timur</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="7">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="8"><td>BS31</td><td>Trinitas</td><td>Jl. Kebon Jati</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="8">Lihat denah &darr;</button></td></tr>
+            <tr data-carousel-row="9"><td>BS32</td><td>RS Kebon Jati</td><td>Jl. Kebon Jati</td><td class="is-action"><button type="button" class="station-jump-btn" data-carousel-jump="9">Lihat denah &darr;</button></td></tr>
           </tbody>
         </table>
       </div>
       <p>Halte median terkumpul di empat ruas: Jl. Kebon Jati, Jl. Rajawali Timur, Jl. Ahmad Yani, dan Jl. Otto Iskandardinata. Setiap halte berada di tengah badan jalan dan melayani satu arah.</p>
       <!-- SLIDESHOW HALTE MEDIAN -->
-      <div class="corridor-carousel" data-carousel role="region" aria-roledescription="carousel"
+      <div class="corridor-carousel" id="halte-median-carousel" data-carousel role="region" aria-roledescription="carousel"
         aria-label="Gambar tata letak sepuluh halte median">
+        <div class="corridor-carousel-header">
+          <div class="corridor-carousel-meta">
+            <span class="corridor-carousel-badge" data-carousel-counter>1 / 10</span>
+            <span class="corridor-carousel-title" data-carousel-title>BS1 Stasiun Hall &mdash; Jl. Kebon Jati</span>
+          </div>
+          <a href="/assets/Median%20BS_BS1%20Stasiun%20Hall.png" target="_blank" rel="noopener" class="corridor-carousel-zoom" data-carousel-zoom>Ukuran penuh &#8599;</a>
+        </div>
         <div class="corridor-carousel-track" data-carousel-track tabindex="0"
           aria-label="Galeri gambar, gunakan tombol panah kiri dan kanan untuk berpindah">
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS1 Stasiun Hall — Jl. Kebon Jati" data-slide-full="/assets/Median%20BS_BS1%20Stasiun%20Hall.png" role="group" aria-roledescription="slide"
             aria-label="1 dari 10">
             <a href="/assets/Median%20BS_BS1%20Stasiun%20Hall.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs1-stasiun-hall.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS1 Stasiun Hall di median Jl. Kebon Jati" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS2 Pasar Baru — Jl. Otto Iskandardinata" data-slide-full="/assets/Median%20BS_BS2%20Pasar%20Baru.png" role="group" aria-roledescription="slide"
             aria-label="2 dari 10">
             <a href="/assets/Median%20BS_BS2%20Pasar%20Baru.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs2-pasar-baru.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS2 Pasar Baru di median Jl. Otto Iskandardinata" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS13A Pasar Kosambi — Jl. Ahmad Yani" data-slide-full="/assets/Median%20BS_BS13A%20Pasar%20Kosambi.png" role="group" aria-roledescription="slide"
             aria-label="3 dari 10">
             <a href="/assets/Median%20BS_BS13A%20Pasar%20Kosambi.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs13a-pasar-kosambi.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS13A Pasar Kosambi di median Jl. Ahmad Yani" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS14B Stadion Sidolig — Jl. Ahmad Yani" data-slide-full="/assets/Median%20BS_BS14B%20Stadion%20Sidolig.png" role="group" aria-roledescription="slide"
             aria-label="4 dari 10">
             <a href="/assets/Median%20BS_BS14B%20Stadion%20Sidolig.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs14b-stadion-sidolig.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS14B Stadion Sidolig di median Jl. Ahmad Yani" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS15B IBCC — Jl. Ahmad Yani" data-slide-full="/assets/Median%20BS_BS15B%20IBCC.png" role="group" aria-roledescription="slide"
             aria-label="5 dari 10">
             <a href="/assets/Median%20BS_BS15B%20IBCC.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs15b-ibcc.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS15B IBCC di median Jl. Ahmad Yani" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS16 Cicadas — Jl. Ahmad Yani" data-slide-full="/assets/Median%20BS_BS%2016%20Cicadas.png" role="group" aria-roledescription="slide"
             aria-label="6 dari 10">
             <a href="/assets/Median%20BS_BS%2016%20Cicadas.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs16-cicadas.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS16 Cicadas di median Jl. Ahmad Yani" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS29 Rajawali Timur — Jl. Rajawali Timur" data-slide-full="/assets/Median%20BS_BS29%20Rajawali%20Timur.png" role="group" aria-roledescription="slide"
             aria-label="7 dari 10">
             <a href="/assets/Median%20BS_BS29%20Rajawali%20Timur.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs29-rajawali-timur.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS29 Rajawali Timur di median Jl. Rajawali Timur" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS30 Ciroyom — Jl. Rajawali Timur" data-slide-full="/assets/Median%20BS_BS30%20Ciroyom.png" role="group" aria-roledescription="slide"
             aria-label="8 dari 10">
             <a href="/assets/Median%20BS_BS30%20Ciroyom.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs30-ciroyom.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS30 Ciroyom di median Jl. Rajawali Timur" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS31 Trinitas — Jl. Kebon Jati" data-slide-full="/assets/Median%20BS_BS31%20Trinitas.png" role="group" aria-roledescription="slide"
             aria-label="9 dari 10">
             <a href="/assets/Median%20BS_BS31%20Trinitas.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs31-trinitas.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS31 Trinitas di median Jl. Kebon Jati" loading="lazy" decoding="async"></a>
           </div>
-          <div class="corridor-carousel-slide" data-carousel-slide role="group" aria-roledescription="slide"
+          <div class="corridor-carousel-slide" data-carousel-slide data-slide-title="BS32 RS Kebon Jati — Jl. Kebon Jati" data-slide-full="/assets/Median%20BS_BS32%20RS%20Kebon%20Jati.png" role="group" aria-roledescription="slide"
             aria-label="10 dari 10">
             <a href="/assets/Median%20BS_BS32%20RS%20Kebon%20Jati.png" target="_blank" rel="noopener"><img src="/assets/halte-median/bs32-rs-kebon-jati.webp" width="2000" height="1414"
               alt="Tata letak umum Halte BS32 RS Kebon Jati di median Jl. Kebon Jati" loading="lazy" decoding="async"></a>
@@ -515,11 +533,11 @@
         <summary>Lihat angka dalam tabel</summary>
       <div class="article-table">
         <table class="los-table">
-          <thead><tr><th>Kondisi</th><th>Rata-rata V/C jam sibuk pagi</th><th>Rata-rata V/C jam sibuk sore</th><th>Ruas dengan V/C ≥ 1,0 (pagi)</th></tr></thead>
+          <thead><tr><th>Kondisi</th><th class="is-num">Rata-rata V/C jam sibuk pagi</th><th class="is-num">Rata-rata V/C jam sibuk sore</th><th class="is-num">Ruas dengan V/C &ge; 1,0 (pagi)</th></tr></thead>
           <tbody>
-            <tr><td>2024 (tahun perencanaan)</td><td>0,85</td><td>0,84</td><td>1 dari 46</td></tr>
-            <tr><td>2027 tanpa BRT</td><td>0,98</td><td>0,98</td><td>22 dari 46</td></tr>
-            <tr><td>2027 dengan BRT</td><td>0,65</td><td>0,64</td><td>0 dari 46</td></tr>
+            <tr><td>2024 (tahun perencanaan)</td><td class="is-num">0,85</td><td class="is-num">0,84</td><td class="is-num">1 dari 46</td></tr>
+            <tr><td>2027 tanpa BRT</td><td class="is-num">0,98</td><td class="is-num">0,98</td><td class="is-num">22 dari 46</td></tr>
+            <tr><td>2027 dengan BRT</td><td class="is-num">0,65</td><td class="is-num">0,64</td><td class="is-num">0 dari 46</td></tr>
           </tbody>
         </table>
       </div>
@@ -596,6 +614,9 @@
     <div class="container article-container">
       <div class="section-label is-opinion">Opini Transport for Bandung</div>
       <h2 class="section-title">Mengapa kami mendorong lebih banyak halte median di koridor BRT</h2>
+      <div class="opinion-banner" role="note">
+        <strong>Catatan bagian Opini:</strong> Bagian 09 dan 10 memuat pandangan Transport for Bandung berdasarkan dokumen proyek dan pengamatan lapangan, dan bukan merupakan posisi resmi Kementerian Perhubungan, Pemerintah Provinsi Jawa Barat, maupun pemerintah daerah di Cekungan Bandung.
+      </div>
       <p>Kami mengikuti proyek BRT Cekungan Bandung sejak sekitar 2022. Selama itu, kami melihat sendiri bahwa proyek ini lahir dari kajian dan perencanaan yang panjang, mulai dari studi kelayakan, analisis dampak lingkungan dan lalu lintas, hingga desain teknis terperinci. Karena itu, kami tidak sepakat dengan anggapan bahwa proyek ini dibuat tanpa perencanaan.</p>
       <p>Mendukung sebuah proyek juga tidak berarti berhenti bertanya. Menurut kami, pertanyaan paling mendesak adalah apakah porsi jalur median sudah cukup. Dorongan kami terbatas pada koridor BRT (<em>on-corridor</em>), karena rute di luar koridor BRT (<em>off-corridor</em>) berbagi jalan dengan kendaraan lain dan tetap lebih cocok memakai halte di tepi jalan. Di koridor BRT, kami menilai sebagian ruas yang kini memakai jalur dan halte tepi sebenarnya lebih cocok memakai konfigurasi median.</p>
       <h3 class="article-subtitle" id="perkiraan-nilai-letak-jalur-koridor-brt">Perkiraan kami: porsi jalur median belum cukup</h3>
@@ -622,13 +643,13 @@
       <p>Untuk melengkapi data tersebut, kami mendata setiap unit usaha di sisi Jalan Otto Iskandardinata yang akan berbatasan dengan separator jalur BRT, dari simpang Jalan Asia Afrika hingga simpang Jalan Ibu Inggit Garnasih. Seluruh ruas ini memakai jalur BRT di tepi jalan.</p>
       <div class="article-table">
         <table class="los-table">
-          <thead><tr><th>Segmen</th><th>Panjang</th><th>Unit usaha</th><th>Buka</th><th>Kosong</th><th>Porsi kosong</th><th>Pejalan kaki</th></tr></thead>
+          <thead><tr><th>Segmen</th><th class="is-num">Panjang</th><th class="is-num">Unit usaha</th><th class="is-num">Buka</th><th class="is-num">Kosong</th><th class="is-num">Porsi kosong</th><th>Pejalan kaki</th></tr></thead>
           <tbody>
-            <tr><td>Asia Afrika – Kepatihan</td><td>±220 m</td><td>24</td><td>20</td><td>4</td><td>17%</td><td>Lebih ramai</td></tr>
-            <tr><td>Kepatihan – Kautamaan Istri</td><td>±250 m</td><td>35</td><td>31</td><td>4</td><td>11%</td><td>Lebih ramai</td></tr>
-            <tr><td>Kautamaan Istri – Simpang Ijan</td><td>±165 m</td><td>26</td><td>16</td><td>10</td><td>38%</td><td>Lebih sepi</td></tr>
-            <tr><td>Simpang Ijan – Ibu Inggit Garnasih</td><td>±435 m</td><td>45</td><td>26</td><td>19</td><td>42%</td><td>Lebih sepi</td></tr>
-            <tr><td><strong>Total</strong></td><td><strong>±1,1 km</strong></td><td><strong>130</strong></td><td><strong>93</strong></td><td><strong>37</strong></td><td><strong>28%</strong></td><td></td></tr>
+            <tr><td>Asia Afrika – Kepatihan</td><td class="is-num">&plusmn;220 m</td><td class="is-num">24</td><td class="is-num">20</td><td class="is-num">4</td><td class="is-num"><span class="pct-pill is-low">17%</span></td><td>Lebih ramai</td></tr>
+            <tr><td>Kepatihan – Kautamaan Istri</td><td class="is-num">&plusmn;250 m</td><td class="is-num">35</td><td class="is-num">31</td><td class="is-num">4</td><td class="is-num"><span class="pct-pill is-low">11%</span></td><td>Lebih ramai</td></tr>
+            <tr><td>Kautamaan Istri – Simpang Ijan</td><td class="is-num">&plusmn;165 m</td><td class="is-num">26</td><td class="is-num">16</td><td class="is-num">10</td><td class="is-num"><span class="pct-pill is-high">38%</span></td><td>Lebih sepi</td></tr>
+            <tr><td>Simpang Ijan – Ibu Inggit Garnasih</td><td class="is-num">&plusmn;435 m</td><td class="is-num">45</td><td class="is-num">26</td><td class="is-num">19</td><td class="is-num"><span class="pct-pill is-high">42%</span></td><td>Lebih sepi</td></tr>
+            <tr class="los-table-total"><td><strong>Total</strong></td><td class="is-num"><strong>&plusmn;1,1 km</strong></td><td class="is-num"><strong>130</strong></td><td class="is-num"><strong>93</strong></td><td class="is-num"><strong>37</strong></td><td class="is-num"><strong>28%</strong></td><td></td></tr>
           </tbody>
         </table>
       </div>
@@ -788,6 +809,12 @@
       <p>Ingin tahu lebih lanjut tentang lingkup proyek, rute, dan infrastruktur BRT MASTRAN secara keseluruhan?</p>
       <a href="index.html" class="btn-white-lg">&larr; Kembali ke halaman utama Kawal BRT</a>
     </div>
+  </div>
+
+  <!-- Floating article quick-nav -->
+  <div class="article-fab" data-article-fab hidden>
+    <span class="article-fab-current" data-article-current></span>
+    <a href="#Daftar-Isi" class="article-fab-btn" aria-label="Kembali ke Daftar Isi">Daftar Isi &uarr;</a>
   </div>
 
   <!-- ── Footer ── -->

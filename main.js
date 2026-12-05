@@ -152,6 +152,15 @@ function initCarousels() {
     const previous = carousel.querySelector('[data-carousel-prev]');
     const next = carousel.querySelector('[data-carousel-next]');
     const dots = [...carousel.querySelectorAll('[data-carousel-dot]')];
+    const counter = carousel.querySelector('[data-carousel-counter]');
+    const titleEl = carousel.querySelector('[data-carousel-title]');
+    const zoomLink = carousel.querySelector('[data-carousel-zoom]');
+    const linkedTable = carousel.id
+      ? document.querySelector(`[data-carousel-table="${carousel.id}"]`)
+      : null;
+    const linkedRows = linkedTable
+      ? [...linkedTable.querySelectorAll('[data-carousel-row]')]
+      : [];
 
     if (!track || !slides.length || !previous || !next || dots.length !== slides.length) return;
 
@@ -166,6 +175,25 @@ function initCarousels() {
           dot.removeAttribute('aria-current');
         }
       });
+
+      const activeSlide = slides[activeIndex];
+      if (counter) {
+        counter.textContent = `${activeIndex + 1} / ${slides.length}`;
+      }
+      if (titleEl && activeSlide) {
+        const title = activeSlide.getAttribute('data-slide-title');
+        if (title) titleEl.textContent = title;
+      }
+      if (zoomLink && activeSlide) {
+        const fullUrl = activeSlide.getAttribute('data-slide-full');
+        if (fullUrl) zoomLink.setAttribute('href', fullUrl);
+      }
+      if (linkedRows.length) {
+        linkedRows.forEach(row => {
+          const rowIndex = Number(row.getAttribute('data-carousel-row'));
+          row.classList.toggle('is-active', rowIndex === activeIndex);
+        });
+      }
     };
 
     const showSlide = index => {
@@ -180,6 +208,17 @@ function initCarousels() {
       dot.addEventListener('click', () => showSlide(index));
     });
 
+    if (linkedTable) {
+      linkedTable.querySelectorAll('[data-carousel-jump]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetIndex = Number(btn.getAttribute('data-carousel-jump'));
+          if (Number.isNaN(targetIndex)) return;
+          showSlide(targetIndex);
+          carousel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+    }
+
     track.addEventListener('keydown', event => {
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
@@ -191,6 +230,7 @@ function initCarousels() {
     });
 
     track.addEventListener('scroll', () => {
+      if (!track.clientWidth) return;
       activeIndex = Math.min(
         slides.length - 1,
         Math.round(track.scrollLeft / track.clientWidth)
@@ -202,12 +242,100 @@ function initCarousels() {
   });
 }
 
+/* ── Long-form article reading progress & quick-nav ────────────────── */
+function initArticleReadingUI() {
+  const progressBar = document.querySelector('[data-article-progress]');
+  const fab = document.querySelector('[data-article-fab]');
+  const fabCurrent = document.querySelector('[data-article-current]');
+  const sections = [...document.querySelectorAll('.article-section[id]')];
+  const tocSection = document.getElementById('Daftar-Isi');
+
+  if ((!progressBar && !fab) || !sections.length) return;
+
+  const tocLabels = new Map();
+  document.querySelectorAll('.toc-item[href^="#"]').forEach(link => {
+    const id = link.getAttribute('href').slice(1);
+    const num = link.querySelector('.toc-num')?.textContent.trim();
+    const nameNode = link.querySelector('.toc-name')?.cloneNode(true);
+    nameNode?.querySelectorAll('.toc-badge').forEach(badge => badge.remove());
+    const name = nameNode?.textContent.trim();
+    if (id && name) {
+      tocLabels.set(id, num ? `${num} \u00B7 ${name}` : name);
+    }
+  });
+
+  const updateReadingUI = () => {
+    const scrollY = window.scrollY;
+    const firstTop = sections[0].offsetTop;
+    const lastSection = sections[sections.length - 1];
+    const endPos = lastSection.offsetTop + lastSection.offsetHeight - window.innerHeight;
+    const span = Math.max(1, endPos - firstTop);
+    const pct = Math.max(0, Math.min(100, ((scrollY - firstTop) / span) * 100));
+
+    if (progressBar) {
+      progressBar.style.width = `${pct.toFixed(1)}%`;
+    }
+
+    if (fab) {
+      const pastToc = tocSection
+        ? tocSection.getBoundingClientRect().bottom < 80
+        : scrollY > firstTop;
+      fab.hidden = !pastToc;
+
+      if (fabCurrent && pastToc) {
+        let active = sections[0];
+        for (const section of sections) {
+          if (section.getBoundingClientRect().top <= 160) {
+            active = section;
+          }
+        }
+        const label =
+          tocLabels.get(active.id) ||
+          active.querySelector('.section-title')?.textContent.trim() ||
+          '';
+        fabCurrent.textContent = label;
+      }
+    }
+  };
+
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      updateReadingUI();
+      ticking = false;
+    });
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  updateReadingUI();
+}
+
+/* ── Horizontal scroll indicator on wide article tables ────────────── */
+function initScrollableTables() {
+  const tables = [...document.querySelectorAll('.article-table')];
+  if (!tables.length) return;
+
+  const update = () => {
+    tables.forEach(wrapper => {
+      wrapper.classList.toggle('is-scrollable', wrapper.scrollWidth > wrapper.clientWidth + 2);
+    });
+  };
+
+  window.addEventListener('resize', update, { passive: true });
+  update();
+}
+
 /* ── Bootstrap ───────────────────────────────────────────────────────
-   Load includes → wire nav, FAQ, and carousels.
+   Load includes → wire nav, FAQ, carousels, and article helpers.
    ===================================================================== */
 document.addEventListener('DOMContentLoaded', async () => {
   await loadIncludes();
   initNav();
   initFaq();
   initCarousels();
+  initArticleReadingUI();
+  initScrollableTables();
 });
