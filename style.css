@@ -5071,6 +5071,18 @@ tr:nth-child(even) {
   }
 }
 
+/* Mobile: samakan tepi hero dengan badan artikel (section 16px + container 4px) */
+@media (max-width: 640px) {
+  .page-hero.has-figure {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .page-hero.has-figure .page-hero-container {
+    padding: 0 4px;
+  }
+}
+
 /* Tautan di badan artikel */
 .article-section p a,
 .article-section li a {
