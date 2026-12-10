@@ -155,12 +155,6 @@ function initCarousels() {
     const counter = carousel.querySelector('[data-carousel-counter]');
     const titleEl = carousel.querySelector('[data-carousel-title]');
     const zoomLink = carousel.querySelector('[data-carousel-zoom]');
-    const linkedTable = carousel.id
-      ? document.querySelector(`[data-carousel-table="${carousel.id}"]`)
-      : null;
-    const linkedRows = linkedTable
-      ? [...linkedTable.querySelectorAll('[data-carousel-row]')]
-      : [];
 
     if (!track || !slides.length || !previous || !next || dots.length !== slides.length) return;
 
@@ -188,12 +182,6 @@ function initCarousels() {
         const fullUrl = activeSlide.getAttribute('data-slide-full');
         if (fullUrl) zoomLink.setAttribute('href', fullUrl);
       }
-      if (linkedRows.length) {
-        linkedRows.forEach(row => {
-          const rowIndex = Number(row.getAttribute('data-carousel-row'));
-          row.classList.toggle('is-active', rowIndex === activeIndex);
-        });
-      }
     };
 
     const showSlide = index => {
@@ -207,17 +195,6 @@ function initCarousels() {
     dots.forEach((dot, index) => {
       dot.addEventListener('click', () => showSlide(index));
     });
-
-    if (linkedTable) {
-      linkedTable.querySelectorAll('[data-carousel-jump]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const targetIndex = Number(btn.getAttribute('data-carousel-jump'));
-          if (Number.isNaN(targetIndex)) return;
-          showSlide(targetIndex);
-          carousel.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        });
-      });
-    }
 
     track.addEventListener('keydown', event => {
       if (event.key === 'ArrowLeft') {

@@ -622,9 +622,21 @@ footer {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  /* brand | Informasi (two link columns) | Artikel | Transport for Bandung */
+  grid-template-columns: 1.6fr 2fr 1fr 1fr;
   gap: 48px;
   margin-bottom: 48px;
+}
+
+/* The long Informasi list flows into two columns on its own,
+   so no manual split or empty heading is needed. */
+.footer-links-2col {
+  column-count: 2;
+  column-gap: 32px;
+}
+
+.footer-links-2col a {
+  break-inside: avoid;
 }
 
 .footer-brand strong {
@@ -3933,6 +3945,11 @@ tr:nth-child(even) {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .footer-brand,
+  .footer-col-info {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 900px) {
@@ -4092,6 +4109,53 @@ tr:nth-child(even) {
   min-height: 0;
 }
 
+/* Loading overlay shown until Leaflet and the stop data are ready */
+.halte-map-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  border-radius: 12px;
+  background: rgba(232, 227, 216, 0.92);
+  color: var(--text-mid);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.halte-map-loading.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.halte-map-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(0, 166, 81, 0.2);
+  border-top-color: var(--brand-green);
+  border-radius: 50%;
+  animation: halte-map-spin 0.8s linear infinite;
+}
+
+.halte-map-loading.is-error .halte-map-spinner {
+  display: none;
+}
+
+@keyframes halte-map-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .halte-map-spinner { animation-duration: 2.4s; }
+}
+
 .halte-map-fullscreen-btn {
   position: absolute;
   top: 12px;
@@ -4217,6 +4281,10 @@ tr:nth-child(even) {
 @media (max-width: 480px) {
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .footer-links-2col {
+    column-gap: 20px;
   }
 }
 
@@ -4659,7 +4727,7 @@ tr:nth-child(even) {
   }
 }
 
-/* Artikel panjang: Mengapa Sebagian Halte BRT Berada di Tengah Jalan? (brt-halte-median.html) */
+/* Artikel panjang: Mengapa Sebagian Halte BRT Berada di Tengah Jalan? (halte-median.html) */
 .article-container {
   max-width: 860px;
 }
@@ -4775,54 +4843,6 @@ tr:nth-child(even) {
 .pct-pill.is-high {
   background: var(--accent-red-pale);
   color: var(--accent-red-dark);
-}
-
-.los-table.is-station-index th.is-action,
-.los-table.is-station-index td.is-action {
-  text-align: right;
-  white-space: nowrap;
-}
-
-.los-table.is-station-index tbody tr {
-  transition: background-color 0.15s;
-}
-
-.los-table.is-station-index tbody tr.is-active {
-  background: #F4FBF7;
-}
-
-.los-table.is-station-index tbody tr.is-active td:first-child {
-  box-shadow: inset 3px 0 0 var(--brand-green);
-  font-weight: 700;
-  color: var(--brand-green-dark);
-}
-
-.station-jump-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 4px 10px;
-  border: 1px solid var(--border-light);
-  border-radius: 999px;
-  background: var(--white);
-  color: var(--brand-green-dark);
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
-}
-
-.station-jump-btn:hover,
-.station-jump-btn:focus-visible {
-  border-color: var(--brand-green);
-  background: var(--brand-green-pale);
-}
-
-.los-table.is-station-index tbody tr.is-active .station-jump-btn {
-  border-color: var(--brand-green);
-  background: var(--brand-green);
-  color: var(--white);
 }
 
 .article-figure {
@@ -4959,6 +4979,34 @@ tr:nth-child(even) {
   color: var(--text-mid);
 }
 
+/* Ringkasan box above the article table of contents */
+.article-summary {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--brand-green);
+  border-radius: 12px;
+  padding: 24px 28px 12px;
+  margin-bottom: 40px;
+}
+
+.article-summary-title {
+  font-family: 'Lora', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 12px;
+}
+
+.article-summary .article-list li {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 640px) {
+  .article-summary {
+    padding: 20px 18px 8px;
+  }
+}
+
 .article-glossary {
   padding-top: 40px;
   padding-bottom: 40px;
@@ -4982,7 +5030,7 @@ tr:nth-child(even) {
 }
 
 /* Page hero dengan gambar lanskap di bawah teks, kartu putih menempel di tepi bawah
-   hero seperti kartu GIF di beranda (brt-halte-median.html) */
+   hero seperti kartu GIF di beranda (halte-median.html) */
 .page-hero.has-figure {
   padding-bottom: 0;
 }

@@ -170,7 +170,7 @@
     syncHalteMapFullscreenButton();
   }
 
-  function initHalteMap() {
+  async function initHalteMap() {
     const el = document.getElementById(MAP_ID);
     if (!el) return;
 
@@ -186,14 +186,15 @@
       e.tile.style.filter = 'grayscale(100%)';
     });
 
-    // Load all configured layers
-    pointLayerConfigs.forEach(config => loadPointLayer(config));
-    // Only auto-load line layers that default to enabled; others are lazy-loaded on click
-    lineLayerConfigs.filter(c => c.defaultEnabled).forEach(config => loadLineLayer(config));
-
     // Wire up filter controls once map is ready
     bindFilterControls();
     bindHalteMapFullscreenControl();
+
+    // Only auto-load line layers that default to enabled; others are lazy-loaded on click
+    lineLayerConfigs.filter(c => c.defaultEnabled).forEach(config => loadLineLayer(config));
+    // Load all point layers; resolve once they have all finished (or failed)
+    await Promise.all(pointLayerConfigs.map(config => loadPointLayer(config)));
+    return [...pointLayers.values()].some(entry => entry && entry.layer);
   }
   function isMobileViewport() {
     return window.matchMedia('(max-width: 900px)').matches;
@@ -854,10 +855,78 @@
 
   // ─── Boot ─────────────────────────────────────────────────────────────────
 
+  // Leaflet and shp.js (plus ~3 MB of stop/route data) are only fetched when the
+  // reader scrolls near the map, so they don't slow down the first page load.
+  const LEAFLET_SRC = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+  const SHPJS_SRC = 'https://unpkg.com/shpjs@6.2.0/dist/shp.js';
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = true;
+      script.onload = resolve;
+      script.onerror = () => reject(new Error(`Could not load ${src}`));
+      document.head.appendChild(script);
+    });
+  }
+
+  function setMapLoading(state) {
+    const overlay = document.getElementById('halte-map-loading');
+    const text = document.getElementById('halte-map-loading-text');
+    if (!overlay) return;
+    if (state === 'done') {
+      overlay.classList.add('is-hidden');
+      overlay.setAttribute('aria-hidden', 'true');
+      return;
+    }
+    overlay.classList.remove('is-hidden');
+    overlay.classList.toggle('is-error', state === 'error');
+    if (text) {
+      text.textContent = state === 'error'
+        ? 'Peta gagal dimuat. Muat ulang halaman untuk mencoba lagi.'
+        : 'Memuat peta\u2026';
+    }
+  }
+
+  let mapBooted = false;
+  async function bootHalteMap() {
+    if (mapBooted) return;
+    mapBooted = true;
+    setMapLoading('loading');
+    try {
+      await Promise.all([
+        window.L ? null : loadScript(LEAFLET_SRC),
+        window.shp ? null : loadScript(SHPJS_SRC),
+      ]);
+      const ok = await initHalteMap();
+      setMapLoading(ok ? 'done' : 'error');
+    } catch (err) {
+      console.warn('[halte-map] Map failed to load:', err.message);
+      setMapLoading('error');
+    }
+  }
+
+  function scheduleHalteMap() {
+    const el = document.getElementById(MAP_ID);
+    if (!el) return;
+    if (!('IntersectionObserver' in window)) {
+      bootHalteMap();
+      return;
+    }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        bootHalteMap();
+      }
+    }, { rootMargin: '800px 0px' });
+    observer.observe(el);
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initHalteMap);
+    document.addEventListener('DOMContentLoaded', scheduleHalteMap);
   } else {
-    initHalteMap();
+    scheduleHalteMap();
   }
 
 })();
