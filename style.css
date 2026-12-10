@@ -1632,6 +1632,11 @@ footer {
   grid-column: 1 / -1;
 }
 
+/* Let grid items shrink below their content width (images carry width="642" etc.) */
+.scope-grid > * {
+  min-width: 0;
+}
+
 .scope-description p {
   font-size: 16px;
   color: var(--text-mid);
@@ -2109,7 +2114,7 @@ footer {
 
 /* ── Routes ── */
 .routes-section {
-  background: var(--white);
+  background: var(--warm-cream);
 }
 
 .mjt-note {
@@ -2202,7 +2207,7 @@ tr:nth-child(even) {
 
 /* ── Bus specs ── */
 .busspec-section {
-  background: var(--white);
+  background: var(--warm-cream);
 }
 
 .busspec-grid {
@@ -2321,7 +2326,7 @@ tr:nth-child(even) {
 
 /* ── Infrastructure ── */
 .infra-section {
-  background: var(--warm-cream);
+  background: var(--white);
 }
 
 .infra-grid {
@@ -2406,7 +2411,7 @@ tr:nth-child(even) {
 }
 
 .map-section {
-  background: var(--warm-cream);
+  background: var(--white);
 }
 
 .halte-filter-btn {
@@ -2653,6 +2658,13 @@ tr:nth-child(even) {
   margin-bottom: 8px;
 }
 
+/* In status cards the category sits in a header row that already has its own
+   margin-bottom, so drop the category's own margin to avoid a doubled gap. */
+.status-grid .consultant-card > div:first-child > .consultant-category {
+  margin-bottom: 0;
+  line-height: 1.3;
+}
+
 .consultant-name {
   font-size: 16px;
   font-weight: 700;
@@ -2732,7 +2744,7 @@ tr:nth-child(even) {
 
 /* ── Social issues ── */
 .social-section {
-  background: var(--warm-cream);
+  background: var(--white);
 }
 
 .social-grid {
@@ -2898,7 +2910,7 @@ tr:nth-child(even) {
 
 /* ── FAQ ── */
 .faq-section {
-  background: var(--warm-cream);
+  background: var(--white);
 }
 
 .faq-layout {
@@ -3045,7 +3057,7 @@ tr:nth-child(even) {
 
 /* ── Updates ── */
 .updates-section {
-  background: var(--white);
+  background: var(--warm-cream);
 }
 
 .updates-grid {
@@ -4332,7 +4344,7 @@ tr:nth-child(even) {
   .status-grid .consultant-card > div:first-child {
     flex-direction: column-reverse;
     align-items: flex-start !important;
-    gap: 8px !important;
+    gap: 10px !important;
   }
 
   /* ── Depot cards without a photo: drop the empty 180px block ── */
