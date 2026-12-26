@@ -40,8 +40,9 @@
   <link rel="icon" href="assets/kawalbrt-logo-thumbnail.svg">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
@@ -55,7 +56,7 @@
   gtag('config', 'G-E4RECYBVH3');
 </script>
 
-<body>
+<body class="home">
 
   <!-- ── Header (loaded from header.html) ── -->
   <div data-include="header.html"></div>
@@ -69,17 +70,13 @@
   <div class="hero">
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="hero-eyebrow">
-          <span class="hero-dot"></span>
-          MASTRAN &middot; BRT Cekungan Bandung
-        </div>
-        <h1>Semua yang perlu kamu ketahui tentang proyek <em>BRT di Cekungan Bandung</em></h1>
+        <h1>Semua yang perlu kamu ketahui tentang proyek BRT di Cekungan Bandung</h1>
         <p>Proyek MASTRAN akan menghadirkan layanan transportasi umum <i>bus rapid transit</i> di Kawasan Metropolitan
           Cekungan Bandung. Informasi tentang koridor, rute, perhentian, dan manfaatnya bagi warga dikumpulkan dalam
           situs web ini.</p>
         <div class="hero-actions">
           <a href="#Tentang" class="btn-primary">Baca Lebih Lanjut</a>
-          <a href="#Status" class="btn-secondary">Perkembangan Terkini &rarr;</a>
+          <a href="#Status" class="btn-secondary">Perkembangan Terkini <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
       <div class="hero-map">
@@ -95,7 +92,7 @@
   <!-- STATS BAND -->
   <div class="stats-band">
     <div class="stat-item">
-      <div class="stat-num">21.7 <span>km</span></div>
+      <div class="stat-num">21,7 <span>km</span></div>
       <div class="stat-label">Panjang Koridor BRT</div>
     </div>
     <div class="stat-item">
@@ -112,7 +109,7 @@
       <div class="stat-label">Rute Utama + Feeder</div>
     </div>
     <div class="stat-item">
-      <div class="stat-num">579</div>
+      <div class="stat-num">478</div>
       <div class="stat-label">Armada Bus</div>
     </div>
   </div>
@@ -120,8 +117,7 @@
   <!-- TABLE OF CONTENTS -->
   <section class="toc-section" id="Daftar-Isi" aria-labelledby="toc-title">
     <div class="container">
-      <div class="section-label">Daftar Isi</div>
-      <h2 class="section-title" id="toc-title">Lompat ke topik yang menarik untuk Anda</h2>
+      <h2 class="section-title" id="toc-title">Lompat ke topik yang menarik untuk kamu</h2>
       <div class="toc-grid">
         <a class="toc-item" href="#Tentang">
           <span class="toc-num">01</span>
@@ -202,9 +198,9 @@
       </div>
       <div class="toc-articles">
         <span class="toc-articles-label">Artikel:</span>
-        <a href="/brt-jalan-sempit">BRT dan Jalan Sempit Bandung &rarr;</a>
-        <a href="/brt-transjakarta">BRT atau Non-BRT? &rarr;</a>
-        <a href="/halte-median">Mengapa Halte BRT di Tengah Jalan? &rarr;</a>
+        <a href="/brt-jalan-sempit">BRT dan Jalan Sempit Bandung</a>
+        <a href="/brt-transjakarta">BRT atau Non-BRT?</a>
+        <a href="/halte-median">Mengapa Halte BRT di Tengah Jalan?</a>
       </div>
     </div>
   </section>
@@ -214,7 +210,6 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-text">
-          <div class="section-label">Tentang Proyek</div>
           <h2 class="section-title">MASTRAN: proyek transportasi massal Cekungan Bandung</h2>
           <p>Indonesia Mass Transit Project (MASTRAN) adalah proyek yang akan menghadirkan BRT skala metropolitan di
             beberapa kawasan metropolitan di Indonesia. Tahap pertama proyek ini dilakukan di Kawasan Metropolitan
@@ -229,7 +224,7 @@
           <div class="map-label" style="margin-bottom:20px">Linimasa Proyek MASTRAN</div>
           <div class="timeline">
             <div class="tl-item">
-              <div class="tl-dot done">&#10003;</div>
+              <div class="tl-dot done"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Selesai</span></div>
               <div class="tl-body">
                 <div class="tl-year">2017&ndash;2024</div>
                 <div class="tl-title">Cikal Bakal BRT: SUTRINAMA-INDOBUS</div>
@@ -238,7 +233,7 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-dot done">&#10003;</div>
+              <div class="tl-dot done"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Selesai</span></div>
               <div class="tl-body">
                 <div class="tl-year">2022</div>
                 <div class="tl-title">Persetujuan Pendanaan Bank Dunia &amp; AFD</div>
@@ -246,7 +241,7 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-dot done">&#10003;</div>
+              <div class="tl-dot done"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Selesai</span></div>
               <div class="tl-body">
                 <div class="tl-year">2023&ndash;2026</div>
                 <div class="tl-title">Studi, Desain, DED &amp; Penetapan Rute</div>
@@ -255,7 +250,7 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-dot active">&#9654;</div>
+              <div class="tl-dot active"><i class="bi bi-play-fill" aria-hidden="true"></i><span class="visually-hidden">Sedang berjalan</span></div>
               <div class="tl-body">
                 <div class="tl-year">2026 &mdash; Sekarang</div>
                 <div class="tl-title">Konstruksi Halte, Koridor &amp; Infrastruktur</div>
@@ -277,7 +272,7 @@
               <div class="tl-body">
                 <div class="tl-year">2027</div>
                 <div class="tl-title">Target Operasi Penuh</div>
-                <div class="tl-desc">18 rute beroperasi penuh dengan 579 armada bus.</div>
+                <div class="tl-desc">18 rute beroperasi penuh dengan 478 armada bus.</div>
               </div>
             </div>
           </div>
@@ -289,7 +284,6 @@
   <!-- WHY BRT -->
   <section data-reading-section class="why-section" id="Mengapa-BRT">
     <div class="container">
-      <div class="section-label">Mengapa BRT Dibutuhkan?</div>
       <h2 class="section-title">Kondisi saat ini tidak bisa dibiarkan</h2>
       <p style="font-size:16px;color:var(--text-mid);line-height:1.7;margin-bottom:40px;">Sebagai kawasan metropolitan
         yang terus berkembang, Cekungan Bandung dihadapkan pada persoalan kemacetan dan lingkungan yang semakin parah.
@@ -300,8 +294,7 @@
       <div class="why-grid">
         <div class="scenario-cards">
           <div class="scenario-card do-nothing">
-            <span class="scenario-tag bad">Tanpa BRT: Skenario &ldquo;Do Nothing&rdquo;</span>
-            <h3>Kemacetan yang terus memburuk</h3>
+            <h3>Tanpa BRT: kemacetan yang terus memburuk</h3>
             <p>Tanpa intervensi, Kawasan Metropolitan Cekungan Bandung akan menghadapi kemacetan yang semakin parah
               akibat meningkatnya penggunaan kendaraan pribadi. Sejumlah ruas jalan pada jam sibuk sudah mencapai
               <strong>Level of Service F</strong> berdasarkan klasifikasi <span class="italic-term">Manual Kapasitas
@@ -316,8 +309,7 @@
               dan layanan publik.</p>
           </div>
           <div class="scenario-card do-something">
-            <span class="scenario-tag good">Dengan BRT: Skenario &ldquo;Do Something&rdquo;</span>
-            <h3>Mobilitas terintegrasi untuk semua</h3>
+            <h3>Dengan BRT: mobilitas terintegrasi untuk semua</h3>
             <p>Desain BRT ditekankan pada pengembangan rute dan koridor di tempat-tempat dengan permintaan mobilitas
               tinggi, konektivitas antarmoda, dan perluasan jangkauan.</p>
             <p>Dengan BRT, lebih banyak lapangan kerja dapat dijangkau dalam waktu lebih masuk akal, emisi berkurang,
@@ -327,7 +319,7 @@
         </div>
         <div class="why-stats">
           <div class="why-stat-card">
-            <div class="why-stat-category">&#128678; Kondisi Lalu Lintas</div>
+            <div class="why-stat-category"><i class="bi bi-stoplights-fill" aria-hidden="true"></i> Kondisi lalu lintas</div>
             <div class="why-stat-row">
               <div class="why-stat">
                 <div class="why-stat-num orange">LOS F</div>
@@ -341,7 +333,7 @@
             </div>
           </div>
           <div class="why-stat-card">
-            <div class="why-stat-category">&#128188; Keterjangkauan Lapangan Kerja menggunakan Transportasi Umum</div>
+            <div class="why-stat-category"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> Keterjangkauan lapangan kerja menggunakan transportasi umum</div>
             <p style="font-size:13px;color:var(--text-soft);margin-bottom:10px;">Sebagai sampel, dari ~3,77 juta
               lapangan kerja di Cekungan Bandung, berapa yang bisa dijangkau dari Stasiun Bandung?</p>
             <div class="jobs-access-wrap">
@@ -352,12 +344,12 @@
               </div>
               <div class="jobs-row">
                 <div class="jobs-pct">40%</div>
-                <div class="jobs-bar" style="width:40%;opacity:0.7"></div>
+                <div class="jobs-bar" style="width:40%"></div>
                 <span style="font-size:12px;color:var(--text-soft)">dalam 90 menit</span>
               </div>
               <div class="jobs-row">
                 <div class="jobs-pct">46%</div>
-                <div class="jobs-bar" style="width:46%;opacity:0.5"></div>
+                <div class="jobs-bar" style="width:46%"></div>
                 <span style="font-size:12px;color:var(--text-soft)">dalam 120 menit</span>
               </div>
             </div>
@@ -365,7 +357,7 @@
               Cekungan Bandung tidak dapat dijangkau dalam 2 jam perjalanan dengan transportasi umum.</p>
           </div>
           <div class="why-stat-card">
-            <div class="why-stat-category">&#127807; Emisi Gas Rumah Kaca Harian di Koridor BRT</div>
+            <div class="why-stat-category"><i class="bi bi-leaf-fill" aria-hidden="true"></i> Emisi gas rumah kaca harian di koridor BRT</div>
             <div class="why-stat-row" style="margin-bottom:14px">
               <div class="why-stat">
                 <div class="why-stat-num">5.010 <span>tCO&#8322;e</span></div>
@@ -401,7 +393,7 @@
             </div>
           </div>
           <div class="why-stat-card">
-            <div class="why-stat-category">&#128168; Kualitas Udara (Data 2024)</div>
+            <div class="why-stat-category"><i class="bi bi-cloud-haze-fill" aria-hidden="true"></i> Kualitas udara (data 2024)</div>
             <p style="font-size:13px;color:var(--text-mid);line-height:1.6;">Nitrogen dioksida (NO&#8322;) terdeteksi
               melebihi batas aman WHO di <strong>seluruh titik pemantauan di sepanjang koridor BRT</strong>, meskipun
               masih memenuhi standar nasional Indonesia. Particulate matter (PM&#8321;&#8320;) juga tercatat melebihi
@@ -415,7 +407,6 @@
   <!-- ON-CORRIDOR -->
   <section data-reading-section class="scope-section" id="Halte-dan-Jalur-Khusus">
     <div class="container">
-      <div class="section-label">Halte dan Jalur Khusus</div>
       <h2 class="section-title">Bagaimana bentuk infrastruktur halte dan jalur khusus BRT nantinya?</h2>
 
       <!-- On-Corridor block -->
@@ -451,18 +442,14 @@
             </div>
           </div>
           <div class="corridor-carousel-controls">
-            <button type="button" class="corridor-carousel-arrow" data-carousel-prev aria-label="Gambar sebelumnya">
-              &#8592;
-            </button>
+            <button type="button" class="corridor-carousel-arrow" data-carousel-prev aria-label="Gambar sebelumnya"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
             <div class="corridor-carousel-dots" aria-label="Pilih gambar">
               <button type="button" data-carousel-dot aria-label="Tampilkan gambar 1" aria-current="true"></button>
               <button type="button" data-carousel-dot aria-label="Tampilkan gambar 2"></button>
               <button type="button" data-carousel-dot aria-label="Tampilkan gambar 3"></button>
               <button type="button" data-carousel-dot aria-label="Tampilkan gambar 4"></button>
             </div>
-            <button type="button" class="corridor-carousel-arrow" data-carousel-next aria-label="Gambar berikutnya">
-              &#8594;
-            </button>
+            <button type="button" class="corridor-carousel-arrow" data-carousel-next aria-label="Gambar berikutnya"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
           </div>
         </div>
         <p style="font-size:14px;color:var(--text-soft);margin-bottom:14px;font-style:italic;">Visualisasi posisi dan
@@ -502,18 +489,18 @@
             </div>
             <div class="features-list">
               <h4>Yang dibangun di <span class="italic-term">on-corridor</span></h4>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Jalur/lajur khusus bus
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Jalur/lajur khusus bus
                 (terpisah/campuran)</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> 38 halte khusus BRT</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Peningkatan trotoar dalam radius 300 m
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> 38 halte khusus BRT</div>
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Peningkatan trotoar dalam radius 300 m
               </div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Sistem lalu lintas terintegrasi
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Sistem lalu lintas terintegrasi
                 (ITS)</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Fasilitas pejalan kaki &amp;
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Fasilitas pejalan kaki &amp;
                 peningkatan aksesibilitas</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Penyempurnaan penerangan jalan umum (PJU)</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Perbaikan drainase &amp; saluran air</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Perbaikan perkerasan jalan (aspal atau beton) &amp; marka jalan</div>
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Penyempurnaan penerangan jalan umum (PJU)</div>
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Perbaikan drainase &amp; saluran air</div>
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Perbaikan perkerasan jalan (aspal atau beton) &amp; marka jalan</div>
               </div>
             </div>
           </div>
@@ -580,13 +567,13 @@
 <rect x="539.2" y="59.5" width="9.8" height="25.5" fill="#D6DCE4" stroke="#9CA3AF" stroke-width="0.8"/>
 <rect x="208" y="49" width="256" height="18" fill="#E5E7EB" rx="4" stroke="#D1D5DB" stroke-width="0.8"/>
 <text x="336" y="61.5" font-size="10" fill="#6B7280" text-anchor="middle">Blok perkantoran, permukiman, atau area komersial</text>
-<rect x="120" y="90" width="432" height="44" fill="#EDE6DA"/>
-<rect x="120" y="222" width="432" height="28" fill="#EDE6DA"/>
+<rect x="120" y="90" width="432" height="44" fill="#E3E8E5"/>
+<rect x="120" y="222" width="432" height="28" fill="#E3E8E5"/>
 <rect x="250" y="110" width="210" height="24" fill="#FFFFFF" stroke="#00A651" stroke-width="2.5"/>
 <text x="355" y="126" font-size="11" font-weight="700" fill="#007A3D" text-anchor="middle">HALTE TEPI (di atas trotoar)</text>
 <rect x="120" y="134" width="432" height="28" fill="#C8EFDB"/>
 <rect x="120" y="162" width="432" height="4" fill="#6B6B6B"/>
-<rect x="120" y="166" width="432" height="56" fill="#D4CEC6"/>
+<rect x="120" y="166" width="432" height="56" fill="#C9D1CC"/>
 <line x1="120" y1="194" x2="552" y2="194" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="10 8"/>
 <rect x="200" y="136.4" width="32" height="4" fill="#FFFFFF"/>
 <rect x="200" y="144.4" width="32" height="4" fill="#FFFFFF"/>
@@ -661,16 +648,16 @@
 <rect x="539.2" y="59.5" width="9.8" height="25.5" fill="#D6DCE4" stroke="#9CA3AF" stroke-width="0.8"/>
 <rect x="208" y="49" width="256" height="18" fill="#E5E7EB" rx="4" stroke="#D1D5DB" stroke-width="0.8"/>
 <text x="336" y="61.5" font-size="10" fill="#6B7280" text-anchor="middle">Blok perkantoran, permukiman, atau area komersial</text>
-<rect x="120" y="226" width="432" height="24" fill="#EDE6DA"/>
-<polygon points="120,90 200,90 250,90 450,90 500,90 552,90 552,126 500,126 450,114 250,114 200,126 120,126" fill="#EDE6DA"/>
-<polygon points="120,126 200,126 250,114 450,114 500,126 552,126 552,134 500,134 450,114 250,114 200,134 120,134" fill="#D4CEC6"/>
-<polygon points="120,134 200,134 250,114 450,114 500,134 552,134 552,162 500,162 450,142 250,142 200,162 120,162" fill="#D4CEC6"/>
+<rect x="120" y="226" width="432" height="24" fill="#E3E8E5"/>
+<polygon points="120,90 200,90 250,90 450,90 500,90 552,90 552,126 500,126 450,114 250,114 200,126 120,126" fill="#E3E8E5"/>
+<polygon points="120,126 200,126 250,114 450,114 500,126 552,126 552,134 500,134 450,114 250,114 200,134 120,134" fill="#C9D1CC"/>
+<polygon points="120,134 200,134 250,114 450,114 500,134 552,134 552,162 500,162 450,142 250,142 200,162 120,162" fill="#C9D1CC"/>
 <polygon points="120,162 200,162 250,142 450,142 500,162 552,162 552,166 500,166 450,166 250,166 200,166 120,166" fill="#6B6B6B"/>
 <rect x="250" y="142" width="200" height="24" fill="#FFFFFF" stroke="#00A651" stroke-width="2.5"/>
 <text x="350" y="158" font-size="11" font-weight="700" fill="#007A3D" text-anchor="middle">HALTE MEDIAN</text>
 <rect x="120" y="166" width="432" height="28" fill="#C8EFDB"/>
 <rect x="120" y="194" width="432" height="4" fill="#6B6B6B"/>
-<rect x="120" y="198" width="432" height="28" fill="#D4CEC6"/>
+<rect x="120" y="198" width="432" height="28" fill="#C9D1CC"/>
 <rect x="266" y="116.4" width="32" height="4" fill="#FFFFFF"/>
 <rect x="266" y="124.4" width="32" height="4" fill="#FFFFFF"/>
 <rect x="266" y="132.4" width="32" height="4" fill="#FFFFFF"/>
@@ -720,9 +707,9 @@
           <p style="font-size:12px;color:var(--text-soft);margin-top:14px;font-style:italic;line-height:1.9;">Keterangan:
             <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#C8EFDB;border:1px solid #A0D0B0;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Jalur BRT</span> &nbsp;
             <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:white;border:1.5px solid #00A651;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Platform penumpang</span> &nbsp;
-            <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#D4CEC6;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Lajur kendaraan umum</span> &nbsp;
+            <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#C9D1CC;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Lajur kendaraan umum</span> &nbsp;
             <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#6B6B6B;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Separator</span> &nbsp;
-            <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#EDE6DA;border:1px solid #D8D0C4;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Trotoar</span> &nbsp;
+            <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#E3E8E5;border:1px solid #D0D7D3;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Trotoar</span> &nbsp;
             <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#EAB308;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Kendaraan lain</span> &nbsp;
             <span style="white-space:nowrap;"><span style="display:inline-block;width:12px;height:10px;background:#E5E7EB;border:1px solid #D1D5DB;vertical-align:middle;margin-right:4px;border-radius:2px;"></span>Kawasan terbangun</span> &nbsp;
             Sumber: DED MASTRAN (Dohwa&ndash;Lenggogeni, 2024)</p>
@@ -730,22 +717,18 @@
 
         <!-- Related article: halte median -->
         <div
-          style="background:var(--accent-blue);border-radius:14px;padding:28px 32px;margin:36px 0 0;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
+          class="question-card" style="border-radius:14px;padding:28px 32px;margin:36px 0 0;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
           <div style="flex:1;min-width:260px;">
-            <div
-              style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.6);margin-bottom:10px;">
-              Pertanyaan yang Sering Muncul</div>
-            <p
-              style="font-size:19px;font-family:'Lora',serif;font-weight:700;color:white;line-height:1.3;margin-bottom:10px;">
-              &ldquo;Mengapa sebagian halte BRT dibangun di tengah jalan?&rdquo;</p>
-            <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.6;">Halte median memang tampak janggal
+            <h3 class="question-card-title" style="font-size:19px;font-weight:700;line-height:1.3;margin-bottom:10px;">
+              &ldquo;Mengapa sebagian halte BRT dibangun di tengah jalan?&rdquo;</h3>
+            <p class="question-card-desc" style="font-size:14px;line-height:1.6;">Halte median memang tampak janggal
               jika dilihat sendirian. Namun, halte ini merupakan bagian dari sistem BRT yang utuh, bersama jalur khusus,
               separator, dan penyeberangan. Letak jalur di tengah jalan membuat bus lebih cepat dan membantu pejalan
               kaki menyeberang dengan lebih aman.</p>
           </div>
           <a href="/halte-median"
-            style="flex-shrink:0;background:white;color:var(--accent-blue);font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
-            penjelasan lengkap &rarr;</a>
+            class="question-card-btn" style="flex-shrink:0;font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
+            penjelasan lengkap <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div><!-- /scope-block on-corridor -->
 
@@ -784,20 +767,13 @@
         <div class="depot-cards-grid" style="margin-bottom:24px;">
 
           <!-- Tegallega -->
-          <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+          <div class="photo-card" style="border-radius:16px;overflow:hidden;">
             <div style="height:220px;overflow:hidden;position:relative;">
               <img loading="lazy" decoding="async" src="assets/bs-iconic-tegallega.webp" width="1264" height="797"
                 alt="Rancangan Halte Ikonik Tegallega, bangunan dua lantai beratap lengkung di depan Taman Tegallega"
                 style="width:100%;height:100%;object-fit:cover;object-position:center 70%;display:block;">
-              <div
-                style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-                <div
-                  style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                  Halte</div>
-                <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Taman Tegallega</div>
-                <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Arah timur</div>
-              </div>
-            </div>
+          </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Taman Tegallega</h3><div class="photo-card-meta">Arah timur</div></div>
             <div style="padding:22px 24px;">
               <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:0;">Halte ini melayani
                 kawasan Taman Tegallega, ruang terbuka publik utama di bagian selatan Kota Bandung. Selain bangunan
@@ -807,19 +783,13 @@
           </div>
 
           <!-- Alun-alun -->
-          <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+          <div class="photo-card" style="border-radius:16px;overflow:hidden;">
             <div style="height:220px;overflow:hidden;position:relative;">
               <img loading="lazy" decoding="async" src="assets/bs-iconic-alun-alun-masjid.webp" width="1431" height="866"
                 alt="Rancangan Halte Ikonik Alun-alun Bandung di tepi jalan dengan tulisan Alun-Alun Bandung dan Masjid Raya di belakangnya"
                 style="width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block;">
-              <div
-                style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-                <div
-                  style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                  Halte</div>
-                <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Alun-alun Bandung</div>
-              </div>
-            </div>
+          </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Alun-alun Bandung</h3></div>
             <div style="padding:22px 24px;">
               <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:0;">Halte ini melayani
                 pusat kota yang menjadi simpul pemerintahan, perdagangan, wisata, dan kegiatan keagamaan. Pembangunannya
@@ -838,23 +808,19 @@
 
       <!-- Narrow street teaser -->
       <div
-        style="background:var(--accent-blue);border-radius:14px;padding:28px 32px;margin:36px 0 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
+        class="question-card" style="border-radius:14px;padding:28px 32px;margin:36px 0 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
         <div style="flex:1;min-width:260px;">
-          <div
-            style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.6);margin-bottom:10px;">
-            Pertanyaan yang Sering Muncul</div>
-          <p
-            style="font-size:19px;font-family:'Lora',serif;font-weight:700;color:white;line-height:1.3;margin-bottom:10px;">
-            &ldquo;Jalan di Bandung sudah sempit, bukankah BRT membuatnya semakin sempit?&rdquo;</p>
-          <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.6;">Hal ini merupakan kekhawatiran yang
+          <h3 class="question-card-title" style="font-size:19px;font-weight:700;line-height:1.3;margin-bottom:10px;">
+            &ldquo;Jalan di Bandung sudah sempit, bukankah BRT membuatnya semakin sempit?&rdquo;</h3>
+          <p class="question-card-desc" style="font-size:14px;line-height:1.6;">Hal ini merupakan kekhawatiran yang
             wajar. Namun, perlu diketahui bahwa kondisi jalan saat ini bukanlah kondisi <em>sebenarnya</em>. Parkir
             liar, angkot ngetem, PKL, dan geometri jalan yang buruk sudah lama membuat ruang jalan menjadi lebih sempit.
             Kehadiran BRT tidak dapat dianggap sebagai penyempit jalan, melainkan justru mengembalikan fungsi dan
             meningkatkan kapasitas jalan.</p>
         </div>
         <a href="/brt-jalan-sempit"
-          style="flex-shrink:0;background:white;color:var(--accent-blue);font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
-          penjelasan lengkap &rarr;</a>
+          class="question-card-btn" style="flex-shrink:0;font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
+          penjelasan lengkap <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
       </div>
 
     </div>
@@ -863,16 +829,15 @@
   <!-- OFF-CORRIDOR -->
   <section data-reading-section class="service-section" id="Off-Corridor">
     <div class="container">
-      <div class="section-label">Perhentian <em>Off-Corridor</em> dan <em>End Station</em></div>
       <h2 class="section-title">Rute bus BRT tidak hanya berjalan di dalam koridor</h2>
 
       <!-- Corridor ≠ Route clarification box -->
       <div
-        style="background:#e05a00;border-radius:8px;padding:20px 24px;margin-bottom:28px;">
+        style="background:#FFF2BF;border-radius:8px;padding:20px 24px;margin-bottom:28px;">
         <div
-          style="font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;letter-spacing:0.01em;color:#fff;margin-bottom:10px;">
+          style="font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;letter-spacing:0.01em;color:var(--ink);margin-bottom:10px;">
           Koridor &ne; Rute</div>
-        <p style="font-size:15px;color:#fff;line-height:1.7;margin:0;">Dalam konteks BRT Cekungan
+        <p style="font-size:15px;color:var(--ink);line-height:1.7;margin:0;">Dalam konteks BRT Cekungan
           Bandung, <strong>koridor</strong> merujuk pada infrastruktur di sepanjang jalur khusus BRT, jalur yang
           diperuntukkan bagi bus BRT untuk
           dapat beroperasi lebih andal dan cepat. Sementara <strong>rute</strong> merujuk pada lintasan yang dilalui
@@ -916,36 +881,31 @@
         Referensi konsep: ITDP BRT Planning Guide, Bab 6; ESIA BBMA REV.11 (Kemenhub, 2025).</p>
 
       <!-- On/off corridor infrastructure bridge -->
-      <div
-        style="background:var(--brand-green-pale);border:1px solid #B7DEC4;border-radius:14px;padding:28px 32px;margin-bottom:48px;">
-        <div
-          style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--brand-green);margin-bottom:12px;">
-          Kaitan dengan Infrastruktur</div>
-        <p style="font-size:16px;font-weight:700;color:var(--text-dark);font-family:'Lora',serif;margin-bottom:14px;">
+      <div class="infra-types-card"
+        style="border-radius:14px;padding:28px 32px;margin-bottom:48px;">
+        <p style="font-size:16px;font-weight:700;color:var(--text-dark);margin-bottom:14px;">
           Inilah mengapa ada dua jenis infrastruktur berbeda</p>
         <p style="font-size:15px;color:var(--text-mid);line-height:1.7;margin-bottom:12px;">Karena bus beroperasi di dua
           zona yang berbeda, infrastruktur yang dibangun pun dibedakan menjadi dua jenis: <strong><span
               class="italic-term">on-corridor</span></strong> dan <strong><span
               class="italic-term">off-corridor</span></strong>.</p>
         <div style="display:flex;gap:20px;flex-wrap:wrap;">
-          <div
-            style="flex:1;min-width:220px;background:var(--white);border-radius:10px;padding:16px 18px;">
-            <div
-              style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--brand-green);margin-bottom:6px;">
+          <div class="infra-types-item"
+            style="flex:1;min-width:220px;border-radius:10px;padding:16px 18px;">
+            <h4 style="font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px;">
               <em>On-corridor</em>
-            </div>
+            </h4>
             <div style="font-size:14px;color:var(--text-mid);line-height:1.6;">Jalur khusus, halte dengan fasilitas
               lebih lengkap, dan
               peningkatan trotoar dalam radius 300 meter dari halte di sepanjang koridor. Koridor BRT memiliki panjang
               21,7 km, tempat bus beroperasi dalam jalur yang
               diistimewakan.</div>
           </div>
-          <div
-            style="flex:1;min-width:220px;background:var(--white);border-radius:10px;padding:16px 18px;">
-            <div
-              style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--grey-mid);margin-bottom:6px;">
+          <div class="infra-types-item"
+            style="flex:1;min-width:220px;border-radius:10px;padding:16px 18px;">
+            <h4 style="font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px;">
               <em>Off-corridor</em>
-            </div>
+            </h4>
             <div style="font-size:14px;color:var(--text-mid);line-height:1.6;">Perhentian sederhana di luar koridor,
               tempat bus beroperasi di lalu lintas biasa, menjangkau kawasan permukiman dan banyak tempat di 5 kota/kabupaten.
             </div>
@@ -953,7 +913,7 @@
         </div>
       </div>
 
-      <div style="border-top:1.5px dashed #D8D0C4;margin:0 0 48px;"></div>
+      <div style="border-top:1.5px dashed #D0D7D3;margin:0 0 48px;"></div>
 
       <!-- Off-corridor stop types -->
       <div class="scope-block">
@@ -997,11 +957,11 @@
             </div>
             <div class="features-list">
               <h4>Yang dibangun di <span class="italic-term">off-corridor</span></h4>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Papan informasi berbentuk totem
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Papan informasi berbentuk totem
                 untuk penanda perhentian</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Bangunan halte/shelter pada beberapa
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Bangunan halte/shelter pada beberapa
                 tempat dengan permintaan tinggi dan lahan yang cukup</div>
-              <div class="feature-item"><span class="feature-check">&#10003;</span> Peningkatan trotoar di sekitar
+              <div class="feature-item"><span class="feature-check"><i class="bi bi-check-lg" aria-hidden="true"></i></span> Peningkatan trotoar di sekitar
                 perhentian</div>
             </div>
           </div>
@@ -1043,23 +1003,19 @@
 
         <!-- Related article: BRT vs Transjakarta -->
         <div
-          style="background:var(--accent-blue);border-radius:14px;padding:28px 32px;margin:36px 0 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
+          class="question-card" style="border-radius:14px;padding:28px 32px;margin:36px 0 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;">
           <div style="flex:1;min-width:260px;">
-            <div
-              style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.6);margin-bottom:10px;">
-              Pertanyaan yang Sering Muncul</div>
-            <p
-              style="font-size:19px;font-family:'Lora',serif;font-weight:700;color:white;line-height:1.3;margin-bottom:10px;">
+            <h3 class="question-card-title" style="font-size:19px;font-weight:700;line-height:1.3;margin-bottom:10px;">
               &ldquo;Rute BRT tidak berjalan sepenuhnya di jalur khusus, jadi apakah masih bisa disebut sebagai BRT atau
-              sekadar non-BRT?&rdquo;</p>
-            <p style="font-size:14px;color:rgba(255,255,255,0.8);line-height:1.6;">Model <i>direct service</i> yang
+              sekadar non-BRT?&rdquo;</h3>
+            <p class="question-card-desc" style="font-size:14px;line-height:1.6;">Model <i>direct service</i> yang
               digunakan oleh BRT di Cekungan Bandung melibatkan bus yang keluar dan masuk koridor BRT. Model seperti ini
               bukan berarti layanan tersebut tidak dapat disebut sebagai BRT. Faktanya, istilah "Non-BRT" yang digunakan
               oleh Transjakarta juga tidak dapat digunakan di luar konteks.</p>
           </div>
           <a href="/brt-transjakarta"
-            style="flex-shrink:0;background:white;color:var(--accent-blue);font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
-            penjelasan lengkap &rarr;</a>
+            class="question-card-btn" style="flex-shrink:0;font-weight:700;font-size:14px;padding:14px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;">Baca
+            penjelasan lengkap <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
@@ -1068,7 +1024,6 @@
   <!-- ROUTES -->
   <section data-reading-section class="routes-section" id="Rute">
     <div class="container">
-      <div class="section-label">Rute</div>
       <h2 class="section-title">18 rute BRT dan 29 rute <i>feeder</i> direncanakan untuk Cekungan Bandung</h2>
       <div class="scope-header">
         <span class="scope-tag"
@@ -1077,7 +1032,7 @@
         <h3>18 rute bus yang melayani Cekungan Bandung</h3>
       </div>
       <div class="mjt-note">
-        &#128652; <strong>6 dari 18 rute ini sudah beroperasi sebagian</strong> sebagai Metro Jabar Trans (MJT),
+        <i class="bi bi-bus-front-fill" aria-hidden="true"></i> <strong>6 dari 18 rute ini sudah beroperasi sebagian</strong> sebagai Metro Jabar Trans (MJT),
         kelanjutan dari layanan Trans Metro Pasundan dan Buratas yang digabung dan di-<i>rebranding</i> per 1 Januari
         2025. Rute-rute tersebut akan dikembangkan, diperpanjang, atau disesuaikan jalurnya saat MASTRAN beroperasi
         penuh.
@@ -1234,7 +1189,7 @@
         webinar terbuka yang diselenggarakan oleh ITB.</p>
 
       <div class="mjt-note">
-        &#128652; Saat ini, Metro Jabar Trans telah merintis layanan <i>feeder</i> dalam <strong>dua rute</strong>.
+        <i class="bi bi-bus-front-fill" aria-hidden="true"></i> Saat ini, Metro Jabar Trans telah merintis layanan <i>feeder</i> dalam <strong>dua rute</strong>.
         Kedua rute tersebut memberdayakan Koperasi Kobanter Baru, pelaku usaha angkot eksisting di Kota Bandung.
       </div>
 
@@ -1434,7 +1389,6 @@
   <!-- STOP MAP -->
   <section data-reading-section class="map-section" id="Peta">
     <div class="container">
-      <div class="section-label">Peta Rute dan Sebaran Halte</div>
       <h2 class="section-title">Peta Rute Bus, Lokasi Perhentian <span class="italic-term">On-Corridor</span>, <span
           class="italic-term">Off-Corridor</span>, dan <span class="italic-term">End Station</span></h2>
 
@@ -1452,25 +1406,23 @@
           flex-direction: column;
           gap: 0;
           margin-bottom: 14px;
-          background: var(--warm-stone);
-          border: 1px solid var(--border-light);
+          background: var(--card);
           border-radius: 10px;
           overflow: visible;
         ">
 
         <!-- Row 1: top-level filters + wilayah + count -->
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 18px;">
-          <span
-            style="font-size:12px;font-weight:600;color:var(--text-soft);text-transform:uppercase;letter-spacing:0.06em;white-space:nowrap;">Filter:</span>
+          <span style="font-size:12px;font-weight:600;color:var(--text-soft);white-space:nowrap;">Filter:</span>
           <button id="halte-filter-semua" class="halte-filter-btn">Semua</button>
           <button id="halte-priority-2026" class="halte-filter-btn">
-            &#9733; Prioritas 2026
+            <i class="bi bi-star-fill" aria-hidden="true"></i> Prioritas 2026
           </button>
           <button id="halte-toggle-haltes" class="halte-filter-btn">Sembunyikan Halte</button>
           <div style="flex:1;min-width:8px;"></div>
           <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
             <label for="halte-wilayah-filter"
-              style="font-size:12px;font-weight:600;color:var(--text-soft);text-transform:uppercase;letter-spacing:0.06em;white-space:nowrap;">Wilayah:</label>
+              style="font-size:12px;font-weight:600;color:var(--text-soft);white-space:nowrap;">Wilayah:</label>
             <select id="halte-wilayah-filter" style="
                 font-size:12px;
                 font-family:inherit;
@@ -1587,7 +1539,7 @@
             border-radius: 12px;
             border: 1px solid var(--border-light);
             overflow: hidden;
-            background: #E8E3D8;
+            background: #E8EEEA;
             position: relative;
             z-index: 0;
           "></div>
@@ -1623,13 +1575,12 @@
   <!-- BUS SPECS -->
   <section data-reading-section class="busspec-section" id="Spesifikasi-Bus">
     <div class="container">
-      <div class="section-label">Armada Bus</div>
       <h2 class="section-title">Spesifikasi bus dan jadwal operasional</h2>
       <div class="busspec-grid">
         <div class="busspec-card">
           <div class="busspec-header">
             <div class="busspec-icon">
-              <img src="assets/bus-green-icon.svg" loading="lazy" decoding="async" alt="White bus icon on green background">
+              <i class="bi bi-bus-front-fill" aria-hidden="true"></i>
             </div>
             <div>
               <div class="busspec-name">Bus Besar 1 (12 meter)</div>
@@ -1653,7 +1604,7 @@
         <div class="busspec-card">
           <div class="busspec-header">
             <div class="busspec-icon">
-              <img src="assets/bus-green-icon.svg" loading="lazy" decoding="async" alt="White bus icon on green background">
+              <i class="bi bi-bus-front-fill" aria-hidden="true"></i>
             </div>
             <div>
               <div class="busspec-name">Bus Besar 2 (10 meter)</div>
@@ -1676,7 +1627,7 @@
         <div class="busspec-card">
           <div class="busspec-header">
             <div class="busspec-icon">
-              <img src="assets/bus-green-icon.svg" loading="lazy" decoding="async" alt="White bus icon on green background">
+              <i class="bi bi-bus-front-fill" aria-hidden="true"></i>
             </div>
             <div>
               <div class="busspec-name">Bus Sedang (9 meter)</div>
@@ -1700,7 +1651,7 @@
         <div class="busspec-card">
           <div class="busspec-header">
             <div class="busspec-icon">
-              <img src="assets/bus-green-icon.svg" loading="lazy" decoding="async" alt="White bus icon on green background">
+              <i class="bi bi-bus-front-fill" aria-hidden="true"></i>
             </div>
             <div>
               <div class="busspec-name">Mikrobus</div>
@@ -1748,7 +1699,6 @@
   <!-- INFRASTRUCTURE -->
   <section data-reading-section class="infra-section" id="Depo">
     <div class="container">
-      <div class="section-label">Infrastruktur Pendukung</div>
       <h2 class="section-title">Depo BRT</h2>
 
       <!-- Depot intro -->
@@ -1769,31 +1719,23 @@
       <div class="depot-cards-grid">
 
         <!-- Cicaheum -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/depo-cicaheum.webp" width="680" height="325" alt="Foto Terminal Cicaheum yang akan menjadi Depo BRT"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Cicaheum</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kota Bandung &middot; Terminal
-                Cicaheum eksisting</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Cicaheum</h3><div class="photo-card-meta">Kota Bandung &middot; Terminal Cicaheum eksisting</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Cicaheum dibangun
               di dalam area Terminal Cicaheum yang sudah ada, memanfaatkan lahan milik Pemerintah Kota Bandung seluas
               sekitar <strong>10.058 m&sup2;</strong>. Depo ini menjadi ujung timur operasional BRT, melayani rute-rute
               yang berawal atau berakhir di sisi timur Kota Bandung.</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">57</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">4.980 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1801,38 +1743,30 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> Pilar Dasar Membangun &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> Pilar Dasar Membangun<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> Pemkot Bandung
             </div>
           </div>
         </div>
 
         <!-- Leuwipanjang -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/depo-leuwipanjang.webp" width="1333" height="622" alt="Foto Terminal Leuwipanjang yang akan menjadi Depo BRT"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,40,80,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Leuwipanjang</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kota Bandung &middot; Bekas kantor
-                Dishub Kota Bandung</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Leuwipanjang</h3><div class="photo-card-meta">Kota Bandung &middot; Bekas kantor Dishub Kota Bandung</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Leuwipanjang
               dibangun di selatan Terminal Leuwipanjang, di atas lahan bekas kantor Dinas Perhubungan Kota Bandung yang
               telah selesai dibongkar. Total lahan yang digunakan sekitar <strong>6.298 m&sup2;</strong>, dengan status
               kepemilikan sebagian milik Pemkot Bandung dan sebagian milik Kementerian Perhubungan.</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">29</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">3.962 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1840,34 +1774,27 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> Abadi Prima Intikarya &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> Abadi Prima Intikarya<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> Pemkot Bandung + Kemenhub
             </div>
           </div>
         </div>
 
         <!-- Cinunuk -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/depo-cinunuk.webp" width="369" height="210" alt="Foto rencana Depo Cinunuk"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Cinunuk</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kabupaten Bandung &middot; Graha Perhubungan</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Cinunuk</h3><div class="photo-card-meta">Kabupaten Bandung &middot; Graha Perhubungan</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Cinunuk akan dibangun di Graha Perhubungan, di lahan yang saat ini dimanfaatkan oleh UPTD LLAJ Dinas Perhubungan Provinsi Jawa Barat. Depo ini akan menjadi depo BRT utama di Cekungan Bandung yang dan dapat menampung lebih dari 140 bus, serta menjadi fasilitas untuk rute-rute timur, seperti rute-rute Jatinangor, Tegalluar, dan Antapani.</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">140+</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">24.000 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1875,34 +1802,27 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> Belum Ditentukan &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> Belum Ditentukan<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> -
             </div>
           </div>
         </div>
 
         <!-- Padalarang -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/padalarang-depot-render.webp" width="1395" height="818" alt="Render rencana Depo Padalarang"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Padalarang</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kabupaten Bandung Barat &middot; Terminal Curug Agung</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Padalarang</h3><div class="photo-card-meta">Kabupaten Bandung Barat &middot; Terminal Curug Agung</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Padalarang akan dibangun di tempat yang saat ini menjadi Terminal Curug Agung. Lokasi tersebut hanya berjarak 500 meter dari Stasiun Padalarang sehingga dapat mendukung konektivitas. Depo ini akan menjadi fasilitas untuk rute-rute barat Cekungan Bandung.</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">35</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">4.000 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1910,34 +1830,27 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> KSO Aza Banar + Bahana Suprindo Kreasi &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> KSO Aza Banar + Bahana Suprindo Kreasi<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> -
             </div>
           </div>
         </div>
 
         <!-- Soreang -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/soreang-depot-render.webp" width="1404" height="814" alt="Render rencana Depo Soreang"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Soreang</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kabupaten Bandung &middot; Selatan RSUD Otto Iskandar Dinata</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Soreang</h3><div class="photo-card-meta">Kabupaten Bandung &middot; Selatan RSUD Otto Iskandar Dinata</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Soreang akan dibangun di lahan yang berada di selatan RSUD Otto Iskandar Dinata, belakang kantor Baznas. Depo ini akan menjadi fasilitas untuk rute-rute bus di wilayah selatan Cekungan Bandung</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">75</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">8.000 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1945,34 +1858,27 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> Pilar Dasar Membangun &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> Pilar Dasar Membangun<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> -
             </div>
           </div>
         </div>
 
         <!-- Majalaya -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:180px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/majalaya-depot-render.webp" width="1433" height="827" alt="Render rencana Depo Majalaya"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Depo Bus</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Majalaya</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Kabupaten Bandung &middot; Terminal Majalaya Baru</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Majalaya</h3><div class="photo-card-meta">Kabupaten Bandung &middot; Terminal Majalaya Baru</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:18px;">Depo Majalaya akan dibangun di Terminal Majalaya Baru. Depo ini akan menjadi fasilitas untuk rute-rute yang melayani tenggara wilayah Cekungan Bandung</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">28</div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Kapasitas parkir bus</div>
               </div>
-              <div style="background:var(--warm-stone);border-radius:10px;padding:14px 16px;">
+              <div style="background:var(--card-inner);border-radius:10px;padding:14px 16px;">
                 <div style="font-size:22px;font-weight:800;color:var(--brand-green);line-height:1.1;">3.346 <span
                     style="font-size:14px;font-weight:500;">m&sup2;</span></div>
                 <div style="font-size:12px;color:var(--text-soft);margin-top:3px;">Total luas fasilitas depo</div>
@@ -1980,7 +1886,7 @@
             </div>
             <div
               style="font-size:12px;color:var(--text-soft);line-height:1.6;border-top:1px solid var(--border-light);padding-top:14px;">
-              <strong style="color:var(--text-mid);">Kontraktor:</strong> Aulia Multi Sarana &nbsp;&middot;&nbsp;
+              <strong style="color:var(--text-mid);">Kontraktor:</strong> Aulia Multi Sarana<br>
               <strong style="color:var(--text-mid);">Kepemilikan lahan:</strong> -
             </div>
           </div>
@@ -1990,41 +1896,39 @@
 
       <!-- What's inside a depot -->
       <div
-        style="background:var(--warm-stone);border:1px solid var(--border-light);border-radius:14px;padding:28px 32px;margin-bottom:48px;">
-        <div
-          style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-soft);margin-bottom:14px;">
-          Fasilitas yang Dibangun di Setiap Depo</div>
-        <p style="font-size:16px;font-weight:700;color:var(--text-dark);font-family:'Lora',serif;margin-bottom:16px;">
+        style="background:var(--card);border-radius:14px;padding:28px 32px;margin-bottom:48px;">
+        
+        <p style="font-size:16px;font-weight:700;color:var(--text-dark);margin-bottom:16px;">
           Lebih dari sekadar tempat parkir bus</p>
         <div class="depot-facilities-grid">
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Area parkir dan
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Area parkir dan
             manuver bus
           </div>
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Stasiun pengisian
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Stasiun pengisian
             bahan bakar atau daya
           </div>
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Fasilitas pencucian
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Fasilitas pencucian
             bus
           </div>
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Bengkel perawatan
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Bengkel perawatan
             dan perbaikan utama
           </div>
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Body shop
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Body shop
             (pengecatan)
           </div>
           <div
-            style="background:var(--white);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
-            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;">&#10003;</span>Kantor administrasi
+            style="background:var(--card-inner);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-mid);line-height:1.5;">
+            <span style="color:var(--brand-green);font-weight:700;margin-right:6px;"><i class="bi bi-check-lg" aria-hidden="true"></i></span>Kantor administrasi
             dan operasional
           </div>
         </div>
@@ -2036,9 +1940,8 @@
       <!-- Social impact - minimal 
       <div
         style="background:var(--accent-yellow-pale);border:1px solid #F0DC60;border-radius:14px;padding:24px 28px;margin-bottom:48px;">
-        <div
-          style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent-yellow-dark);margin-bottom:10px;">
-          Catatan Dampak Sosial</div>
+        <div style="font-size:15px;font-weight:600;color:var(--accent-yellow-dark);margin-bottom:10px;">
+          Catatan dampak sosial</div>
         <p style="font-size:14px;color:var(--accent-yellow-dark);line-height:1.7;margin-bottom:0;">Terminal Cicaheum,
           yang akan menjadi depo, saat ini dihuni <strong>59 penyewa kios</strong> yang akan terdampak oleh renovasi.
           Terminal Leuwipanjang tidak memiliki penyewa kios yang teridentifikasi. Kompensasi dan relokasi mengacu pada
@@ -2049,10 +1952,8 @@
   </section>
 
   <!-- PENATAAN KAWASAN: Ciroyom, Andir, Stasiun Hall -->
-  <section data-reading-section id="Penataan-Kawasan"
-    style="background:var(--warm-cream);padding:80px 20px;">
+  <section data-reading-section id="Penataan-Kawasan">
     <div class="container">
-      <div class="section-label">Penataan Kawasan</div>
       <h2 class="section-title">Revitalisasi Pasar Ciroyom, Pasar Andir, dan Stasiun Hall</h2>
 
       <p style="font-size:16px;color:var(--text-mid);line-height:1.7;margin-bottom:20px;">Selain jalur, halte, dan depo,
@@ -2070,22 +1971,13 @@
       <div class="depot-cards-grid">
 
         <!-- Pasar Ciroyom & Andir -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:220px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/aksesibilitas-hlm19-2.webp" width="1435" height="819"
               alt="Rancangan penataan kawasan Pasar Andir dan Ciroyom dengan lapak tertata, jalur pejalan kaki, dan deretan toko"
               style="width:100%;height:100%;object-fit:cover;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Kawasan Pasar</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Pasar Ciroyom dan Pasar
-                Andir</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Jalan Rajawali &middot; Halte
-                Ciroyom, Rajawali Timur, dan Andir</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Pasar Ciroyom dan Pasar Andir</h3><div class="photo-card-meta">Jalan Rajawali &middot; Halte Ciroyom, Rajawali Timur, dan Andir</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:14px;">Pasar Ciroyom merupakan
               salah satu pasar tradisional terbesar di Kota Bandung, sedangkan Pasar Andir menjadi pusat perdagangan
@@ -2110,21 +2002,13 @@
         </div>
 
         <!-- Stasiun Hall -->
-        <div style="background:var(--white);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;">
+        <div class="photo-card" style="border-radius:16px;overflow:hidden;">
           <div style="height:220px;overflow:hidden;position:relative;">
             <img loading="lazy" decoding="async" src="assets/aksesibilitas-hlm19-1.webp" width="1435" height="835"
               alt="Rancangan Terminal Stasiun Hall dengan bangunan beratap tinggi dan peron angkot beratap kanopi"
               style="width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block;">
-            <div
-              style="position:absolute;bottom:0;left:0;right:0;padding:14px 20px;background:linear-gradient(to top, rgba(0,60,30,0.85) 0%, transparent 100%);">
-              <div
-                style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:rgba(255,255,255,0.7);margin-bottom:4px;">
-                Simpul Antarmoda</div>
-              <div style="font-size:20px;font-weight:700;color:white;font-family:'Lora',serif;">Stasiun Hall</div>
-              <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:2px;">Terminal dan Halte BRT
-                Stasiun Hall</div>
-            </div>
           </div>
+          <div class="photo-card-head"><h3 class="photo-card-name">Stasiun Hall</h3><div class="photo-card-meta">Terminal dan Halte BRT Stasiun Hall</div></div>
           <div style="padding:22px 24px;">
             <p style="font-size:14px;color:var(--text-mid);line-height:1.7;margin-bottom:14px;">Stasiun Hall merupakan
               titik pertemuan kereta api antarkota, kereta api komuter, angkot, bus antarkota dalam provinsi (AKDP), dan
@@ -2150,9 +2034,8 @@
 
       <div
         style="background:var(--accent-blue-pale);border-radius:14px;padding:24px 28px;margin-bottom:20px;">
-        <div
-          style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent-blue-dark);margin-bottom:10px;">
-          Apa Itu TOD?</div>
+        <div style="font-size:15px;font-weight:600;color:var(--accent-blue-dark);margin-bottom:10px;">
+          Apa itu TOD?</div>
         <p style="font-size:14px;color:var(--accent-blue-dark);line-height:1.7;margin-bottom:12px;">
           <em>Transit-Oriented Development</em> adalah pendekatan menata kota di sekitar simpul angkutan umum. Tempat
           berbelanja, bekerja, dan tinggal dibuat berdekatan dengan halte atau stasiun dan dihubungkan oleh jalur
@@ -2175,20 +2058,17 @@
   <!-- GOVERNANCE -->
   <section data-reading-section class="gov-section" id="Pemangku-Kepentingan">
     <div class="container">
-      <div class="section-label">Siapa yang Bertanggung Jawab?</div>
       <h2 class="section-title">Tata kelola program: dari pusat hingga kota</h2>
       <div class="gov-grid">
         <div>
           <p style="font-size:16px;color:var(--text-mid);line-height:1.7;margin-bottom:28px;">Program MASTRAN melibatkan
             banyak lapisan pemerintahan, mulai dari pendanaan skala multinasional hingga pemerintahan kota dan
             kabupaten. Berikut daftar pemangku kepentingan dalam program MASTRAN di Cekungan Bandung.</p>
-          <p
-            style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin-bottom:16px;">
-            Sumber Pendanaan</p>
+          <p style="font-size:17px;font-weight:600;color:var(--ink);margin-bottom:16px;">
+            Sumber pendanaan</p>
           <div class="gov-layers" style="margin-bottom: 1em;">
             <div class="gov-layer">
               <div class="gov-content" style="border-left-color:var(--accent-blue-dark)">
-                <div class="gov-level">Multilateral</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/World Bank Logo.svg" loading="lazy" decoding="async" alt="World Bank Logo">
@@ -2198,6 +2078,7 @@
                   </div>
                 </div>
                 <div class="gov-name">Bank Dunia + Agence Fran&ccedil;aise de D&eacute;veloppement (AFD)</div>
+                <div class="gov-level">Multilateral</div>
                 <div class="gov-role">Memberikan pinjaman masing-masing sebesar US$224 juta dan US$40 juta untuk
                   pembangunan prasarana dan peningkatan sumber daya manusia dalam program MASTRAN di Cekungan Bandung
                   dan Mebidang.</div>
@@ -2205,7 +2086,6 @@
             </div>
             <div class="gov-layer">
               <div class="gov-content">
-                <div class="gov-level">Daerah &mdash; Pemerintah Provinsi, Kota, dan Kabupaten</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Jawa Barat Logo.svg" loading="lazy" decoding="async" alt="Jawa Barat Logo">
@@ -2227,44 +2107,43 @@
                   </div>
                 </div>
                 <div class="gov-name">Enam Pemerintah Daerah di Jawa Barat</div>
+                <div class="gov-level">Pemerintah provinsi, kota, dan kabupaten, tingkat daerah</div>
                 <div class="gov-role">Pemerintah Provinsi Jawa Barat serta pemerintah daerah di lima kota dan kabupaten
                   menyediakan dana subsidi <i>public service obligation</i> (PSO) untuk operasional layanan BRT.</div>
               </div>
             </div>
           </div>
-          <p
-            style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin-bottom:16px;">
-            Pemilik, Pengelola, dan Regulator</p>
+          <p style="font-size:17px;font-weight:600;color:var(--ink);margin-bottom:16px;">
+            Pemilik, pengelola, dan regulator</p>
           <div class="gov-layers">
             <div class="gov-layer" style="border-left-color:var(--accent-blue-dark)">
               <div class="gov-content">
-                <div class="gov-level">Nasional &mdash; Pemilik Proyek</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Kemenhub Logo.svg" loading="lazy" decoding="async" alt="Kemenhub Logo">
                   </div>
                 </div>
                 <div class="gov-name">Kementerian Perhubungan RI (Ditjen Perhubungan Darat / PMU)</div>
+                <div class="gov-level">Pemilik proyek, tingkat nasional</div>
                 <div class="gov-role">Kementerian Perhubungan adalah pemilik proyek. Direktorat Jenderal Perhubungan
                   Darat mengelola pelaksanaan teknis melalui Program Management Unit (PMU).</div>
               </div>
             </div>
             <div class="gov-layer" style="border-left-color:var(--accent-blue-dark)">
               <div class="gov-content">
-                <div class="gov-level">Nasional &mdash; Pengelola Pinjaman</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Kemenkeu Logo.svg" loading="lazy" decoding="async" alt="Kemenkeu Logo">
                   </div>
                 </div>
                 <div class="gov-name">Kementerian Keuangan RI</div>
+                <div class="gov-level">Pengelola pinjaman, tingkat nasional</div>
                 <div class="gov-role">Pinjaman dari Bank Dunia dan AFD mengalir melalui Kementerian Keuangan sebagai
                   on-lending ke Kemenhub.</div>
               </div>
             </div>
             <div class="gov-layer provincial">
               <div class="gov-content">
-                <div class="gov-level">Provinsi &mdash; Koordinator &amp; Operator Transisi</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Jawa Barat Logo.svg" loading="lazy" decoding="async" alt="Pemprov Jabar Logo">
@@ -2276,15 +2155,13 @@
                     <img src="assets/logo/Jasa Sarana Logo.svg" loading="lazy" decoding="async" alt="PT Jasa Sarana Logo">
                   </div>
                 </div>
-                <div class="gov-name">Pemerintah Provinsi Jawa Barat &middot; Dishub Jabar &middot; PT Jasa Sarana</div>
-                <div class="gov-role">Dishub Jabar mengoordinasikan lintas kota/kabupaten. PT Jasa Sarana (BUMD Provinsi
-                  Jawa Barat) ditunjuk sebagai operator transisi sementara berdasarkan Pergub Jabar No. 53/2023, mulai 1
-                  Januari 2025 hingga BUMD permanen terbentuk.</div>
+                <div class="gov-name">Pemerintah Provinsi Jawa Barat, Dishub Jabar, dan PT Jasa Sarana</div>
+                <div class="gov-level">Koordinator, pengelola, dan mantan operator transisi, tingkat provinsi</div>
+                <div class="gov-role">Dishub Jabar mengoordinasikan lintas kota/kabupaten dan kini mengelola layanan Metro Jabar Trans secara langsung. Sebelumnya, PT Jasa Sarana (BUMD Provinsi Jawa Barat) menjadi operator transisi sementara berdasarkan Pergub Jabar No. 53/2023, mulai 1 Januari 2025 hingga masa penugasannya selesai.</div>
               </div>
             </div>
             <div class="gov-layer city">
               <div class="gov-content">
-                <div class="gov-level">Kota/Kabupaten &mdash; 5 Daerah</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Kota Bandung Logo.svg" loading="lazy" decoding="async" alt="Kota Bandung Logo">
@@ -2304,19 +2181,20 @@
                 </div>
                 <div class="gov-name">Kota Bandung &middot; Kota Cimahi &middot; Kabupaten Bandung &middot; Kabupaten
                   Bandung Barat &middot; Kabupaten Sumedang</div>
+                <div class="gov-level">5 daerah, tingkat kota/kabupaten</div>
                 <div class="gov-role">Masing-masing bertanggung jawab atas BRT di wilayahnya, termasuk perizinan,
                   pengawasan, dan pengelolaan manfaat BRT.</div>
               </div>
             </div>
             <div class="gov-layer" style="border-left-color:var(--accent-blue)">
               <div class="gov-content">
-                <div class="gov-level">BUMD Permanen &mdash; Sedang Direncanakan</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
-                    <div class="gov-icon">&#127959;</div>
+                    <div class="gov-icon"><i class="bi bi-cone-striped" aria-hidden="true"></i></div>
                   </div>
                 </div>
                 <div class="gov-name">BUMD Kerjasama Antardaerah (belum terbentuk)</div>
+                <div class="gov-level">BUMD permanen, sedang direncanakan</div>
                 <div class="gov-role">Akan menjadi operator tetap dengan Pemprov Jabar dan 5 kota/kabupaten sebagai
                   pemegang saham.</div>
               </div>
@@ -2324,12 +2202,10 @@
           </div>
         </div>
         <div>
-          <p
-            style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin-bottom:16px;">
-            Konsultan Perencana dan Pengawas</p>
+          <p style="font-size:17px;font-weight:600;color:var(--ink);margin-bottom:16px;">
+            Konsultan perencana dan pengawas</p>
           <div class="consultants-section">
             <div class="consultant-card">
-              <div class="consultant-category">PrMC &mdash; Program Management Consultant</div>
               <div class="gov-logos">
                 <div class="gov-logo-box">
                   <img src="assets/logo/ARUP Logo.svg" loading="lazy" decoding="async" alt="ARUP Logo">
@@ -2339,11 +2215,11 @@
                 </div>
               </div>
               <div class="consultant-name">ARUP + Perentjana Djaja</div>
+              <div class="consultant-category">PrMC, Program Management Consultant</div>
               <div class="consultant-desc">Merancang dan mengelola program, menilai kapasitas nasional, melakukan
                 pengembangan institusional, serta mengembangkan database transportasi perkotaan.</div>
             </div>
             <div class="consultant-card">
-              <div class="consultant-category">PMC &mdash; Project Management Consultant</div>
               <div class="gov-logos">
                 <div class="gov-logo-box">
                   <img src="assets/logo/egis Logo.svg" loading="lazy" decoding="async" alt="Egis Logo">
@@ -2356,11 +2232,11 @@
                 </div>
               </div>
               <div class="consultant-name">Egis + Avenew Indonesia + Yooshin Engineering</div>
+              <div class="consultant-category">PMC, Project Management Consultant</div>
               <div class="consultant-desc">Perencanaan operasi, pengadaan, penyusunan spesifikasi ITS, pengawasan aspek
                 lingkungan dan sosial, serta pengembangan organisasi BRT.</div>
             </div>
             <div class="consultant-card">
-              <div class="consultant-category">Konsultan DED &amp; Pengawas</div>
               <div class="gov-logos">
                 <div class="gov-logo-box">
                   <img src="assets/logo/Dohwa Logo.svg" loading="lazy" decoding="async" alt="Dohwa Engineering Logo">
@@ -2370,28 +2246,26 @@
                 </div>
               </div>
               <div class="consultant-name">Dohwa Engineering + Lenggogeni</div>
+              <div class="consultant-category">Konsultan DED &amp; pengawas</div>
               <div class="consultant-desc">Membuat detailed engineering design (selesai) dan menjadi pengawas
                 konstruksi.</div>
             </div>
             <div class="consultant-card">
-              <div class="consultant-category">Konsultan DED Peningkatan Aksesibilitas Koridor BRT dan Depo Tambahan
-              </div>
               <div class="gov-logos">
                 <div class="gov-logo-box">
                   <img src="assets/logo/Winsolusi Logo.svg" loading="lazy" decoding="async" alt="Winsolusi Konsultan Logo">
                 </div>
               </div>
               <div class="consultant-name">Winsolusi Konsultan</div>
+              <div class="consultant-category">Konsultan DED peningkatan aksesibilitas koridor BRT dan depo tambahan</div>
               <div class="consultant-desc">Membuat detailed engineering design (DED) untuk empat depo tambahan, yakni di Cinunuk, Padalarang, Soreang, dan Majalaya, serta perencanaan untuk peningkatan aksesibilitas di sepanjang koridor BRT, meliputi aksesibilitas di sekitar Halte BRT Alun-alun Bandung, penataan kawasan komersial dan simpul transportasi di Terminal Stasiun Hall, rancangan halte bus ikonik Taman Tegallega, tempat parkir di Taman Tegallega, pengisian daya bus bawah tanah di Taman Tegallega, rencana <i>park-and-ride</i> di Kiara Artha Park, dan penataan kawasan Pasar Ciroyom-Andir.</div>
             </div>
           </div>
-          <p
-            style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin:28px 0 16px;">
-            Kontraktor Pelaksana</p>
+          <p style="font-size:17px;font-weight:600;color:var(--ink);margin:28px 0 16px;">
+            Kontraktor pelaksana</p>
           <div class="contractors-list">
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope"><span class="italic-term">On-Corridor</span></div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Abipraya Logo.svg" loading="lazy" decoding="async" alt="Abipraya Logo">
@@ -2401,6 +2275,7 @@
                   </div>
                 </div>
                 <div class="contractor-name">KSO Brantas Abipraya (Persero) + Sumber Bangun Sentosa</div>
+                <div class="contractor-scope"><span class="italic-term">On-corridor</span></div>
                 <div class="contractor-desc">Membangun jalur <span class="italic-term">on-corridor</span>, antara lain
                   perkerasan jalan, separator, halte, dan infrastruktur pendukung lainnya di sepanjang Koridor BRT.
                 </div>
@@ -2408,82 +2283,82 @@
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope"><span class="italic-term">Off-Corridor Tahap 1</span></div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/SBS Logo.svg" loading="lazy" decoding="async" alt="Sumber Bangun Sentosa Logo">
                   </div>
                 </div>
                 <div class="contractor-name">Sumber Bangun Sentosa</div>
+                <div class="contractor-scope"><span class="italic-term">Off-corridor tahap 1</span></div>
                 <div class="contractor-desc">Membangun 256 perhentian &amp; halte di jaringan <span
                     class="italic-term">off-corridor</span> yang menjadi prioritas untuk dibangun pada 2026.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope"><span class="italic-term">Off-Corridor Tahap 2</span></div>
                 <div class="gov-logos">
                   <div class="gov-logo-box"></div>
                 </div>
                 <div class="contractor-name">Bumi Karsa</div>
+                <div class="contractor-scope"><span class="italic-term">Off-corridor tahap 2</span></div>
                 <div class="contractor-desc">Membangun 438 perhentian &amp; halte di jaringan <span
                     class="italic-term">off-corridor</span> yang belum dibangun pada tahap 1.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope">Depo Leuwipanjang</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Abadi Prima Intikarya Logo.svg" loading="lazy" decoding="async" alt="Abadi Prima Intikarya Logo">
                   </div>
                 </div>
                 <div class="contractor-name">Abadi Prima Intikarya</div>
+                <div class="contractor-scope">Depo Leuwipanjang</div>
                 <div class="contractor-desc">Membangun depo bus di Leuwipanjang.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope">Depo Cicaheum</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Pilar Dasar Membangun Logo.svg" loading="lazy" decoding="async" alt="Pilar Dasar Membangun Logo">
                   </div>
                 </div>
                 <div class="contractor-name">Pilar Dasar Membangun</div>
+                <div class="contractor-scope">Depo Cicaheum</div>
                 <div class="contractor-desc">Membangun depo bus di Cicaheum.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope">Depo Padalarang</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box"></div>
                   <div class="gov-logo-box"></div>
                 </div>
                 <div class="contractor-name">KSO Aza Banar + Bahana Suprindo Kreasi</div>
+                <div class="contractor-scope">Depo Padalarang</div>
                 <div class="contractor-desc">Membangun depo bus di Padalarang.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope">Depo Soreang</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box">
                     <img src="assets/logo/Pilar Dasar Membangun Logo.svg" loading="lazy" decoding="async" alt="Pilar Dasar Membangun Logo">
                   </div>
                 </div>
                 <div class="contractor-name">Pilar Dasar Membangun</div>
+                <div class="contractor-scope">Depo Soreang</div>
                 <div class="contractor-desc">Membangun depo bus di Soreang.</div>
               </div>
             </div>
             <div class="contractor-item">
               <div class="contractor-detail">
-                <div class="contractor-scope">Depo Majalaya</div>
                 <div class="gov-logos">
                   <div class="gov-logo-box"></div>
                 </div>
                 <div class="contractor-name">Aulia Multi Sarana</div>
+                <div class="contractor-scope">Depo Majalaya</div>
                 <div class="contractor-desc">Membangun depo bus di Majalaya.</div>
               </div>
             </div>
@@ -2497,17 +2372,15 @@
   <!-- FUNDING -->
   <section data-reading-section class="funding-section" id="Pendanaan">
     <div class="container">
-      <div class="section-label">Pendanaan</div>
       <h2 class="section-title">Dari mana dana untuk membangun dan menjalankan BRT?</h2>
       <div class="funding-grid">
         <div class="funding-col">
-          <div class="funding-col-label">Konstruksi dan Pengembangan Awal</div>
-          <h3 class="funding-col-title">MASTRAN, dipimpin Kementerian Perhubungan</h3>
+          <h3 class="funding-col-title">Konstruksi dan pengembangan awal MASTRAN, dipimpin Kementerian Perhubungan</h3>
           <p class="funding-col-desc">Pembangunan prasarana dan penguatan kelembagaan BRT dibiayai pinjaman Bank Dunia
             dan AFD melalui program MASTRAN. Pinjaman ini disalurkan Kementerian Keuangan ke Kementerian Perhubungan
             sebagai pemilik proyek, dan dipakai untuk Cekungan Bandung serta Mebidang.</p>
           <div class="funding-breakdown">
-            <div class="funding-breakdown-label">Sumber Pendanaan (Bandung dan Medan)</div>
+            <div class="funding-breakdown-label">Sumber pendanaan (Bandung dan Medan)</div>
             <div class="funding-rows">
               <div class="funding-row-item">
                 <div class="funder-name">Bank Dunia</div>
@@ -2526,13 +2399,12 @@
           </div>
         </div>
         <div class="funding-col">
-          <div class="funding-col-label">Operasional</div>
-          <h3 class="funding-col-title">Metro Jabar Trans, ditanggung pemerintah daerah</h3>
+          <h3 class="funding-col-title">Operasional Metro Jabar Trans, ditanggung pemerintah daerah</h3>
           <p class="funding-col-desc">Setelah beroperasi, layanan Metro Jabar Trans membutuhkan subsidi <i>public
               service obligation</i> (PSO). Subsidi ini ditanggung bersama oleh Pemerintah Provinsi Jawa Barat dan lima
             pemerintah kota dan kabupaten di Cekungan Bandung.</p>
           <div class="funding-breakdown">
-            <div class="funding-breakdown-label">Porsi Subsidi PSO 2027</div>
+            <div class="funding-breakdown-label">Porsi subsidi PSO 2027</div>
             <div class="pso-split" role="img"
               aria-label="Porsi subsidi PSO 2027: Pemkot Bandung 42,97%, Pemprov Jawa Barat 30,96%, Pemkab Bandung 16,26%, Pemkab Bandung Barat 7,56%, Pemkot Cimahi 1,23%, Pemkab Sumedang 1,02%">
               <div class="pso-seg pso-c1" style="flex-basis:42.97%" title="Pemkot Bandung: 42,97%"></div>
@@ -2567,12 +2439,10 @@
   <!-- SOCIAL ISSUES -->
   <section data-reading-section class="social-section" id="Isu-Sosial">
     <div class="container">
-      <div class="section-label">Isu Sosial</div>
       <h2 class="section-title">Dampak proyek terhadap masyarakat</h2>
       <div class="social-grid">
         <div class="social-card">
-          <div class="social-card-icon">&#128226;</div>
-          <div class="social-card-label">Kesadaran Publik</div>
+          <div class="social-card-icon"><i class="bi bi-megaphone-fill" aria-hidden="true"></i></div>
           <h3>Banyak warga belum tahu, tapi mendukung</h3>
           <p>Survei yang dilakukan kepada masyarakat di sekitar terminal dan sepanjang lokasi rencana koridor BRT
             menemukan bahwa <strong>46% responden belum mengetahui</strong> adanya proyek BRT di Cekungan Bandung.
@@ -2595,8 +2465,7 @@
           </div>
         </div>
         <div class="social-card">
-          <div class="social-card-icon">&#128662;</div>
-          <div class="social-card-label">Dampak pada Angkot</div>
+          <div class="social-card-icon"><i class="bi bi-taxi-front-fill" aria-hidden="true"></i></div>
           <h3>Angkot tidak dihapus, melainkan akan direformasi</h3>
           <p>Berdasarkan kajian yang tercantum dalam laporan ESIA, rute BRT akan bersinggungan dengan <strong>48 rute
               angkot</strong>, dengan 8 di antaranya memiliki tumpang tindih lebih dari 80%. Diperkirakan sekitar
@@ -2622,8 +2491,7 @@
           </div>
         </div>
         <div class="social-card">
-          <div class="social-card-icon">&#128717;</div>
-          <div class="social-card-label">Pedagang Kaki Lima (PKL)</div>
+          <div class="social-card-icon"><i class="bi bi-bag-fill" aria-hidden="true"></i></div>
           <h3>1.735 PKL di sepanjang koridor</h3>
           <p>Survei LARAP mengidentifikasi <strong>1.735 pedagang kaki lima (PKL)</strong> di sepanjang koridor BRT,
             depo, terminal, dan <i>end station</i>. PKL dikategorikan berdasarkan zonasi Perda Kota Bandung No. 4/2011:
@@ -2652,8 +2520,7 @@
               restoration</i>) sesuai LARAP yang telah disetujui (2025).</p>
         </div>
         <div class="social-card">
-          <div class="social-card-icon">&#127978;</div>
-          <div class="social-card-label">Penyewa Kios &amp; Terminal</div>
+          <div class="social-card-icon"><i class="bi bi-shop" aria-hidden="true"></i></div>
           <h3>124 penyewa kios di terminal yang direnovasi</h3>
           <p>Terminal Cicaheum (calon depo), Terminal Antapani, dan Terminal Ledeng akan direnovasi total sebagai bagian
             dari proyek. Hal ini berdampak pada <strong>124 penyewa kios</strong> yang saat ini beroperasi di ketiga
@@ -2669,9 +2536,8 @@
   </section>
 
   <!-- PROJECT STATUS -->
-  <section data-reading-section style="background:var(--warm-cream);padding:80px 20px;" id="Status">
+  <section data-reading-section id="Status">
     <div class="container">
-      <div class="section-label">Status Proyek</div>
       <h2 class="section-title">Seberapa jauh proyek ini sudah berjalan?</h2>
       <p style="font-size:16px;color:var(--text-mid);line-height:1.7;margin-bottom:40px;">Proyek MASTRAN terdiri dari
         beberapa komponen besar yang berjalan bersamaan, dari studi, desain, hingga konstruksi fisik dan persiapan
@@ -2681,12 +2547,10 @@
       <div class="status-grid">
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Koridor &amp; Halte <span class="italic-term">On-Corridor</span></div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Konstruksi Berjalan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Konstruksi Berjalan</span></div>
+          <h3 class="consultant-category">Koridor &amp; halte <span class="italic-term">on-corridor</span></h3>
           <div class="consultant-name">36 halte (di luar 2 halte ikonik) dan jalur khusus sepanjang 21,7 km</div>
           <div class="consultant-desc">Konstruksi fisik halte <span class="italic-term">on-corridor</span> telah
             berjalan. Kerja sama operasi (KSO) Brantas Abipraya (Persero) dan Sumber Bangun
@@ -2694,69 +2558,56 @@
             sepanjang koridor BRT. Pekerjaan yang dilakukan
             termasuk pemasangan separator, marka jalan, dan peningkatan trotoar dalam radius 300 meter dari setiap
             halte. Koridor BRT memiliki total 38 halte. Paket pekerjaan ini mencakup 36 halte, sedangkan dua halte ikonik, yaitu Alun-Alun Bandung dan Taman Tegallega arah timur, dibangun melalui paket terpisah.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Konstruksi halte dan jalur telah dimulai di sepanjang rencana koridor BRT. Konstruksi diprioritaskan pada halte dan trotoar. Pekerjaan geometri jalan juga telah berlangsung di beberapa ruas.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Konstruksi halte dan jalur telah dimulai di sepanjang rencana koridor BRT. Konstruksi diprioritaskan pada halte dan trotoar. Pekerjaan geometri jalan juga telah berlangsung di beberapa ruas.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Halte Ikonik</div>
-            <span class="status-badge"
-              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;">&#9654;
-              Proses Tender</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Proses Tender</span></div>
+          <h3 class="consultant-category">Halte ikonik</h3>
           <div class="consultant-name">Halte ikonik di Alun-alun Bandung dan Taman Tegallega Arah Timur
           </div>
           <div class="consultant-desc">Dua halte ikonik di koridor BRT (<i>on corridor</i>), yaitu di Alun-alun Bandung dan Taman Tegallega Arah Timur. Selain berfungsi utama sebagai tempat penumpang naik/turun, halte ini juga dirancang sebagai <i>landmark</i> transportasi perkotaan.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Proses tender sedang dilaksanakan.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Proses tender sedang dilaksanakan.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Penataan Kawasan</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Persiapan Konstruksi</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Persiapan Konstruksi</span></div>
+          <h3 class="consultant-category">Penataan kawasan</h3>
           <div class="consultant-name">Penataan kawasan komersial dan simpul transportasi di Stasiun Hall dan Pasar Ciroyom-Andir
           </div>
           <div class="consultant-desc">Penataan kawasan Stasiun Hall sebagai kawasan komersial dan simpul transportasi, serta kawasan Pasar Ciroyom-Andir sebagai kawasan komersial dan retail di koridor BRT Cekungan Bandung.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Tender dinyatakan selesai dengan PT PP Urban dinyatakan sebagai pemenang.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Tender dinyatakan selesai dengan PT PP Urban dinyatakan sebagai pemenang.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Perhentian <span class="italic-term">Off-Corridor</span> Tahap 1</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Konstruksi Berjalan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Konstruksi Berjalan</span></div>
+          <h3 class="consultant-category">Perhentian <span class="italic-term">off-corridor</span> tahap 1</h3>
           <div class="consultant-name">256 perhentian di 3 kota/kabupaten</div>
           <div class="consultant-desc">Kontraktor Sumber Bangun Sentosa sedang membangun 256 perhentian di jaringan
             <span class="italic-term">off-corridor</span> yang menjadi prioritas untuk dibangun pada 2026. Perhentian
             ini mencakup tiga jenis: pole, <i>shelter</i> kecil, dan <i>shelter</i> besar. Pembangunan tersebar di Kota
             Bandung, Kota Cimahi, dan Kabupaten Bandung.
           </div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>11 Oktober: Pekerjaan konstruksi perhentian <i>off-corridor</i> telah dimulai di sebagian besar lokasi
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Oktober</strong>: Pekerjaan konstruksi perhentian <i>off-corridor</i> telah dimulai di sebagian besar lokasi
                 prioritas (lihat lokasi di <a href="#Peta">peta interaktif</a>). Halte Hotel The One-O-One A menjadi halte <i>off-corridor</i> pertama yang dituntaskan
                 dan menjadi halte <i>off-corridor</i> percontohan. Sebagian halte telah diberi marka merah bertuliskan "BUS STOP", sementara sebagian lainnya masih dalam tahap pekerjaan rangka dan trotoar.
               </li>
@@ -2765,173 +2616,139 @@
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Perhentian <span class="italic-term">Off-Corridor</span> Tahap 2</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Persiapan Konstruksi</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Persiapan Konstruksi</span></div>
+          <h3 class="consultant-category">Perhentian <span class="italic-term">off-corridor</span> tahap 2</h3>
           <div class="consultant-name">Perhentian <i>off-corridor</i> yang tidak termasuk dalam tahap 1</div>
           <div class="consultant-desc">Sebanyak 438 perhentian <i>off-corridor</i> yang tidak termasuk dalam konstruksi tahap
             1 akan dibangun pada tahap 2.
           </div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>12 Desember: Tender dimenangkan oleh PT Bumi Karsa.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 12 Desember</strong>: Tender dimenangkan oleh PT Bumi Karsa.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category"><span class="italic-term">End Station Tahap 1</span></div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Konstruksi Berjalan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Konstruksi Berjalan</span></div>
+          <h3 class="consultant-category"><span class="italic-term">End station</span> tahap 1</h3>
           <div class="consultant-name"><i>End station</i> (stasiun/halte akhir) di terminus rute</div>
           <div class="consultant-desc">Termasuk dalam paket konstruksi <i>off corridor</i>, dikerjakan oleh kontraktor Sumber Bangun Sentosa. Sebanyak 10 <i>end station</i> akan dibangun di lokasi terminus rute BRT, yakni di Leuwipanjang, Cicaheum, Ledeng, Antapani, Dago, Cimahi, Elang, Riau, Dipatiukur, dan Tegalluar. Pembangunan <i>end station</i> ini mencakup fasilitas halte, trotoar, area tunggu penumpang, serta renovasi total seluruh area terminal di beberapa tempat.
           </div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>11 Oktober: Pekerjaan konstruksi <i>end station</i> telah berjalan di Antapani, Cimahi, Elang, dan Dipatiukur
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Oktober</strong>: Pekerjaan konstruksi <i>end station</i> telah berjalan di Antapani, Cimahi, Elang, dan Dipatiukur
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Park and Ride Kiara Artha</div>
-            <span class="status-badge"
-              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;">&#9654;
-              Proses Tender</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Proses Tender</span></div>
+          <h3 class="consultant-category"><i>Park and ride</i> Kiara Artha</h3>
           <div class="consultant-name">Pembangunan halte <span class="italic-term">off corridor</span> dan <span class="italic-term">park and ride</span> di Kiara Artha Park</div>
           <div class="consultant-desc">Pembuatan <i>park and ride</i> di Kiara Artha Park untuk mendukung aksesibilitas koridor BRT bagi masyarakat yang tidak terjangkau oleh jaringan transportasi umum awal (<i>first/last mile</i>) untuk menaiki BRT. Adanya <i>park and ride</i> memungkinkan masyarakat untuk memarkirkan kendaraan mereka sebelum naik BRT. Selain perbaikan trotoar untuk mengakses halte <i>on-corridor</i>, akan dibangun pula halte <i>off-corridor</i> di Kiara Artha Park untuk mengakomodasi <i>park-and-ride</i> ini.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Proses tender berada pada tahap 	Evaluasi Administrasi, Kualifikasi, Teknis, dan Harga.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Proses tender berada pada tahap 	Evaluasi Administrasi, Kualifikasi, Teknis, dan Harga.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Leuwipanjang</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Konstruksi Berjalan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Konstruksi Berjalan</span></div>
+          <h3 class="consultant-category">Depo BRT Leuwipanjang</h3>
           <div class="consultant-name">Depo BRT di Terminal Leuwipanjang</div>
           <div class="consultant-desc">Depo Leuwipanjang sedang dalam tahap konstruksi, dibangun oleh Abadi Prima
             Intikarya selaku pemenang tender konstruksi dan diawasi oleh Dohwa-Lenggogeni selaku Konsultan DED dan
             Pengawas. Depo ini akan menjadi fasilitas perawatan dan penyimpanan armada bus di sisi barat koridor
           </div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                18 November: Pekerjaan konstruksi bangunan depo tampak memasuki tahap akhir.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 18 November</strong>: Pekerjaan konstruksi bangunan depo tampak memasuki tahap akhir.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Cicaheum</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Konstruksi Berjalan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Konstruksi Berjalan</span></div>
+          <h3 class="consultant-category">Depo BRT Cicaheum</h3>
           <div class="consultant-name">Depo BRT di Bekas Terminal Cicaheum</div>
           <div class="consultant-desc">Depo Cicaheum dibangun di atas bekas Terminal Cicaheum, dilakukan oleh kontraktor
             Pilar Dasar Membangun selaku pemenang tender konstruksi dan diawasi oleh Dohwa-Lenggogeni
             selaku Konsultan DED dan Pengawas. Depo ini akan menjadi fasilitas perawatan dan penyimpanan armada bus di
             sisi utara koridor BRT.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Oktober: Kontraktor telah membersihkan lahan di bekas Terminal Cicaheum dan memulai pekerjaan konstruksi depo, termasuk pekerjaan tanah dan pondasi bangunan utama.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Oktober</strong>: Kontraktor telah membersihkan lahan di bekas Terminal Cicaheum dan memulai pekerjaan konstruksi depo, termasuk pekerjaan tanah dan pondasi bangunan utama.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Cinunuk</div>
-            <span class="status-badge"
-              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;">&#9654;
-              Proses Tender</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Proses Tender</span></div>
+          <h3 class="consultant-category">Depo BRT Cinunuk</h3>
           <div class="consultant-name">Depo di lahan Dinas Perhubungan Jawa Barat.
           </div>
           <div class="consultant-desc">Depo Cinunuk akan menjadi fasilitas perawatan dan penyimpanan armada bus di sisi timur koridor BRT.</div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Padalarang</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Persiapan Konstruksi</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Persiapan Konstruksi</span></div>
+          <h3 class="consultant-category">Depo BRT Padalarang</h3>
           <div class="consultant-name">Depo BRT di Terminal Curug Agung</div>
           <div class="consultant-desc">Depo Padalarang akan dibangun di Terminal Curug Agung, Kabupaten Bandung Barat, sekitar 500 meter dari Stasiun Padalarang. Depo ini akan menjadi fasilitas perawatan dan penyimpanan armada bus untuk rute-rute di wilayah barat Cekungan Bandung.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Tender dinyatakan selesai dan dimenangkan oleh KSO Aza Banar + Bahana Suprindo Kreasi.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Tender dinyatakan selesai dan dimenangkan oleh KSO Aza Banar + Bahana Suprindo Kreasi.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Soreang</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Persiapan Konstruksi</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Persiapan Konstruksi</span></div>
+          <h3 class="consultant-category">Depo BRT Soreang</h3>
           <div class="consultant-name">Depo BRT di selatan RSUD Otto Iskandar Dinata</div>
           <div class="consultant-desc">Depo Soreang akan dibangun di lahan di selatan RSUD Otto Iskandar Dinata, Kabupaten Bandung. Depo ini akan menjadi fasilitas perawatan dan penyimpanan armada bus untuk rute-rute di wilayah selatan Cekungan Bandung.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Tender dinyatakan selesai dan dimenangkan oleh Pilar Dasar Membangun.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Tender dinyatakan selesai dan dimenangkan oleh Pilar Dasar Membangun.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Depo BRT Majalaya</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Persiapan Konstruksi</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Persiapan Konstruksi</span></div>
+          <h3 class="consultant-category">Depo BRT Majalaya</h3>
           <div class="consultant-name">Depo BRT di Terminal Majalaya Baru</div>
           <div class="consultant-desc">Depo Majalaya akan dibangun di Terminal Majalaya Baru, Kabupaten Bandung. Depo ini akan menjadi fasilitas perawatan dan penyimpanan armada bus untuk rute-rute di wilayah tenggara Cekungan Bandung.</div>
-          <div class="note-box" style="margin-top:12px;"><i>Update</i>:<br />
-            <ul>
-              <li>
-                11 Desember: Tender dinyatakan selesai dan dimenangkan oleh Aulia Multi Sarana.
+          <div class="note-box" style="margin-top:12px;"><ul>
+              <li><strong>Update 11 Desember</strong>: Tender dinyatakan selesai dan dimenangkan oleh Aulia Multi Sarana.
               </li>
             </ul>
           </div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Detailed Engineering Design (DED)</div>
-            <span class="status-badge operating">&#10003; Selesai</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge operating"><i class="bi bi-check-lg" aria-hidden="true"></i> Selesai</span></div>
+          <h3 class="consultant-category"><i>Detailed engineering design</i> (DED)</h3>
           <div class="consultant-name">DED Awal Telah Selesai</div>
           <div class="consultant-desc">DED telah selesai disusun oleh Dohwa Engineering dan Lenggogeni. Dokumen
             teknis ini mencakup desain 6 tipe halte <i>on-corridor</i> (Tipe A&ndash;F), konfigurasi jalur bus, sistem
@@ -2941,12 +2758,10 @@
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Detailed Engineering Design (DED) Tambahan</div>
-            <span class="status-badge"
-              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;">&#9654;
-              Dalam Penyusunan</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-blue-pale);color:var(--accent-blue-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Dalam Penyusunan</span></div>
+          <h3 class="consultant-category"><i>Detailed engineering design</i> (DED) tambahan</h3>
           <div class="consultant-name">DED Tambahan untuk Depo dan Aksesibilitas</div>
           <div class="consultant-desc">DED tambahan sedang disusun oleh Winsolusi Konsultan. DED ini mencakup rancangan
             empat depo tambahan untuk operasional BRT, di samping Cicaheum dan Leuwipanjang, serta peningkatan
@@ -2955,39 +2770,33 @@
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Rute &amp; Operasional BRT</div>
-            <span class="status-badge"
-              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;">&#9654;
-              Beroperasi Sebagian</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-yellow-pale);color:var(--accent-yellow-dark);white-space:nowrap;"><i class="bi bi-play-fill" aria-hidden="true"></i>
+              Beroperasi Sebagian</span></div>
+          <h3 class="consultant-category">Rute &amp; operasional BRT</h3>
           <div class="consultant-name">18 rute utama + 29 rute feeder</div>
           <div class="consultant-desc">6 dari 18 rute sudah beroperasi sebagian sebagai Metro Jabar Trans (MJT) sejak 1
             Januari 2025, kelanjutan dari Trans Metro Pasundan dan Buratas. Sisa 12 rute belum beroperasi dan masih
-            dalam tahap persiapan. Selain itu, dari 29 rute feeder, baru 1 rute dari daftar tersebut yang telah beroperasi</div>
+            dalam tahap persiapan. Selain itu, dari 29 rute <i>feeder</i>, baru 2 rute dari daftar tersebut yang telah beroperasi, yaitu FD 6 dan FD 28.</div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Kelembagaan pengelola BRT</div>
-            <span class="status-badge"
-              style="background:var(--accent-red-pale);color:var(--accent-red-dark);white-space:nowrap;">&#9201;
-              Mundur</span>
-          </div>
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-red-pale);color:var(--accent-red-dark);white-space:nowrap;"><i class="bi bi-clock-fill" aria-hidden="true"></i>
+              Mundur</span></div>
+          <h3 class="consultant-category">Kelembagaan pengelola BRT</h3>
           <div class="consultant-name">BUMD permanen belum terbentuk</div>
           <div class="consultant-desc">Penugasan PT Jasa Sarana (BUMD Provinsi Jawa Barat) sebagai pengelola dalam masa transisi
 selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola BRT, pengelolaan dikembalikan ke Dishub Jabar.</div>
         </div>
 
         <div class="consultant-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px;">
-            <div class="consultant-category">Pengadaan Armada Bus</div>
-            <span class="status-badge"
-              style="background:var(--accent-red-pale);color:var(--accent-red-dark);white-space:nowrap;">&#9201;
-              Belum Dimulai</span>
-          </div>
-          <div class="consultant-name">Total 579 bus belum dilakukan pengadaan</div>
-          <div class="consultant-desc">Pengadaan total 579 armada bus, terdiri dari bus besar 12 meter untuk dan bus
+          <div class="status-card-pill"><span class="status-badge"
+              style="background:var(--accent-red-pale);color:var(--accent-red-dark);white-space:nowrap;"><i class="bi bi-clock-fill" aria-hidden="true"></i>
+              Belum Dimulai</span></div>
+          <h3 class="consultant-category">Pengadaan armada bus</h3>
+          <div class="consultant-name">Total 478 bus belum dilakukan pengadaan</div>
+          <div class="consultant-desc">Pengadaan total 478 armada bus, terdiri dari bus besar 12 meter untuk dan bus
             medium 9 meter, kemungkinan tidak termasuk dalam cakupan pinjaman Bank Dunia dan AFD. Proses pengadaan
             terpisah dan belum terlihat tanda dimulai.</div>
         </div>
@@ -3000,15 +2809,14 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
     <div class="container">
       <div class="faq-layout">
         <div>
-          <div class="section-label">Pertanyaan Umum</div>
           <h2 class="section-title">Yang paling sering ditanyakan wargi</h2>
           <div class="faq-list">
             <div class="faq-item">
-              <div class="faq-q">Apa itu BRT? <span class="faq-chevron">+</span></div>
+              <div class="faq-q">Apa itu BRT? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">BRT merupakan kependekan dari <b>bus rapid transit</b> atau <b>bus raya terpadu</b>. Moda transportasi massal ini menggunakan armada bus yang didukung oleh jalur khusus dan fasilitas pendukung lainnya, menjadikan moda ini lebih cepat dan andal dibandingkan bus biasa.</div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">Apa perbedaan koridor dan rute? <span class="faq-chevron">+</span></div>
+              <div class="faq-q">Apa perbedaan koridor dan rute? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">Dalam konteks program MASTRAN, <b>koridor</b> atau <b>koridor BRT</b> adalah
                 ruas-ruas jalan yang mendapatkan perlakuan khusus, seperti jalur khusus, marka pada lajur bus, dan
                 prioritas untuk bus di persimpangan. Sementara itu, <b>rute</b> merujuk pada perjalanan bus dari titik
@@ -3016,35 +2824,34 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
                 keandalan layanan.</div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">BRT di Cekungan Bandung program siapa? <span class="faq-chevron">+</span></div>
+              <div class="faq-q">BRT di Cekungan Bandung program siapa? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">BRT di Cekungan Bandung bukanlah program dari pemerintah pusat maupun satu pemerintah daerah saja. Program ini melibatkan kolaborasi lintas sektor antara pemerintah pusat, pemerintah daerah tingkat provinsi, pemerintah daerah tingkat kabupaten/kota, Bank Dunia, AFD, dan pemangku kepentingan lainnya. Untuk informasi lebih lanjut, baca bagian <a href="#Pemangku-Kepentingan">Pemangku Kepentingan</a>.</div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">Siapa yang membiayai proyek ini? <span class="faq-chevron">+</span></div>
+              <div class="faq-q">Siapa yang membiayai proyek ini? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">Proyek ini dibiayai pinjaman dari World Bank (USD224 juta) dan AFD/Prancis
                 (USD40 juta) yang dikelola oleh Kemenhub RI melalui Kemenkeu. Total pinjaman mencapai USD 264 juta.
                 Pengadaan bus tidak termasuk dalam cakupan pinjaman ini.</div>
             </div>
             <div class="faq-item">
               <div class="faq-q">Apa perbedaan BRT Bandung Raya, BRT Mastran, BRT Cekungan Bandung, dan BRT Metro Jabar
-                Trans? <span class="faq-chevron">+</span></div>
+                Trans? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">Secara umum, keempat nama tersebut merujuk pada satu program yang terintegrasi. Saat ini, pengembangan BRT di Cekungan Bandung merupakan bagian dari program MASTRAN yang dikelola oleh  Kementerian Perhubungan serta dibiayai oleh Bank Dunia dan AFD. Dalam nomenklatur resmi, program BRT di Bandung Raya menggunakan istilah <b>BBMA BRT</b> yang diterjemahkan sebagai BRT Kawasan Metropolitan Cekungan Bandung. Meskipun demikian, program BRT ini lebih dikenal oleh masyarakat dan media sebagai <b>BRT Bandung Raya</b>. Setelah beroperasi nantinya, layanan bus BRT akan dioperasikan dalam jaringan Metro Jabar Trans yang dikelola dan dibiayai oleh Pemerintah Daerah di Cekungan Bandung.Singkatnya, Anda bisa menggunakan semua istilah-istilah tersebut untuk merujuk pada prgram BRT yang sama. <b><i>Kawal BRT menggunakan istilah "BRT Cekungan Bandung" untuk merujuk pada proyek infrastrukturnya dan "Metro Jabar Trans" untuk merujuk pada layanan busnya.</i></b>.
               </div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">Apa perbedaan BRT ini dengan Trans Metro Bandung, Bus Kota Damri, dan Metro Jabar Trans? <span class="faq-chevron">+</span></div>
+              <div class="faq-q">Apa perbedaan BRT ini dengan Trans Metro Bandung, Bus Kota Damri, dan Metro Jabar Trans? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">BRT Cekungan Bandung dan Metro Jabar Trans sebenarnya merupakan satu program yang nantinya akan terintegrasi. Setelah selesai dibangun, infrastruktur BRT akan diserahkan ke pemerintah daerah untuk mendukung layanan Metro Jabar Trans. Berdasarkan beberapa sumber, Trans Metro Bandung (TMB) akan dilebur ke dalam jaringan Metro Jabar Trans. Sementara itu, keberlangsungan operasional Bus Kota Damri sebagai layanan komersial nonsubsidi bergantung pada strategi bisnis Perum Damri.
               </div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">Apakah angkot akan dihapus setelah BRT beroperasi? <span class="faq-chevron">+</span>
+              <div class="faq-q">Apakah angkot akan dihapus setelah BRT beroperasi? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i>
               </div>
               <div class="faq-a hidden">Tidak secara langsung. Angkot yang rutenya bersinggungan akan dievaluasi dengan opsi konversi rute angkot menjadi rute Feeder Metro Jabar Trans (MJT) atau integrasi koperasi ke dalam sistem BRT. Feeder MJT menggunakan sistem <i>buy-the-service</i> (BTS), koperasi dibayar oleh penyedia layanan untuk menjalankan rute angkot dengan mematuhi standar pelayanan minimum (SPM) yang ada.
               </div>
             </div>
             <div class="faq-item">
-              <div class="faq-q">Apa itu konsep &ldquo;direct service&rdquo; dan &ldquo;feeder&rdquo;? <span
-                  class="faq-chevron">+</span></div>
+              <div class="faq-q">Apa itu konsep &ldquo;direct service&rdquo; dan &ldquo;feeder&rdquo;? <i class="faq-chevron bi bi-plus-lg" aria-hidden="true"></i></div>
               <div class="faq-a hidden">Seluruh 18 rute utama Metro Jabar Trans beroperasi dengan skema <i>direct
                   service</i>. Artinya, bus masuk dan keluar koridor BRT secara bebas, sehingga penumpang dapat
                 bepergian dari titik asal ke tujuan akhir dalam satu bus yang sama tanpa perlu berpindah kendaraan.
@@ -3055,19 +2862,19 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
           </div>
         </div>
         <div class="faq-cta-box" id="Kontak">
-          <h3>Informasi yang Anda cari tidak ada di sini?</h3>
-          <p>Diskusikan topik yang ingin Anda ketahui mengenai BRT bersama lebih dari 1400 orang lainnya di grup
+          <h3>Informasi yang kamu cari tidak ada di sini?</h3>
+          <p>Diskusikan topik yang ingin kamu ketahui mengenai BRT bersama lebih dari 1400 orang lainnya di grup
             Telegram Forum Diskusi Transportasi Bandung.</p>
-          <a href="https://t.me/fdtbandung" class="btn-white">Ikuti Diskusi &rarr;</a>
+          <a href="https://t.me/fdtbandung" class="btn-white">Ikuti Diskusi <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
           <div class="social-links">
             <div class="social-label">Ikuti Transport for Bandung</div>
             <div class="social-badges">
               <a class="social-badge" href="https://t.me/fdtbandung"
-                style="color:#fff;text-decoration:none;">Telegram</a>
+                style="color:#fff;text-decoration:none;"><i class="bi bi-telegram" aria-hidden="true"></i> Telegram</a>
               <a class="social-badge" href="https://www.instagram.com/fdtbandung/"
-                style="color:#fff;text-decoration:none;">Instagram</a>
+                style="color:#fff;text-decoration:none;"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a>
               <a class="social-badge" href="https://twitter.com/fdtbandung"
-                style="color:#fff;text-decoration:none;">Twitter/X</a>
+                style="color:#fff;text-decoration:none;"><i class="bi bi-twitter-x" aria-hidden="true"></i> Twitter/X</a>
             </div>
             <hr style="margin:20px 0;border-color:var(--text-light);">
             <div class="stakeholder-contacts" style="margin-top:18px;">
@@ -3076,33 +2883,33 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
                 <div class="stakeholder-contact-name">Akun Resmi Terpusat</div>
                 <p class="stakeholder-contact-description">Dikelola oleh Project Management Consultant, menangani konten edukasi tentang proyek BRT serta informasi terkini terpusat dari berbagai pihak.</p>
                 <a class="stakeholder-contact-link"
-                  href="https://www.instagram.com/brtcekunganbandungofficial/">Instagram @brtcekunganbandungofficial</a>
-                <a class="stakeholder-contact-link" href="https://x.com/brtcekunganbdg">X/Twitter @brtcekunganbdg</a>
+                  href="https://www.instagram.com/brtcekunganbandungofficial/"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram @brtcekunganbandungofficial</a>
+                <a class="stakeholder-contact-link" href="https://x.com/brtcekunganbdg"><i class="bi bi-twitter-x" aria-hidden="true"></i> X/Twitter @brtcekunganbdg</a>
               </div>
               <div class="stakeholder-contact-card">
                 <div class="stakeholder-contact-name">Tim MASTRAN Cekungan Bandung</div>
                 <p class="stakeholder-contact-description">Dikelola oleh Project Implementation Unit Kementerian Perhubungan RI. Berisi kegiatan tim MASTRAN, seperti kunjungan lapangan, rapat, dan sebagainya.</p>
-                <a class="stakeholder-contact-link" href="https://www.instagram.com/mastranbbma/">Instagram
+                <a class="stakeholder-contact-link" href="https://www.instagram.com/mastranbbma/"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram
                   @mastranbbma</a>
               </div>
               <div class="stakeholder-contact-card">
                 <div class="stakeholder-contact-name">Kontraktor On Corridor</div>
                 <p class="stakeholder-contact-description">Dikelola oleh Brantas Abipraya selaku kontraktor <i>on-corridor</i>, menangani informasi terkini pekerjaan halte dan jalur khusus.</p>
-                <a class="stakeholder-contact-link" href="https://www.instagram.com/abipraya_brtoncorridor/">Instagram
+                <a class="stakeholder-contact-link" href="https://www.instagram.com/abipraya_brtoncorridor/"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram
                   @abipraya_brtoncorridor</a>
-                <a class="stakeholder-contact-link" href="https://wa.me/6289686500421">WhatsApp 0896 8650 0421</a>
+                <a class="stakeholder-contact-link" href="https://wa.me/6289686500421"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp 0896 8650 0421</a>
               </div>
               <div class="stakeholder-contact-card">
                 <div class="stakeholder-contact-name">Kontraktor Off Corridor</div>
                 <p class="stakeholder-contact-description">Dikelola oleh Sumber Bangun Sentosa (SBS) selaku kontraktor <i>off-corridor</i>, menangani informasi terkini pekerjaan perhentian dan halte <i>off-corridor</i>.</p>
-                <a class="stakeholder-contact-link" href="https://wa.me/628131436704">WhatsApp 0813 1436 704</a>
+                <a class="stakeholder-contact-link" href="https://wa.me/628131436704"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp 0813 1436 704</a>
               </div>
               <div class="stakeholder-contact-card">
                 <div class="stakeholder-contact-name">Layanan Metro Jabar Trans</div>
                 <p class="stakeholder-contact-description">Dikelola oleh manajemen pengelola Metro Jabar Trans, menangani informasi terkini dan pengaduan terkait layanan bus Metro Jabar Trans.</p>
-                <a class="stakeholder-contact-link" href="https://www.instagram.com/brt.metrojabartrans/">Instagram
+                <a class="stakeholder-contact-link" href="https://www.instagram.com/brt.metrojabartrans/"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram
                   @brt.metrojabartrans</a>
-                <a class="stakeholder-contact-link" href="https://wa.me/6282121211800">WhatsApp 0821 2121 1800</a>
+                <a class="stakeholder-contact-link" href="https://wa.me/6282121211800"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp 0821 2121 1800</a>
               </div>
             </div>
           </div>
@@ -3114,11 +2921,10 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
   <!-- UPDATES 
   <section class="updates-section">
     <div class="container">
-      <div class="section-label">Pembaruan Terbaru</div>
       <h2 class="section-title">Yang baru di lapangan &amp; kebijakan</h2>
       <div class="updates-grid">
         <div class="update-card">
-          <div class="update-img">&#128679;</div>
+          <div class="update-img"><i class="bi bi-cone-striped" aria-hidden="true"></i></div>
           <div class="update-body">
             <div class="update-tag">Konstruksi</div>
             <div class="update-title">Pembangunan Halte <span class="italic-term">On-Corridor</span> di Antapani Dimulai
@@ -3127,7 +2933,7 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
           </div>
         </div>
         <div class="update-card">
-          <div class="update-img">&#128203;</div>
+          <div class="update-img"><i class="bi bi-clipboard-fill" aria-hidden="true"></i></div>
           <div class="update-body">
             <div class="update-tag">Kebijakan</div>
             <div class="update-title">Dishub Jabar Konfirmasi Nama Metro Jabar Trans Dipertahankan</div>
@@ -3135,7 +2941,7 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
           </div>
         </div>
         <div class="update-card">
-          <div class="update-img">&#128483;</div>
+          <div class="update-img"><i class="bi bi-chat-quote-fill" aria-hidden="true"></i></div>
           <div class="update-body">
             <div class="update-tag">Komunitas</div>
             <div class="update-title">Forum Warga: Apa yang Berubah di Sekitar Halte Barumu?</div>
@@ -3150,7 +2956,7 @@ selesai. Namun, alih-alih menyerahkannya kepada BUMD permanen sebagai pengelola 
   <!-- Floating section quick-nav -->
   <div class="article-fab" data-article-fab hidden>
     <span class="article-fab-current" data-article-current></span>
-    <a href="#Daftar-Isi" class="article-fab-btn" aria-label="Kembali ke Daftar Isi">Daftar Isi &uarr;</a>
+    <a href="#Daftar-Isi" class="article-fab-btn" aria-label="Kembali ke Daftar Isi">Daftar Isi <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
   </div>
 
   <div data-include="footer.html"></div>

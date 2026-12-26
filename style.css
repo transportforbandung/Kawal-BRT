@@ -12,33 +12,46 @@
 }
 
 :root {
-  --brand-green: #00A651;
-  --brand-green-dark: #007A3D;
-  --brand-green-mid: #00A651;
+  /* Restyle tokens */
+  --font: "IBM Plex Sans", system-ui, sans-serif;
+  --green: #007A3D;
+  --green-dark: #00602F;
+  --ink: #14231B;
+  --muted: #4C5D54;
+  --line: #D0D7D3;
+  --bg-light: #FFFFFF;
+  --bg-dark: #E8EEEA;
+  --card-on-light: #F1F4F2;
+  --card-on-dark: #FFFFFF;
+
+  /* Existing names, mapped onto the tokens above */
+  --brand-green: var(--green);
+  --brand-green-dark: var(--green-dark);
+  --brand-green-mid: var(--green);
   --brand-green-light: #4DC87A;
   --brand-green-pale: #D4F5E2;
   --accent-blue: #00568E;
-  --accent-blue-dark: #003F6B;
-  --accent-blue-pale: #D6EAF8;
+  --accent-blue-dark: #0B426B;
+  --accent-blue-pale: #D6E9F7;
   --accent-yellow: #FFCA0A;
-  --accent-yellow-pale: #FFF8D0;
-  --accent-yellow-dark: #8A6A00;
+  --accent-yellow-pale: #FFEEB0;
+  --accent-yellow-dark: #654700;
   --accent-red: #E63946;
-  --accent-red-pale: #FDE7EA;
-  --accent-red-dark: #B21F2D;
-  --warm-cream: #FDFAF5;
-  --warm-stone: #F4EFE6;
-  --text-dark: #0A1F12;
-  --text-mid: #2E5040;
-  --text-soft: #5E8070;
+  --accent-red-pale: #FADADD;
+  --accent-red-dark: #8C1A24;
+  --warm-cream: var(--bg-dark);
+  --warm-stone: var(--card-on-light);
+  --text-dark: var(--ink);
+  --text-mid: #2E4A3C;
+  --text-soft: var(--muted);
   --white: #FFFFFF;
   --grey-mid: #6B7280;
-  --border-light: #E0D8D0;
+  --border-light: var(--line);
 }
 
 body {
-  font-family: 'IBM Plex Sans', sans-serif;
-  background: var(--warm-cream);
+  font-family: var(--font);
+  background: var(--bg-light);
   color: var(--text-dark);
   line-height: 1.5;
 }
@@ -47,9 +60,23 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-weight: 700;
   line-height: 1.2;
+}
+
+h3,
+h4 {
+  font-weight: 600;
+}
+
+button,
+input,
+select,
+textarea,
+.leaflet-container,
+svg text {
+  font-family: var(--font);
 }
 
 .italic-term {
@@ -167,7 +194,7 @@ nav {
 }
 
 .nav-cta {
-  background: var(--accent-blue);
+  background: var(--green);
   color: white !important;
   border: none !important;
   padding: 8px 18px !important;
@@ -176,7 +203,7 @@ nav {
 }
 
 .nav-cta:hover {
-  background: var(--accent-blue-dark) !important;
+  background: var(--green-dark) !important;
 }
 
 /* Desktop dropdown */
@@ -195,7 +222,7 @@ nav {
   align-items: center;
   gap: 4px;
   transition: color 0.2s;
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
   padding: 0px 0;
 }
 
@@ -432,7 +459,7 @@ nav {
   background: none;
   border: none;
   cursor: pointer;
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
   width: 100%;
   text-align: left;
 }
@@ -535,8 +562,8 @@ nav {
    BUTTONS (shared)
    ───────────────────────────────────────────────────────────────────── */
 .btn-primary {
-  background: var(--accent-blue);
-  color: white;
+  background: white;
+  color: var(--green-dark);
   font-weight: 600;
   font-size: 15px;
   padding: 13px 24px;
@@ -549,14 +576,14 @@ nav {
 }
 
 .btn-primary:hover {
-  background: var(--accent-blue-dark);
+  background: var(--bg-dark);
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.12);
-  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  border: 1.5px solid white;
   color: white;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 15px;
   padding: 13px 24px;
   border-radius: 10px;
@@ -565,7 +592,7 @@ nav {
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .btn-white {
@@ -659,7 +686,7 @@ footer {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   margin-bottom: 16px;
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
 }
 
 .footer-col a {
@@ -709,14 +736,6 @@ footer {
 
 }
 
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-  pointer-events: none;
-}
-
 .hero-content {
   flex: 1;
   padding-bottom: 56px;
@@ -725,45 +744,8 @@ footer {
   max-width: 520px;
 }
 
-.hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(255, 255, 255, 0.12);
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 12px;
-  font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 20px;
-  margin-bottom: 20px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.hero-dot {
-  width: 8px;
-  height: 8px;
-  background: var(--accent-yellow);
-  border-radius: 50%;
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-
-  0%,
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  50% {
-    opacity: 0.5;
-    transform: scale(1.3);
-  }
-}
-
 .hero h1 {
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-size: 44px;
   font-weight: 700;
   color: white;
@@ -772,8 +754,8 @@ footer {
 }
 
 .hero h1 em {
-  font-style: italic;
-  color: var(--accent-yellow);
+  font-style: normal;
+  color: inherit;
 }
 
 .hero p {
@@ -799,11 +781,11 @@ footer {
 }
 
 .map-card {
-  background: white;
+  background: transparent;
   border-radius: 16px 16px 0 0;
-  padding: 20px;
+  overflow: hidden;
+  padding: 0;
   height: 100%;
-  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.15);
   display: flex;
   flex-direction: column;
 }
@@ -979,7 +961,7 @@ footer {
   border-radius: 999px;
   background: var(--accent-blue-pale);
   color: var(--accent-blue-dark);
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -1048,13 +1030,8 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .toc-desc {
-    display: none;
-  }
-
   .toc-item {
     padding: 12px 14px;
-    align-items: center;
   }
 
   .toc-num {
@@ -1331,7 +1308,7 @@ footer {
 }
 
 .scenario-card.do-nothing {
-  background: #FFF8F5;
+  background: var(--card-on-light);
   border-color: #F5C4A8;
 }
 
@@ -1363,7 +1340,7 @@ footer {
 
 .scenario-card h3 {
   font-size: 18px;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   margin-bottom: 12px;
 }
 
@@ -1460,7 +1437,7 @@ footer {
 
 .ghg-bar-track {
   height: 8px;
-  background: #E8E0D4;
+  background: #D5DCD8;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -1486,7 +1463,7 @@ footer {
 }
 
 .ghg-bar-fill.other {
-  background: #D4CDBE;
+  background: #D5DCD8;
   width: 10%;
 }
 
@@ -1550,7 +1527,7 @@ footer {
 
 .service-model-card-title {
   font-size: 17px;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-weight: 700;
   color: var(--text-dark);
   margin-bottom: 12px;
@@ -1627,7 +1604,7 @@ footer {
 
 .scope-header h3 {
   font-size: 20px;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-weight: 700;
   color: var(--text-dark);
   margin: 0;
@@ -1719,7 +1696,7 @@ footer {
   letter-spacing: 0.08em;
   color: var(--text-soft);
   margin-bottom: 16px;
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
 }
 
 .feature-item {
@@ -1744,7 +1721,7 @@ footer {
 /* Image placeholders */
 .img-placeholder {
   background: var(--warm-stone);
-  border: 2px dashed #C8C0B4;
+  border: 2px dashed var(--line);
   border-radius: 14px;
   margin: 28px 0;
   display: flex;
@@ -2177,7 +2154,7 @@ tr:last-child td {
 }
 
 tr:nth-child(even) {
-  background: #FDFAF5;
+  background: var(--card-on-light);
 }
 
 .route-no {
@@ -2476,12 +2453,12 @@ tr:nth-child(even) {
 }
 
 .halte-popup-inner {
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font);
 }
 
 .halte-popup-header {
   padding: 12px 14px 10px;
-  border-bottom: 1px solid #f0ebe0;
+  border-bottom: 1px solid var(--line);
 }
 
 .halte-popup-type-badge {
@@ -2670,13 +2647,6 @@ tr:nth-child(even) {
   margin-bottom: 8px;
 }
 
-/* In status cards the category sits in a header row that already has its own
-   margin-bottom, so drop the category's own margin to avoid a doubled gap. */
-.status-grid .consultant-card > div:first-child > .consultant-category {
-  margin-bottom: 0;
-  line-height: 1.3;
-}
-
 .consultant-name {
   font-size: 16px;
   font-weight: 700;
@@ -2747,7 +2717,7 @@ tr:nth-child(even) {
 
 .note-box {
   background: var(--warm-stone);
-  border: 1.5px dashed #C8C0B4;
+  border: 1.5px dashed var(--line);
   border-radius: 12px;
   padding: 16px 20px;
   font-size: 13px;
@@ -2788,7 +2758,7 @@ tr:nth-child(even) {
 
 .social-card h3 {
   font-size: 18px;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   color: var(--text-dark);
   margin-bottom: 14px;
 }
@@ -2823,7 +2793,7 @@ tr:nth-child(even) {
 
 .awareness-track {
   height: 10px;
-  background: #E8E0D4;
+  background: #D5DCD8;
   border-radius: 5px;
   overflow: hidden;
 }
@@ -2839,7 +2809,7 @@ tr:nth-child(even) {
 }
 
 .awareness-fill.aware {
-  background: #C0B89A;
+  background: var(--green);
   width: 54%;
 }
 
@@ -2983,7 +2953,7 @@ tr:nth-child(even) {
 }
 
 .faq-cta-box h3 {
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-size: 26px;
   font-weight: 700;
   margin-bottom: 16px;
@@ -3170,7 +3140,7 @@ tr:nth-child(even) {
 .page-hero h1 {
   font-size: 42px;
   color: white;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-weight: 700;
   line-height: 1.15;
   margin-bottom: 20px;
@@ -3304,7 +3274,7 @@ tr:nth-child(even) {
 }
 
 .ba-header.before {
-  background: #FFF0E8;
+  background: var(--card-on-light);
 }
 
 .ba-header.after {
@@ -3449,7 +3419,7 @@ tr:nth-child(even) {
   font-size: 17px;
   font-weight: 700;
   color: var(--text-dark);
-  font-family: 'Lora', serif;
+  font-family: var(--font);
 }
 
 .lane-card-body {
@@ -3579,7 +3549,7 @@ tr:nth-child(even) {
 }
 
 .myth-side.myth {
-  background: #FFF8F5;
+  background: var(--card-on-light);
   border-right: 1.5px solid var(--border-light);
 }
 
@@ -3651,7 +3621,7 @@ tr:nth-child(even) {
 
 .caveat-title {
   font-size: 20px;
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-weight: 700;
   color: var(--text-dark);
   margin-bottom: 14px;
@@ -4197,7 +4167,7 @@ tr:nth-child(even) {
   max-height: none !important;
   margin: 0 !important;
   padding: 0 !important;
-  background: #f7f3e8;
+  background: var(--bg-dark);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -4219,7 +4189,7 @@ tr:nth-child(even) {
   max-height: none !important;
   margin: 0 !important;
   padding: 0 !important;
-  background: #f7f3e8;
+  background: var(--bg-dark);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -4325,7 +4295,7 @@ tr:nth-child(even) {
 
   .map-card {
     height: auto;
-    padding: 12px;
+    padding: 0;
   }
 
   /* ── Stats band: tidy 2-column grid ── */
@@ -4407,13 +4377,6 @@ tr:nth-child(even) {
 
   .routes-table .route-note:empty {
     display: none;
-  }
-
-  /* ── Status cards: badge above full-width label ── */
-  .status-grid .consultant-card > div:first-child {
-    flex-direction: column-reverse;
-    align-items: flex-start !important;
-    gap: 10px !important;
   }
 
   /* ── Depot cards without a photo: drop the empty 180px block ── */
@@ -4751,7 +4714,7 @@ tr:nth-child(even) {
 }
 
 .article-subtitle {
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-size: 22px;
   font-weight: 700;
   color: var(--text-dark);
@@ -4991,7 +4954,7 @@ tr:nth-child(even) {
 }
 
 .article-summary-title {
-  font-family: 'Lora', serif;
+  font-family: var(--font);
   font-size: 22px;
   font-weight: 700;
   color: var(--text-dark);
@@ -5394,3 +5357,413 @@ tr:nth-child(even) {
 .brtg-warn { border: 1px solid #f0d58a; background: var(--brtg-yellow-pale); border-radius: 8px; padding: 10px 12px; font-size: .92rem; line-height: 1.45; }
 .brtg-warn strong { display: block; margin-bottom: 2px; }
 .brtg-okmsg { border: 1px solid #b7dcc5; background: var(--brtg-green-pale); border-radius: 8px; padding: 10px 12px; }
+
+
+/* =====================================================================
+   Restyle: section headings and backgrounds
+   ===================================================================== */
+
+/* Short green line left of each main section heading, first line only */
+.section-title {
+  position: relative;
+  line-height: 1.25;
+}
+
+.section-title::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 0;
+  width: 5px;
+  height: 1.25em;
+  background: var(--green);
+}
+
+/* Desktop: horizontal line from the page's left edge, centred on the first
+   line. The 20px gap makes it end where the homepage hero text starts (both
+   sit in centred 1100px containers; section text has 20px more padding). */
+@media (min-width: 901px) {
+  .section-title::before {
+    left: auto;
+    right: calc(100% + 20px);
+    top: calc(0.625em - 2.5px);
+    width: 100vw;
+    height: 5px;
+  }
+}
+
+/* Homepage section tones. Cards read --card; boxes nested in cards read --card-inner */
+.stats-band,
+#Tentang,
+#Halte-dan-Jalur-Khusus,
+#Rute,
+#Spesifikasi-Bus,
+#Penataan-Kawasan,
+#Pendanaan,
+#Status,
+.updates-section {
+  background: var(--bg-light);
+  --card: var(--card-on-light);
+  --card-inner: var(--card-on-dark);
+  --card-border: 0;
+}
+
+.home #Daftar-Isi,
+#Mengapa-BRT,
+#Off-Corridor,
+#Peta,
+#Depo,
+#Pemangku-Kepentingan,
+#Isu-Sosial,
+#FAQ {
+  background: var(--bg-dark);
+  --card: var(--card-on-dark);
+  --card-inner: var(--card-on-light);
+  --card-border: 0;
+}
+
+/* No divider lines between sections */
+.stats-band,
+.toc-section {
+  border-top: 0;
+  border-bottom: 0;
+}
+
+/* =====================================================================
+   Restyle: icons (Bootstrap Icons, loaded from CDN)
+   ===================================================================== */
+.bi {
+  display: inline-block;
+  line-height: 1;
+  vertical-align: -0.125em;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* One colour for content icons; pills and the green panel keep their text colour */
+.why-stat-category .bi,
+.feature-check .bi,
+.mjt-note .bi,
+.gov-icon .bi,
+.social-card-icon .bi,
+.update-img .bi,
+.occupation-icon .bi,
+.doc-icon .bi,
+.caveat-label .bi,
+
+.stakeholder-contact-link .bi {
+  color: var(--green);
+}
+
+.faq-cta-box .bi,
+.status-badge .bi {
+  color: inherit;
+}
+
+.update-img {
+  background: transparent;
+}
+
+/* =====================================================================
+   Restyle: cards
+   Cards read --card (opposite of their section); nested boxes read --card-inner
+   ===================================================================== */
+
+/* Spaced-out capitals become plain sentence case */
+.map-label, .toc-badge, .funding-col-label, .funding-breakdown-label, .tl-year,
+.why-stat-category, .service-model-card-label, .service-model-label, .scope-tag,
+.features-list h4, .img-placeholder-corner, .platform-types-header, .stop-ph-corner,
+.busspec-tag, .infra-ph-label, .infra-type, .halte-popup-type-badge, .gov-level,
+.consultant-category, .contractor-scope, .social-card-label, .social-label,
+.update-tag, .cross-section-label, .ba-tag, .lane-badge, .myth-tag, .caveat-label,
+.doc-group-title, .article-sources h3, .article-placeholder-tag,
+.nav-dropdown-menu .dropdown-group-heading, .footer-col h4 {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* Daftar Isi */
+.toc-item {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+/* Mengapa BRT */
+.scenario-card,
+.scenario-card.do-nothing,
+.scenario-card.do-something,
+.why-stat-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.scenario-card.do-nothing h3 { color: #8A4B00; }
+.scenario-card.do-something h3 { color: var(--green); }
+
+.why-stat-category {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.why-stat-category .bi { margin-right: 6px; }
+
+.jobs-bar,
+.ghg-bar-fill.car,
+.ghg-bar-fill.moto,
+.ghg-bar-fill.truck,
+.ghg-bar-fill.other {
+  background: var(--green);
+}
+
+.ghg-bar-track { background: #D5DCD8; }
+
+/* Question cards ("Pertanyaan yang Sering Muncul") */
+.question-card {
+  background: #EAF4EE;
+  border: 1px solid #B5D3C1;
+}
+
+.question-card-title { color: var(--ink); }
+.question-card-desc { color: var(--muted); }
+
+.question-card-btn {
+  background: var(--green);
+  color: #FFFFFF;
+}
+
+.question-card-btn:hover { background: var(--green-dark); }
+
+/* Halte dan Jalur Khusus, Off-Corridor */
+.scope-stats-card,
+.features-list,
+.platform-card,
+.infra-types-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.features-list .stop-ph-card,
+.features-list .platform-card,
+.platform-card-diagram,
+.infra-types-item {
+  background: var(--card-inner);
+  border: 0;
+}
+
+/* Rute: colours only */
+.routes-table {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.routes-table th {
+  background: transparent;
+  color: var(--muted);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.routes-table td { border-bottom-color: var(--line); }
+.routes-table tr:nth-child(even) { background: transparent; }
+
+.status-badge {
+  background: var(--card-inner, #FFFFFF);
+  color: var(--muted);
+}
+
+.status-badge.operating {
+  background: #CDEED9;
+  color: #00552A;
+}
+
+.mjt-note {
+  background: #EAF4EE;
+  border: 1px solid #B5D3C1;
+}
+
+/* Spesifikasi Bus */
+.busspec-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.busspec-icon {
+  width: auto;
+  height: auto;
+  background: none;
+  border-radius: 0;
+  color: var(--green);
+  font-size: 30px;
+}
+
+.busspec-row-label { color: var(--muted); }
+
+/* Depo, Halte Ikonik, Penataan Kawasan: photo cards with the name below the photo */
+.photo-card {
+  background: var(--card, var(--white));
+}
+
+.photo-card-head {
+  padding: 20px 24px 0;
+}
+
+.photo-card .photo-card-name {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0;
+}
+
+.photo-card-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.photo-card-head + div {
+  padding-top: 14px !important;
+}
+
+/* Pemangku Kepentingan and Pendanaan: logos on top, then name, then one semibold line */
+.gov-layer,
+#Pemangku-Kepentingan .consultant-card,
+.contractor-item,
+.funding-breakdown {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.gov-logo-box {
+  background: var(--card-inner);
+  border: 0;
+}
+
+.gov-level,
+#Pemangku-Kepentingan .consultant-category,
+.contractor-scope {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.gov-name,
+#Pemangku-Kepentingan .consultant-name,
+.contractor-name {
+  margin-bottom: 2px;
+}
+
+.funding-breakdown-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Isu Sosial */
+.social-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+/* Pembaruan */
+.update-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+/* FAQ: separate cards, plus/dash icons, green border when open */
+.faq-item {
+  background: var(--card, var(--white));
+  border: 1.5px solid transparent;
+}
+
+.faq-item.is-open { border-color: var(--green); }
+
+.faq-q {
+  padding: 12px 18px;
+  min-height: 48px;
+}
+
+.faq-a { padding: 0 18px 14px; }
+
+.faq-chevron {
+  font-size: 18px;
+  color: var(--green);
+}
+
+/* Kontak: one green panel, outlined transparent cards */
+.faq-cta-box { background: var(--green-dark); }
+
+.stakeholder-contact-card,
+.social-badge {
+  background: transparent;
+  border: 1px solid #6FB08C;
+}
+
+.social-label {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 1;
+}
+
+/* Perkembangan: pill, package name, title, description, update box */
+.status-grid .consultant-card {
+  background: var(--card, var(--white));
+  border: var(--card-border, 1px solid var(--line));
+}
+
+.status-card-pill { margin-bottom: 10px; }
+
+.status-grid .consultant-category {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.status-grid .consultant-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.note-box {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.note-box strong { font-weight: 600; color: var(--ink); }
+
+/* Desktop: article heroes start 20px left of their page's headings, as on
+   the homepage, so the heading line ends at the hero text edge.
+   --wide pages use the 1100px column; --article and has-figure use 860px. */
+@media (min-width: 901px) {
+  .page-hero--wide .page-hero-container,
+  .page-hero--article .page-hero-container,
+  .page-hero.has-figure .page-hero-container {
+    padding: 0;
+  }
+
+  .page-hero--wide .page-hero-container {
+    max-width: 1100px;
+  }
+
+  .page-hero--article .page-hero-container {
+    max-width: 860px;
+  }
+}

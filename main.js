@@ -124,7 +124,7 @@ function initNav() {
 }
 
 /* ── FAQ accordion ───────────────────────────────────────────────────
-   Handles .faq-q click → toggles .faq-a visibility and ± chevron.
+   Handles .faq-q click → toggles .faq-a visibility and the plus/dash icon.
    Works on both index.html and any subpage that includes FAQ items.
    ===================================================================== */
 function initFaq() {
@@ -134,13 +134,16 @@ function initFaq() {
       const chevron = question.querySelector('.faq-chevron');
       const isOpen  = !answer.classList.contains('hidden');
 
+      const item = question.closest('.faq-item');
+
       if (isOpen) {
         answer.classList.add('hidden');
-        chevron.textContent = '+';
+        if (chevron) chevron.classList.replace('bi-dash-lg', 'bi-plus-lg');
       } else {
         answer.classList.remove('hidden');
-        chevron.textContent = '\u2212'; /* − */
+        if (chevron) chevron.classList.replace('bi-plus-lg', 'bi-dash-lg');
       }
+      if (item) item.classList.toggle('is-open', !isOpen);
     });
   });
 }
