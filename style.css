@@ -5767,3 +5767,277 @@ tr:nth-child(even) {
     max-width: 860px;
   }
 }
+
+
+/* =====================================================================
+   SURVEI INFORMASI HALTE (survei-informasi-halte.html)
+   ===================================================================== */
+.survey {
+  max-width: 640px;
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
+
+.survey [hidden] { display: none; }
+
+.survey h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.survey-progress {
+  margin: 20px 0 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.survey h2 {
+  margin: 28px 0 12px;
+  font-size: 22px;
+}
+
+.survey-figure {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.survey-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.survey-parts {
+  margin-bottom: 24px;
+  list-style: none;
+}
+
+.survey-parts li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Same yellow circles as the labels in the image */
+.survey-part-tag {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 34px;
+  text-align: center;
+  background: #FFB31A;
+  border-radius: 50%;
+}
+
+#survey-start { margin-left: auto; }
+
+#survey-intro:focus,
+.survey-progress:focus,
+#survey-thanks:focus { outline: none; }
+
+.survey-q {
+  min-width: 0;
+  margin-bottom: 32px;
+  border: 0;
+}
+
+.survey-label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.survey-q.is-missing .survey-label { color: var(--accent-red-dark); }
+
+.survey-hint {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 16px keeps iOS from zooming in on focus */
+.survey select,
+.survey textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 12px;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid #7C8B83;
+  border-radius: 8px;
+}
+
+.survey textarea { resize: vertical; }
+
+.survey-choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  background: var(--card-on-light);
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.survey-choice input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--green);
+}
+
+.survey-choice:has(input:checked) {
+  background: var(--brand-green-pale);
+  border-color: var(--green);
+}
+
+.survey-choice:has(input:disabled) {
+  color: var(--muted);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.survey select:focus-visible,
+.survey textarea:focus-visible,
+.survey-btn:focus-visible,
+.survey-link:focus-visible,
+.survey-choice:has(input:focus-visible) {
+  outline: 3px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+.survey-scale {
+  min-width: 0;
+  margin-bottom: 20px;
+  border: 0;
+}
+
+.survey-scale legend {
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.survey-scale-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.survey-scale .survey-choice {
+  position: relative;
+  justify-content: center;
+  margin: 0;
+  padding: 8px;
+  font-weight: 600;
+}
+
+/* The whole box is the target, so the radio itself is only hidden visually */
+.survey-scale .survey-choice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.survey-scale .survey-choice:last-child {
+  grid-column: 1 / -1;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+@media (min-width: 560px) {
+  .survey-scale-row { grid-template-columns: repeat(5, 1fr) 1.8fr; }
+  .survey-scale .survey-choice:last-child { grid-column: auto; }
+}
+
+.survey-trap {
+  position: absolute;
+  left: -9999px;
+}
+
+.survey-error {
+  padding: 12px 14px;
+  font-size: 15px;
+  color: var(--accent-red-dark);
+  background: var(--accent-red-pale);
+  border-radius: 8px;
+}
+
+.survey-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.survey-btn {
+  display: inline-block;
+  min-height: 48px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--white);
+  text-decoration: none;
+  background: var(--green);
+  border: 1.5px solid var(--green);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.survey-btn:hover { background: var(--green-dark); }
+.survey-btn:disabled { opacity: 0.6; cursor: wait; }
+
+.survey-btn--plain {
+  color: var(--green);
+  background: transparent;
+}
+
+.survey-btn--plain:hover { background: var(--card-on-light); }
+
+/* Lanjut stays on the right, also when Kembali is hidden */
+#survey-next { margin-left: auto; }
+
+.survey-link {
+  flex-basis: 100%;
+  min-height: 44px;
+  padding: 10px;
+  font-size: 15px;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.survey-btn--white {
+  color: #000000;
+  background: var(--white);
+}
+
+.survey-btn--white:hover { background: var(--card-on-light); }
+
+#survey-thanks .survey-btn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.survey-link:hover { color: var(--green-dark); }
+.survey-link:disabled { opacity: 0.6; cursor: wait; }

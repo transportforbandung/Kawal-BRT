@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survei Informasi Halte | Kawal BRT</title>
+  <meta name="description" content="Survei singkat Transport for Bandung tentang informasi di halte bus.">
+  <meta name="author" content="Transport for Bandung">
+  <link rel="canonical" href="https://kawalbrt.transportforbandung.org/survei-informasi-halte">
+  <!-- Survei ini untuk orang di halte, jadi tidak perlu muncul di mesin pencari. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:title" content="Survei Informasi Halte">
+  <meta property="og:description" content="Survei singkat Transport for Bandung tentang informasi di halte bus.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kawalbrt.transportforbandung.org/assets/kawalbrt-logo-banner.png">
+  <meta property="og:url" content="https://kawalbrt.transportforbandung.org/survei-informasi-halte">
+  <meta property="og:site_name" content="Kawal BRT">
+  <meta property="og:locale" content="id_ID">
+
+  <link rel="icon" href="assets/kawalbrt-logo-thumbnail.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Sengaja tanpa Google Analytics: halaman ini menjanjikan jawaban anonim. -->
+<body>
+
+<!-- Header -->
+<div data-include="header.html"></div>
+
+<main class="survey">
+  <div id="survey-intro" tabindex="-1">
+    <h1>Survei Informasi Halte</h1>
+    <p>Survei ini dibuat oleh Transport for Bandung (TfB), komunitas independen yang berfokus mewujudkan transportasi umum yang lebih baik di Cekungan Bandung. Survei ini bertujuan untuk mendukung gerakan <em>wayfinding</em> TfB, yakni upaya kami agar penumpang lebih mudah menemukan halte, rute, dan arah perjalanan. Jawaban Anda anonim dan hanya digunakan untuk meningkatkan informasi di halte.</p>
+
+    <p><i>Silakan geser ke bawah untuk mengisi survei.</i></p>
+
+    <h2>Apa saja yang Anda lihat di halte?</h2>
+    <a class="survey-figure" href="assets/101-signage-annotation-crop.webp" target="_blank" rel="noopener">
+      <img src="assets/101-signage-annotation-crop.webp" width="1640" height="1200"
+        alt="Ilustrasi Halte The 101 Hotel Dago dengan label A1 sampai A3 pada papan atas, B1 sampai B3 pada tiga panel, dan C pada layar di tiang. Ketuk untuk memperbesar.">
+    </a>
+    <ul class="survey-parts">
+      <li><span class="survey-part-tag">A1</span><span><strong>Nomor rute</strong><br>Rute yang berhenti di halte ini, saat ini menunjukkan nomor rute yang ditentukan oleh Metro Jabar Trans</span></li>
+      <li><span class="survey-part-tag">A2</span><span><strong>Nama halte</strong><br>Halte tempat Anda berada</span></li>
+      <li><span class="survey-part-tag">A3</span><span><strong>Arah layanan bus</strong><br>Tujuan akhir dan arah perjalanan bus dari halte ini</span></li>
+      <li><span class="survey-part-tag">B1</span><span><strong>Panel kiri</strong><br>Papan untuk iklan komersial atau pesan layanan masyarakat. Ketika tidak ada iklan, papan ini akan menampilkan pesan lainnya tentang BRT.</span></li>
+      <li><span class="survey-part-tag">B2</span><span><strong>Panel tengah</strong><br>Sama seperti B1. Papan ini untuk iklan komersial atau pesan layanan masyarakat. Ketika tidak ada iklan, papan ini akan menampilkan pesan lainnya tentang BRT. Nomor-nomor rute dalam papan ini mengikuti penomoran BRT Cekungan Bandung.</span></li>
+      <li><span class="survey-part-tag">B3</span><span><strong>Panel kanan</strong><br>Papan khusus untuk menampilkan peta rute bus dan angkot dari halte ini, serta Peta Transportasi Massal Cekungan Bandung</span></li>
+      <li><span class="survey-part-tag">C</span><span><strong>Layar di tiang</strong><br>Rute yang sudah beroperasi, rute yang direncanakan, dan kontak petugas halte. Layar ini masih berupa stiker pada tahap awal.</span></li>
+    </ul>
+
+    <div class="survey-actions">
+      <button type="button" class="survey-btn" id="survey-start">Mulai survei</button>
+    </div>
+  </div>
+
+  <noscript><p class="survey-error">Survei ini membutuhkan JavaScript.</p></noscript>
+
+  <!-- survei-halte.js mengisi formulir ini -->
+  <form id="survey-form" autocomplete="off" novalidate hidden>
+    <p class="survey-progress" id="survey-progress" tabindex="-1"></p>
+    <div id="survey-sections"></div>
+
+    <div class="survey-trap" aria-hidden="true">
+      <label>Kosongkan kolom ini <input type="text" name="situs_web" tabindex="-1" autocomplete="off"></label>
+    </div>
+
+    <p class="survey-error" id="survey-error" role="alert" hidden></p>
+    <div class="survey-actions">
+      <button type="button" class="survey-btn survey-btn--plain" id="survey-back">Kembali</button>
+      <button type="submit" class="survey-btn" id="survey-next">Lanjut</button>
+      <button type="button" class="survey-link" id="survey-finish">Kirim semua jawaban sekarang</button>
+    </div>
+  </form>
+
+  <div id="survey-thanks" tabindex="-1" hidden>
+    <h1>Terima kasih!</h1>
+    <p>Jawaban Anda sudah kami terima. Kami akan memakainya untuk menilai papan, peta, dan informasi lain di halte, lalu menentukan apa yang perlu diperbaiki.</p>
+    <a href="/" class="survey-btn">Lihat perkembangan BRT di Kawal BRT</a>
+    <button type="button" class="survey-btn survey-btn--white" id="survey-again">Isi survei lagi</button>
+  </div>
+</main>
+
+<!-- Footer -->
+<div data-include="footer.html"></div>
+
+<script src="main.js"></script>
+<script src="survei-halte.js"></script>
+</body>
+</html>
